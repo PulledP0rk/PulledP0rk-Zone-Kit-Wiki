@@ -1,122 +1,74 @@
 # PulledP0rk Zone-Kit Wiki
 
-A documentation site for the S.T.A.L.K.E.R. 2 Zone Kit. Informative only: no
-login, no accounts, no backend. One SolidJS app, built to static files.
+The source of [pulledp0rk.com](https://pulledp0rk.com), a guide and reference
+for the S.T.A.L.K.E.R. 2 Zone Kit, the mod editor GSC Game World released for
+S.T.A.L.K.E.R. 2: Heart of Chornobyl.
 
-## Run it
+The aim is one place that answers what a modder needs to know about the kit,
+from installing it to releasing a mod. Beginners get step-by-step guides with
+diagrams. Experienced modders get the complete reference: every config file
+and the values its keys accept, every weapon with its final values, and every
+rig, Blueprint, sound event and console command in the kit.
 
-Needs Node 24 (see `.nvmrc`).
+The site is informative only. There is no login, no account and no server
+behind it: it is a static site built from this repository.
 
-```sh
-npm install
-npm run dev       # http://localhost:5175
-npm run build     # static site -> dist/
-npm run preview   # serve dist/ on http://localhost:4175
-```
+## What it covers
 
-## Write a page
-
-Every page is a Markdown file under `content/`:
-
-```
-content/sections.json            the sections, in navigation order
-content/<section>/index.md       the section overview   ->  /<section>
-content/<section>/<slug>.md      a page                 ->  /<section>/<slug>
-```
-
-The full authoring rules are in `docs/writing-pages.md`. Every element a page
-can use is shown in `docs/style-reference.md`. Both are notes for whoever edits
-the wiki: they are kept in the repo and are not published on the site.
-
-Pictures and diagrams go in `public/media/<section>/`. A page may link a
-picture that does not exist yet: it shows a placeholder until the file is added.
-`GRAPHICS.md` lists the pictures still owed and how to capture each one.
-
-## The data tables
-
-Most tables on the site are not typed into the pages. They are drawn at build
-time from the data under `data/`, which is generated from the Zone Kit at game
-version 2.1.0 and kept in the repository, so the site builds from a clone with
-nothing else installed. A page names what it wants in a fenced block (`config`,
-`weapons`, `animation`, `art`, `kit`, `console`); every kind of block is
-listed in `docs/writing-pages.md`.
-
-| Data | Drawn into |
+| Section | What is in it |
 | --- | --- |
-| `data/config-data/` | Config Data: every config file's keys, kinds and values |
-| `data/weapon-data/` | Weapons: every weapon with inheritance followed |
-| `data/animation-data/` | Animation: every rig with its bones, sockets and clips |
-| `data/art-data/` | Art and Materials: models, materials, textures and pictures |
-| `data/kit-data/` | Interface, Audio, Blueprints and Editor, World and Levels, Reference |
-| `data/console-data/` | Console Commands |
+| Getting Started | Installing the Zone Kit, how a mod project is laid out, and the first build. |
+| Config Data | The cfg files that define game data, and how a mod patches them. |
+| Weapons | Weapon assets, attachments, upgrades and balance values. |
+| Animation | Rigs, first-person clips, montages and the round trip through other tools. |
+| Art and Materials | Meshes, textures, materials and item icons. |
+| Interface | Widgets, menu screens, inventory pictures and localization. |
+| Audio | Sound events and the Wwise project. |
+| Blueprints and Editor | Blueprint structure, editor scripting and testing in the editor. |
+| Console Commands | Every console command and variable in the kit, the game's X commands, and how to run them. |
+| World and Levels | Levels, lighting, weather and world data. |
+| Packaging and Release | Cooking, packaging, checks before release, and publishing. |
+| Engine Internals | How the game behaves where the kit does not say, with how each fact was checked. |
+| Reference | Lookup tables, naming conventions and a glossary. |
+| PulledP0rk Mods | The mods PulledP0rk has made with the Zone Kit. |
 
-The count of the config files can be made again from any copy of the game's
-config folder, and the pages checked against it:
+## Where the facts come from
 
-```
-npm run config:census -- "<a copy of Stalker2/Content/GameLite/GameData>" --game <version>
-npm run config:check
-```
+The tables are drawn from the Zone Kit and the game at version 2.1.0. The
+guides come from building and testing mods with the kit. Every fact says how
+far it was checked: tested in the editor, tested in the released game, or not
+run. Pages stay marked **Draft** until their facts have been checked.
 
-`npm run config:show` lists what the count holds, and
-`npm run config:show -- <unit>` prints one file's keys;
-`tools/config-data/pages.json` records which page documents which file.
-`npm run weapons:show` lists every weapon, and `npm run weapons:show -- <SID>`
-prints one record. `node tools/weapon-data/peek.mjs <GameData> <file> <entry>`
-prints any config entry with everything it inherits.
+## What is in this repository
 
-Some pages are written from the data rather than by hand. Change their words
-in the script, then run it:
-
-```
-npm run kit:pages        # the sheet pages of Interface and Blueprints and Editor
-npm run kit:api-page     # The game's Blueprint functions
-npm run console:pages    # the reference pages of Console Commands
-```
-
-### Staff names
-
-The kit's assets record the people who made them: user names, machine names,
-personal folders and file paths on GSC's machines. None of that is published.
-The data here is masked: a personal folder is `staff-folder-<code>`, any other
-occurrence `staff-<code>`, and an absolute Windows path
-`(a path on GSC's machines)`. The masking is in `tools/privacy.mjs`; the build
-refuses a page that still holds a Windows user folder, or a listed name where
-the list of name hashes is present.
-
-## Blueprint snippets
-
-A Blueprint snippet figure is a graph written as JSON in `diagrams/<section>/<name>.json` and drawn by the build's diagram kit:
-
-```
-npm run diagrams:bp -- diagrams/<section>
-node tools/diagrams/preview.mjs <folder for pictures> public/media/<section>/bp-<name>.svg
-```
-
-`bpgraph.mjs` writes the SVG named in the spec's `out` and refuses overlapping nodes, wires to missing pins, and figures wider than 800. `preview.mjs` photographs a diagram with the site's styles and fonts in headless Chrome, for looking at before it goes on a page. The spec format is in the header of `tools/diagrams/bpgraph.mjs`.
-
-## How it is built
-
-- **SolidJS + Vite + Tailwind**, the same stack as the Proximo marketing site.
-- **`plugins/wiki-content.js`** renders Markdown at build time. Each page body
-  is its own lazy chunk; the navigation reads a small index of frontmatter.
-- **Search** is built in: the index is made from the pages at build time and
-  fetched when the reader first uses the field in the top bar. No service, no
-  key, nothing to keep up. The panel shows the best results; its last row opens
-  `/search?q=<words>`, which lists every result, page by page.
-- **`src/index.css`** holds every design token and shared class.
-- **`CLAUDE.md`** holds the UI rules. **`DESIGN.md`** explains them.
-
-## Deploy (Cloudflare)
-
-Connect the repository in the Cloudflare dashboard with:
-
-| Setting | Value |
+| Path | What it holds |
 | --- | --- |
-| Build command | `npm run build` |
-| Output directory | `dist` |
-| Node version | from `.nvmrc` |
+| `content/` | Every page, as Markdown, and the list of sections |
+| `data/` | The game data the tables are drawn from, taken from the Zone Kit 2.1.0 |
+| `plugins/` | The build steps that turn the pages and the data into the site |
+| `src/` | The site itself, a SolidJS app |
+| `diagrams/` | The Blueprint snippet figures, written as graphs in JSON |
+| `public/` | Pictures, diagrams and the larger tables offered as downloads |
+| `tools/` | Scripts that inspect and check the data and write the generated pages |
+| `docs/` | Notes for whoever edits the wiki: building it, writing a page, every element a page can use |
+| `DESIGN.md`, `CLAUDE.md` | The design and writing rules, for people and for the AI that helps edit the wiki |
+| `GRAPHICS.md` | Pictures still to be captured |
 
-`wrangler.jsonc` serves `dist/` as static assets with single-page-application
-fallback, so a deep link such as `/weapons/attachment-slots` loads the app.
-`public/_headers` sets caching and the content security policy.
+## Not affiliated with GSC Game World
+
+This is a fan project by PulledP0rk. It is not made, endorsed or supported by
+GSC Game World. S.T.A.L.K.E.R. 2: Heart of Chornobyl and the Zone Kit belong
+to GSC Game World, and so does the game content the wiki describes. GSC's own
+documentation is the
+[Zone Kit Help Center](https://zonekit-support.stalker2.com/en-US/kb/category/14).
+
+## AI disclosure
+
+> I use Claude to help me make this and other things. I do this shit for free as a hobby. If you have a problem with a dev using a tool with their hobby then Ctrl+W now
+
+## Licence
+
+The code, writing and diagrams in this repository are licensed under the
+GNU General Public License, version 3: see [LICENSE](LICENSE). The licence
+does not cover S.T.A.L.K.E.R. 2's own content. Game data, names and assets
+quoted or described here remain GSC Game World's.

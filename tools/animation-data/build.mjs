@@ -6,7 +6,7 @@
 //
 // Unlike the config data, none of this can be read from loose files: rigs and
 // clips are assets inside the kit's paks. The inputs are dumps made IN the
-// editor (see the README):
+// editor, by scripts that are not part of this repository:
 //
 //   library_index.json   every weapon and item skeleton: bones, sockets, the
 //                        clips on it (length, rate, key count), the stock

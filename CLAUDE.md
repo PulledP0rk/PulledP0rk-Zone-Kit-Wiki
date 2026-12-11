@@ -19,7 +19,7 @@ npm run preview   # serve dist/ on http://localhost:4175
 
 ```
 content/                 the pages (Markdown) + sections.json
-docs/                    authoring rules and the element reference (in the repo, not published)
+docs/                    building the site, authoring rules, the element reference (in the repo, not published)
 public/media/            the pages' pictures and diagrams, one folder per section
 GRAPHICS.md              pictures still to be captured, and how
 plugins/wiki-content.js  Markdown -> page modules + the navigation index
