@@ -1,0 +1,96 @@
+<svg viewBox="0 0 800 419" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line dg-line--bright" d="M161 72 C311 72 311 59 461 59"/>
+  <path class="dg-line" d="M161 96 C200 96 162 182 201 182"/>
+  <path class="dg-line" d="M154 180.5 C193 180.5 162 206 201 206"/>
+  <path class="dg-line" d="M437 182 C476 182 422 83 461 83"/>
+  <path class="dg-line dg-line--bright" d="M649 59 C741 59 369 212 461 212"/>
+  <path class="dg-line" d="M161 96 C311 96 311 236 461 236"/>
+  <path class="dg-line dg-line--bright" d="M680 212 C742.5 212 488.5 363 551 363"/>
+  <path class="dg-line" d="M680 236 C967.5 236 -186.5 386 101 386"/>
+  <path class="dg-line" d="M531 362 C570 362 512 387 551 387"/>
+  <rect class="dg-plate" x="12" y="12" width="148" height="100" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="148" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="32">Custom event</text>
+  <text class="dg-title" x="22" y="48">ReportHeld</text>
+  <path class="dg-line dg-line--faint" d="M12 58 H160"/>
+  <path class="dg-glyph" d="M149 67 H155 L160 72 L155 77 H149 Z"/>
+  <circle class="dg-glyph" cx="154" cy="96" r="4"/>
+  <text class="dg-small dg-small--bright" x="144" y="100" text-anchor="end">Value</text>
+  <text class="dg-mono" x="104" y="100" text-anchor="end">string</text>
+  <rect class="dg-plate" x="12" y="162" width="141" height="37" rx="4"/>
+  <rect class="dg-line" x="12" y="162" width="141" height="37" rx="4"/>
+  <text class="dg-title" x="22" y="185.5">LastHeld</text>
+  <text class="dg-mono" x="103" y="185.5">string</text>
+  <circle class="dg-glyph" cx="147" cy="180.5" r="4"/>
+  <rect class="dg-plate" x="202" y="122" width="234" height="100" rx="4"/>
+  <rect class="dg-line" x="202" y="122" width="234" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="212" y="142">Pure</text>
+  <text class="dg-title" x="212" y="158">Not Equal (String)</text>
+  <path class="dg-line dg-line--faint" d="M202 168 H436"/>
+  <circle class="dg-glyph" cx="208" cy="182" r="4"/>
+  <text class="dg-small dg-small--bright" x="218" y="186">A</text>
+  <text class="dg-mono" x="236" y="186">string</text>
+  <circle class="dg-glyph" cx="208" cy="206" r="4"/>
+  <text class="dg-small dg-small--bright" x="218" y="210">B</text>
+  <text class="dg-mono" x="236" y="210">string</text>
+  <circle class="dg-glyph" cx="430" cy="182" r="4"/>
+  <text class="dg-small dg-small--bright" x="420" y="186" text-anchor="end">Return Value</text>
+  <text class="dg-mono" x="338" y="186" text-anchor="end">bool</text>
+  <rect class="dg-plate" x="462" y="12" width="186" height="87" rx="4"/>
+  <rect class="dg-line" x="462" y="12" width="186" height="87" rx="4"/>
+  <text class="dg-title" x="472" y="35">Branch</text>
+  <path class="dg-line dg-line--faint" d="M462 45 H648"/>
+  <path class="dg-glyph" d="M463 54 H469 L474 59 L469 64 H463 Z"/>
+  <circle class="dg-glyph" cx="468" cy="83" r="4"/>
+  <text class="dg-small dg-small--bright" x="478" y="87">Condition</text>
+  <text class="dg-mono" x="539" y="87">bool</text>
+  <path class="dg-glyph" d="M637 54 H643 L648 59 L643 64 H637 Z"/>
+  <text class="dg-small dg-small--bright" x="632" y="63" text-anchor="end">True</text>
+  <path class="dg-line dg-line--bright" d="M637 78 H643 L648 83 L643 88 H637 Z"/>
+  <text class="dg-small dg-small--bright" x="632" y="87" text-anchor="end">False</text>
+  <rect class="dg-plate" x="462" y="152" width="217" height="100" rx="4"/>
+  <rect class="dg-line" x="462" y="152" width="217" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="472" y="172">Set</text>
+  <text class="dg-title" x="472" y="188">LastHeld</text>
+  <path class="dg-line dg-line--faint" d="M462 198 H679"/>
+  <path class="dg-glyph" d="M463 207 H469 L474 212 L469 217 H463 Z"/>
+  <circle class="dg-glyph" cx="468" cy="236" r="4"/>
+  <text class="dg-small dg-small--bright" x="478" y="240">LastHeld</text>
+  <text class="dg-mono" x="538" y="240">string</text>
+  <path class="dg-glyph" d="M668 207 H674 L679 212 L674 217 H668 Z"/>
+  <circle class="dg-glyph" cx="673" cy="236" r="4"/>
+  <text class="dg-mono" x="663" y="240" text-anchor="end">string</text>
+  <rect class="dg-plate" x="102" y="302" width="428" height="100" rx="4"/>
+  <rect class="dg-line" x="102" y="302" width="428" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="112" y="322">Pure</text>
+  <text class="dg-title" x="112" y="338">Append</text>
+  <path class="dg-line dg-line--faint" d="M102 348 H530"/>
+  <circle class="dg-ring" cx="108" cy="362" r="4"/>
+  <text class="dg-small dg-small--bright" x="118" y="366">A</text>
+  <text class="dg-mono" x="136" y="366">string</text>
+  <rect class="dg-line dg-line--faint" x="184" y="353" width="172" height="18" rx="2"/>
+  <text class="dg-mono" x="190" y="366">[MyMod.Host] now holding </text>
+  <circle class="dg-glyph" cx="108" cy="386" r="4"/>
+  <text class="dg-small dg-small--bright" x="118" y="390">B</text>
+  <text class="dg-mono" x="136" y="390">string</text>
+  <circle class="dg-glyph" cx="524" cy="362" r="4"/>
+  <text class="dg-small dg-small--bright" x="514" y="366" text-anchor="end">Return Value</text>
+  <text class="dg-mono" x="432" y="366" text-anchor="end">string</text>
+  <rect class="dg-plate" x="552" y="302" width="145" height="101" rx="4"/>
+  <rect class="dg-line" x="552" y="302" width="145" height="101" rx="4"/>
+  <text class="dg-title" x="562" y="325">Print String</text>
+  <text class="dg-small" x="562" y="339">Kismet System Library</text>
+  <path class="dg-line dg-line--faint" d="M552 349 H697"/>
+  <path class="dg-glyph" d="M553 358 H559 L564 363 L559 368 H553 Z"/>
+  <circle class="dg-glyph" cx="558" cy="387" r="4"/>
+  <text class="dg-small dg-small--bright" x="568" y="391">In String</text>
+  <text class="dg-mono" x="631" y="391">string</text>
+  <path class="dg-line dg-line--bright" d="M686 358 H692 L697 363 L692 368 H686 Z"/>
+  <circle class="dg-badge" cx="432" cy="120" r="9"/>
+  <text class="dg-badge-text" x="432" y="124" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="675" cy="150" r="9"/>
+  <text class="dg-badge-text" x="675" y="154" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="84" cy="362" r="9"/>
+  <text class="dg-badge-text" x="84" y="366" text-anchor="middle">3</text>
+  <text class="dg-small" x="662" y="88">False: no line</text>
+</svg>

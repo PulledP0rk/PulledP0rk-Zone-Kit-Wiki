@@ -1,0 +1,72 @@
+[
+  {
+    "id": "getting-started",
+    "title": "Getting Started",
+    "blurb": "Installing the Zone Kit, how a mod project is laid out, and the first build."
+  },
+  {
+    "id": "config",
+    "title": "Config Data",
+    "blurb": "The cfg files that define game data, and how a mod patches them."
+  },
+  {
+    "id": "weapons",
+    "title": "Weapons",
+    "blurb": "Weapon assets, attachments, upgrades and balance values."
+  },
+  {
+    "id": "animation",
+    "title": "Animation",
+    "blurb": "Rigs, first-person clips, montages and the round trip through other tools."
+  },
+  {
+    "id": "art",
+    "title": "Art and Materials",
+    "blurb": "Meshes, textures, materials and item icons."
+  },
+  {
+    "id": "interface",
+    "title": "Interface",
+    "blurb": "Widgets, menu screens, inventory pictures and localization."
+  },
+  {
+    "id": "audio",
+    "title": "Audio",
+    "blurb": "Sound events and the Wwise project."
+  },
+  {
+    "id": "blueprints",
+    "title": "Blueprints and Editor",
+    "blurb": "Blueprint structure, editor scripting and testing in the editor."
+  },
+  {
+    "id": "console",
+    "title": "Console Commands",
+    "blurb": "Every console command and variable in the kit, the game's X commands, and how to run them."
+  },
+  {
+    "id": "world",
+    "title": "World and Levels",
+    "blurb": "Levels, lighting, weather and world data."
+  },
+  {
+    "id": "packaging",
+    "title": "Packaging and Release",
+    "blurb": "Cooking, packaging, checks before release, and publishing."
+  },
+  {
+    "id": "internals",
+    "title": "Engine Internals",
+    "blurb": "How the game behaves where the kit does not say, with how each fact was checked."
+  },
+  {
+    "id": "reference",
+    "title": "Reference",
+    "blurb": "Lookup tables, naming conventions and a glossary."
+  },
+  {
+    "id": "pulledp0rk-mods",
+    "title": "PulledP0rk Mods",
+    "blurb": "The mods PulledP0rk has made with the Zone Kit."
+  }
+]

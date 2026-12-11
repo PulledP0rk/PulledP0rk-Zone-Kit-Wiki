@@ -1,0 +1,15 @@
+{
+  // Cloudflare static-assets deploy for the Zone-Kit Wiki (same setup as the
+  // Proximo marketing site). SPA fallback is handled by `not_found_handling`
+  // below: do NOT add a `/* /index.html 200` rule to `_redirects`; Workers
+  // Assets rejects it as an infinite loop (it strips `.html`/`/index`, which
+  // re-matches `/*`).
+  "name": "pulledp0rk-zone-kit-wiki",
+  "compatibility_date": "2025-01-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  },
+  "workers_dev": false,
+  "preview_urls": false
+}

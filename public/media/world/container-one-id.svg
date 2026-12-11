@@ -1,0 +1,33 @@
+<svg viewBox="0 0 800 268" xmlns="http://www.w3.org/2000/svg">
+  <text class="dg-eyebrow" x="10" y="20">One ID ties the three together</text>
+
+  <!-- the three users of the ID -->
+  <text class="dg-title" x="133" y="56" text-anchor="middle">Spawn record</text>
+  <text class="dg-mono" x="133" y="74" text-anchor="middle">SpawnActorPrototypes</text>
+  <text class="dg-body" x="133" y="96" text-anchor="middle">SID = the ID</text>
+  <text class="dg-body" x="133" y="114" text-anchor="middle">SpawnType = ItemContainer</text>
+
+  <text class="dg-title" x="400" y="56" text-anchor="middle">Quest nodes</text>
+  <text class="dg-mono" x="400" y="74" text-anchor="middle">QuestNodePrototypes</text>
+  <text class="dg-body" x="400" y="96" text-anchor="middle">TargetQuestGuid = the ID</text>
+  <text class="dg-body" x="400" y="114" text-anchor="middle">ItemAdd or ItemRemove</text>
+
+  <text class="dg-title" x="667" y="56" text-anchor="middle">Your Blueprint</text>
+  <text class="dg-mono" x="667" y="74" text-anchor="middle">Get Actor By Guid</text>
+  <text class="dg-body" x="667" y="96" text-anchor="middle">a Guid variable = the ID</text>
+  <text class="dg-body" x="667" y="114" text-anchor="middle">gives the container's actor</text>
+
+  <!-- lines down to the container -->
+  <path class="dg-line" d="M133 130 V160 H400 M667 130 V160 H400 M400 130 V196"/>
+  <path class="dg-line dg-line--bright" d="M395 186 l5 5 5 -5"/>
+  <circle class="dg-ring" cx="133" cy="130" r="5.5"/>
+  <circle class="dg-ring" cx="400" cy="130" r="5.5"/>
+  <circle class="dg-ring" cx="667" cy="130" r="5.5"/>
+  <circle class="dg-disc" cx="400" cy="202" r="5.5"/>
+
+  <text class="dg-small" x="266" y="152" text-anchor="middle">spawns it when play starts</text>
+  <text class="dg-small" x="534" y="152" text-anchor="middle">finds it once it is there</text>
+  <text class="dg-small" x="412" y="184">moves items in and out</text>
+  <text class="dg-title" x="400" y="232" text-anchor="middle">The container in the level</text>
+  <text class="dg-body" x="400" y="252" text-anchor="middle">a chest, safe, bag or backpack the player can open</text>
+</svg>

@@ -1,0 +1,205 @@
+{
+ "out": "public/media/world/bp-items-count-carried.svg",
+ "nodes": [
+  {
+   "id": "entry",
+   "kind": "input",
+   "title": "Count Carried",
+   "x": 10,
+   "y": 30,
+   "width": 140,
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    },
+    {
+     "id": "sid",
+     "name": "Sid",
+     "type": "string"
+    }
+   ]
+  },
+  {
+   "id": "cast",
+   "kind": "call",
+   "title": "Cast To Obj",
+   "x": 178,
+   "y": 30,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    },
+    {
+     "id": "obj",
+     "name": "Object"
+    }
+   ],
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    },
+    {
+     "id": "fail",
+     "name": "Cast Failed",
+     "exec": true
+    },
+    {
+     "id": "as",
+     "name": "As Obj",
+     "type": "Obj"
+    }
+   ],
+   "width": 150
+  },
+  {
+   "id": "count",
+   "kind": "call",
+   "title": "Get Items Count In Inventory",
+   "subtitle": "Cpp Mediator",
+   "x": 356,
+   "y": 30,
+   "width": 238,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    },
+    {
+     "id": "obj",
+     "name": "Obj",
+     "type": "Obj"
+    },
+    {
+     "id": "name",
+     "name": "Item Name",
+     "type": "string"
+    }
+   ],
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    },
+    {
+     "id": "rv",
+     "name": "Return Value",
+     "type": "int"
+    }
+   ]
+  },
+  {
+   "id": "ret",
+   "kind": "return",
+   "title": "Return Node",
+   "x": 622,
+   "y": 30,
+   "width": 136,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    },
+    {
+     "id": "c",
+     "name": "Count",
+     "type": "int"
+    }
+   ]
+  },
+  {
+   "id": "sid",
+   "kind": "get",
+   "title": "Sid",
+   "x": 240,
+   "y": 205,
+   "out": [
+    {
+     "id": "rv",
+     "type": "string"
+    }
+   ],
+   "width": 112
+  },
+  {
+   "id": "pawn",
+   "kind": "pure",
+   "title": "Get Player Pawn",
+   "x": 10,
+   "y": 340,
+   "in": [
+    {
+     "id": "idx",
+     "name": "Player Index",
+     "type": "int",
+     "value": "0"
+    }
+   ],
+   "out": [
+    {
+     "id": "rv",
+     "name": "Return Value"
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "entry.then",
+   "cast.in"
+  ],
+  [
+   "pawn.rv",
+   "cast.obj"
+  ],
+  [
+   "cast.then",
+   "count.in"
+  ],
+  [
+   "cast.as",
+   "count.obj"
+  ],
+  [
+   "sid.rv",
+   "count.name"
+  ],
+  [
+   "count.then",
+   "ret.in"
+  ],
+  [
+   "count.rv",
+   "ret.c"
+  ]
+ ],
+ "comments": [
+  {
+   "text": "Function: Count Carried",
+   "nodes": [
+    "entry",
+    "cast",
+    "count",
+    "ret",
+    "sid",
+    "pawn"
+   ]
+  }
+ ],
+ "badges": [
+  {
+   "n": 1,
+   "at": "pawn"
+  },
+  {
+   "n": 2,
+   "at": "cast"
+  },
+  {
+   "n": 3,
+   "at": "count"
+  }
+ ]
+}

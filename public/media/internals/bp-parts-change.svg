@@ -1,0 +1,78 @@
+<svg viewBox="0 0 800 315" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line dg-line--bright" d="M183 72 C335 72 335 59 487 59"/>
+  <path class="dg-line" d="M97 142.5 C136 142.5 64 182 103 182"/>
+  <path class="dg-line" d="M322 182 C361 182 290 236 329 236"/>
+  <path class="dg-line" d="M303 280.5 C342 280.5 290 260 329 260"/>
+  <path class="dg-line" d="M481 236 C520 236 448 83 487 83"/>
+  <path class="dg-line dg-line--bright" d="M640 59 C679 59 608 128 647 128"/>
+  <path class="dg-line" d="M322 182 C484.5 182 484.5 152 647 152"/>
+  <rect class="dg-plate" x="12" y="12" width="170" height="76" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="170" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="32">Function input</text>
+  <text class="dg-title" x="22" y="48">Detect Change</text>
+  <path class="dg-line dg-line--faint" d="M12 58 H182"/>
+  <path class="dg-glyph" d="M171 67 H177 L182 72 L177 77 H171 Z"/>
+  <rect class="dg-plate" x="12" y="124" width="84" height="37" rx="4"/>
+  <rect class="dg-line" x="12" y="124" width="84" height="37" rx="4"/>
+  <text class="dg-title" x="22" y="147.5">Parts</text>
+  <circle class="dg-glyph" cx="90" cy="142.5" r="4"/>
+  <rect class="dg-plate" x="104" y="108" width="217" height="114" rx="4"/>
+  <rect class="dg-line" x="104" y="108" width="217" height="114" rx="4"/>
+  <text class="dg-eyebrow" x="114" y="128">Pure</text>
+  <text class="dg-title" x="114" y="144">Join String Array</text>
+  <text class="dg-small" x="114" y="158">Kismet String Library</text>
+  <path class="dg-line dg-line--faint" d="M104 168 H321"/>
+  <circle class="dg-glyph" cx="110" cy="182" r="4"/>
+  <text class="dg-small dg-small--bright" x="120" y="186">Source Array</text>
+  <circle class="dg-ring" cx="110" cy="206" r="4"/>
+  <text class="dg-small dg-small--bright" x="120" y="210">Separator</text>
+  <rect class="dg-line dg-line--faint" x="195" y="197" width="16" height="18" rx="2"/>
+  <text class="dg-mono" x="201" y="210"> </text>
+  <circle class="dg-glyph" cx="315" cy="182" r="4"/>
+  <text class="dg-small dg-small--bright" x="305" y="186" text-anchor="end">Return Value</text>
+  <rect class="dg-plate" x="162" y="262" width="140" height="37" rx="4"/>
+  <rect class="dg-line" x="162" y="262" width="140" height="37" rx="4"/>
+  <text class="dg-title" x="172" y="285.5">Last Signature</text>
+  <circle class="dg-glyph" cx="296" cy="280.5" r="4"/>
+  <rect class="dg-plate" x="330" y="162" width="150" height="114" rx="4"/>
+  <rect class="dg-line" x="330" y="162" width="150" height="114" rx="4"/>
+  <text class="dg-eyebrow" x="340" y="182">Pure</text>
+  <text class="dg-title" x="340" y="198">!=</text>
+  <text class="dg-small" x="340" y="212">Not Equal (String)</text>
+  <path class="dg-line dg-line--faint" d="M330 222 H480"/>
+  <circle class="dg-glyph" cx="336" cy="236" r="4"/>
+  <text class="dg-small dg-small--bright" x="346" y="240">A</text>
+  <circle class="dg-glyph" cx="336" cy="260" r="4"/>
+  <text class="dg-small dg-small--bright" x="346" y="264">B</text>
+  <circle class="dg-glyph" cx="474" cy="236" r="4"/>
+  <text class="dg-small dg-small--bright" x="464" y="240" text-anchor="end">Return Value</text>
+  <rect class="dg-plate" x="488" y="12" width="151" height="87" rx="4"/>
+  <rect class="dg-line" x="488" y="12" width="151" height="87" rx="4"/>
+  <text class="dg-title" x="498" y="35">Branch</text>
+  <path class="dg-line dg-line--faint" d="M488 45 H639"/>
+  <path class="dg-glyph" d="M489 54 H495 L500 59 L495 64 H489 Z"/>
+  <circle class="dg-glyph" cx="494" cy="83" r="4"/>
+  <text class="dg-small dg-small--bright" x="504" y="87">Condition</text>
+  <path class="dg-glyph" d="M628 54 H634 L639 59 L634 64 H628 Z"/>
+  <text class="dg-small dg-small--bright" x="623" y="63" text-anchor="end">True</text>
+  <path class="dg-line dg-line--bright" d="M628 78 H634 L639 83 L634 88 H628 Z"/>
+  <text class="dg-small dg-small--bright" x="623" y="87" text-anchor="end">False</text>
+  <rect class="dg-plate" x="648" y="68" width="140" height="100" rx="4"/>
+  <rect class="dg-line" x="648" y="68" width="140" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="658" y="88">Set</text>
+  <text class="dg-title" x="658" y="104">Last Signature</text>
+  <path class="dg-line dg-line--faint" d="M648 114 H788"/>
+  <path class="dg-glyph" d="M649 123 H655 L660 128 L655 133 H649 Z"/>
+  <circle class="dg-glyph" cx="654" cy="152" r="4"/>
+  <text class="dg-small dg-small--bright" x="664" y="156">Last Signature</text>
+  <path class="dg-line dg-line--bright" d="M777 123 H783 L788 128 L783 133 H777 Z"/>
+  <circle class="dg-badge" cx="317" cy="106" r="9"/>
+  <text class="dg-badge-text" x="317" y="110" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="476" cy="160" r="9"/>
+  <text class="dg-badge-text" x="476" y="164" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="784" cy="66" r="9"/>
+  <text class="dg-badge-text" x="784" y="70" text-anchor="middle">3</text>
+  <text class="dg-small" x="648" y="192">Then: whatever your</text>
+  <text class="dg-small" x="648" y="208">feature does when</text>
+  <text class="dg-small" x="648" y="224">the parts change.</text>
+</svg>

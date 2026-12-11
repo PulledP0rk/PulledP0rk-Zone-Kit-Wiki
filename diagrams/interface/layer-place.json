@@ -1,0 +1,31 @@
+{
+  "out": "public/media/interface/bp-layer-place.svg",
+  "nodes": [
+    { "id": "fe", "kind": "input", "title": "Place Layer", "x": 0, "y": 0,
+      "out": [
+        { "id": "then", "exec": true },
+        { "id": "l", "name": "Layer", "type": "Image Widget" },
+        { "id": "off", "name": "Offset", "type": "Vector2D" },
+        { "id": "s", "name": "Scale", "type": "float" }
+      ] },
+    { "id": "mu", "kind": "pure", "title": "Multiply", "x": 240, "y": 130,
+      "in": [
+        { "id": "a", "name": "A", "type": "Vector2D" },
+        { "id": "b", "name": "B", "type": "float" }
+      ],
+      "out": [{ "id": "rv", "name": "Return Value", "type": "Vector2D" }] },
+    { "id": "st", "kind": "call", "title": "Set Render Translation", "x": 540, "y": 0,
+      "in": [
+        { "id": "in", "exec": true },
+        { "id": "t", "name": "Target", "type": "Widget" },
+        { "id": "tr", "name": "Translation", "type": "Vector2D" }
+      ],
+      "out": [{ "id": "then", "exec": true }] }
+  ],
+  "links": [["fe.then", "st.in"], ["fe.l", "st.t"], ["fe.off", "mu.a"], ["fe.s", "mu.b"], ["mu.rv", "st.tr"]],
+  "badges": [
+    { "n": 1, "at": "fe.off" },
+    { "n": 2, "at": "fe.s" },
+    { "n": 3, "at": "st" }
+  ]
+}

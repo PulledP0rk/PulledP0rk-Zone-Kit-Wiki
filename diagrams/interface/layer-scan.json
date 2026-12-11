@@ -1,0 +1,56 @@
+{
+  "out": "public/media/interface/bp-layer-scan.svg",
+  "nodes": [
+    { "id": "fe", "kind": "input", "title": "Scan", "x": 0, "y": 0,
+      "out": [{ "id": "then", "exec": true }] },
+    { "id": "gw", "kind": "call", "title": "Get All Widgets Of Class", "subtitle": "Widget Blueprint Library", "x": 186, "y": 0,
+      "in": [
+        { "id": "in", "exec": true },
+        { "id": "cls", "name": "Widget Class", "type": "class", "value": "Image Widget" },
+        { "id": "top", "name": "Top Level Only", "type": "bool", "value": "false" }
+      ],
+      "out": [
+        { "id": "then", "exec": true },
+        { "id": "found", "name": "Found Widgets", "type": "Image Widget", "array": true }
+      ] },
+    { "id": "fl", "kind": "macro", "title": "For Each Loop", "x": 60, "y": 200,
+      "in": [
+        { "id": "in", "name": "Exec", "exec": true },
+        { "id": "arr", "name": "Array" }
+      ],
+      "out": [
+        { "id": "body", "name": "Loop Body", "exec": true },
+        { "id": "el", "name": "Array Element", "type": "Image Widget" },
+        { "id": "idx", "name": "Array Index", "type": "int" },
+        { "id": "done", "name": "Completed", "exec": true }
+      ] },
+    { "id": "ip", "kind": "pure", "title": "Is Picture Layer", "x": 40, "y": 400,
+      "in": [{ "id": "l", "name": "Layer", "type": "Image Widget" }],
+      "out": [{ "id": "rv", "name": "Return Value", "type": "bool" }] },
+    { "id": "br", "kind": "call", "title": "Branch", "x": 350, "y": 220,
+      "in": [
+        { "id": "in", "exec": true },
+        { "id": "c", "name": "Condition", "type": "bool" }
+      ],
+      "out": [
+        { "id": "t", "name": "True", "exec": true },
+        { "id": "f", "name": "False", "exec": true }
+      ] },
+    { "id": "pl", "kind": "call", "title": "Update Layer", "x": 590, "y": 310,
+      "in": [
+        { "id": "in", "exec": true },
+        { "id": "l", "name": "Layer", "type": "Image Widget" }
+      ],
+      "out": [{ "id": "then", "exec": true }] }
+  ],
+  "links": [
+    ["fe.then", "gw.in"], ["gw.then", "fl.in"], ["gw.found", "fl.arr"], ["fl.body", "br.in"],
+    ["fl.el", "ip.l"], ["ip.rv", "br.c"], ["br.t", "pl.in"], ["fl.el", "pl.l"]
+  ],
+  "badges": [
+    { "n": 1, "at": "gw.cls" },
+    { "n": 2, "at": "gw.top" },
+    { "n": 3, "at": "ip" },
+    { "n": 4, "at": "pl" }
+  ]
+}

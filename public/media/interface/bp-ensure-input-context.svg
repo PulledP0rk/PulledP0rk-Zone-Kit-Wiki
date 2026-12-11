@@ -1,0 +1,49 @@
+<svg viewBox="0 0 800 284" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line dg-line--bright" d="M200 72 C388.5 72 388.5 59 577 59"/>
+  <path class="dg-line" d="M200 96 C239 96 172 252 211 252"/>
+  <path class="dg-line" d="M570 252 C609 252 538 83 577 83"/>
+  <rect class="dg-plate" x="12" y="12" width="187" height="100" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="187" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="32">Function input</text>
+  <text class="dg-title" x="22" y="48">Add Input Context</text>
+  <path class="dg-line dg-line--faint" d="M12 58 H199"/>
+  <path class="dg-glyph" d="M188 67 H194 L199 72 L194 77 H188 Z"/>
+  <circle class="dg-glyph" cx="193" cy="96" r="4"/>
+  <text class="dg-small dg-small--bright" x="183" y="100" text-anchor="end">Player</text>
+  <text class="dg-mono" x="137" y="100" text-anchor="end">Player Controller</text>
+  <rect class="dg-plate" x="212" y="192" width="357" height="76" rx="4"/>
+  <rect class="dg-line" x="212" y="192" width="357" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="222" y="212">Pure</text>
+  <text class="dg-title" x="222" y="228">Get EnhancedInputLocalPlayerSubsystem</text>
+  <path class="dg-line dg-line--faint" d="M212 238 H569"/>
+  <circle class="dg-glyph" cx="218" cy="252" r="4"/>
+  <text class="dg-small dg-small--bright" x="228" y="256">Player Controller</text>
+  <text class="dg-mono" x="335" y="256">Player Controller</text>
+  <circle class="dg-glyph" cx="563" cy="252" r="4"/>
+  <text class="dg-small dg-small--bright" x="553" y="256" text-anchor="end">Return Value</text>
+  <rect class="dg-plate" x="578" y="12" width="208" height="135" rx="4"/>
+  <rect class="dg-line" x="578" y="12" width="208" height="135" rx="4"/>
+  <text class="dg-title" x="588" y="35">Add Mapping Context</text>
+  <path class="dg-line dg-line--faint" d="M578 45 H786"/>
+  <path class="dg-glyph" d="M579 54 H585 L590 59 L585 64 H579 Z"/>
+  <circle class="dg-glyph" cx="584" cy="83" r="4"/>
+  <text class="dg-small dg-small--bright" x="594" y="87">Target</text>
+  <circle class="dg-ring" cx="584" cy="107" r="4"/>
+  <text class="dg-small dg-small--bright" x="594" y="111">Mapping Context</text>
+  <rect class="dg-line dg-line--faint" x="702" y="98" width="77" height="18" rx="2"/>
+  <text class="dg-mono" x="708" y="111">IMC_MyMod</text>
+  <circle class="dg-ring" cx="584" cy="131" r="4"/>
+  <text class="dg-small dg-small--bright" x="594" y="135">Priority</text>
+  <text class="dg-mono" x="649" y="135">int</text>
+  <rect class="dg-line dg-line--faint" x="676" y="122" width="41" height="18" rx="2"/>
+  <text class="dg-mono" x="682" y="135">-100</text>
+  <path class="dg-line dg-line--bright" d="M775 54 H781 L786 59 L781 64 H775 Z"/>
+  <circle class="dg-badge" cx="195" cy="10" r="9"/>
+  <text class="dg-badge-text" x="195" y="14" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="565" cy="190" r="9"/>
+  <text class="dg-badge-text" x="565" y="194" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="560" cy="107" r="9"/>
+  <text class="dg-badge-text" x="560" y="111" text-anchor="middle">3</text>
+  <circle class="dg-badge" cx="560" cy="131" r="9"/>
+  <text class="dg-badge-text" x="560" y="135" text-anchor="middle">4</text>
+</svg>

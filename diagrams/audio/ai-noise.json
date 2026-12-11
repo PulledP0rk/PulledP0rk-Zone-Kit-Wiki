@@ -1,0 +1,30 @@
+{
+  "out": "public/media/audio/bp-ai-noise.svg",
+  "nodes": [
+    { "id": "ev", "kind": "custom", "title": "MakeNoiseHere", "x": 0, "y": 0,
+      "out": [{ "id": "then", "exec": true }] },
+    { "id": "obj", "kind": "get", "title": "PlayerObj", "x": 40, "y": 120, "width": 180,
+      "out": [{ "id": "rv", "type": "Obj" }] },
+    { "id": "loc", "kind": "pure", "title": "Get Actor Location", "x": 0, "y": 200,
+      "in": [{ "id": "t", "name": "Target", "value": "self" }],
+      "out": [{ "id": "rv", "name": "Return Value", "type": "Vector" }] },
+    { "id": "ai", "kind": "call", "title": "Create AI Event", "subtitle": "Cpp Mediator", "x": 360, "y": 0,
+      "in": [
+        { "id": "in", "exec": true },
+        { "id": "s", "name": "Sender Obj", "type": "Obj" },
+        { "id": "l", "name": "Location", "type": "Vector" },
+        { "id": "t", "name": "Event Type", "type": "ESoundEventType", "value": "PhysObjectImpact" }
+      ],
+      "out": [{ "id": "then", "exec": true }] }
+  ],
+  "links": [
+    ["ev.then", "ai.in"],
+    ["obj.rv", "ai.s"],
+    ["loc.rv", "ai.l"]
+  ],
+  "badges": [
+    { "n": 1, "at": "ai.s" },
+    { "n": 2, "at": "ai.l" },
+    { "n": 3, "at": "ai.t" }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "out": "public/media/world/bp-doors-gate-open.svg",
+  "nodes": [
+    { "id": "ov", "kind": "event", "title": "Event ActorBeginOverlap", "x": 0, "y": 0,
+      "out": [{ "id": "then", "exec": true }, { "id": "other", "name": "Other Actor", "type": "Actor" }] },
+    { "id": "eq", "kind": "pure", "title": "Equal (Object)", "x": 300, "y": 110,
+      "in": [{ "id": "a", "name": "A" }, { "id": "b", "name": "B" }],
+      "out": [{ "id": "rv", "name": "Return Value", "type": "bool" }] },
+    { "id": "pawn", "kind": "pure", "title": "Get Player Pawn", "x": 0, "y": 210,
+      "in": [{ "id": "idx", "name": "Player Index", "type": "int", "value": "0" }],
+      "out": [{ "id": "rv", "name": "Return Value" }] },
+    { "id": "br", "kind": "call", "title": "Branch", "x": 520, "y": 0,
+      "in": [{ "id": "in", "exec": true }, { "id": "cond", "name": "Condition", "type": "bool" }],
+      "out": [{ "id": "t", "name": "True", "exec": true }, { "id": "f", "name": "False", "exec": true }] },
+    { "id": "set", "kind": "set", "title": "IsOpen", "x": 110, "y": 390,
+      "in": [{ "id": "in", "exec": true }, { "id": "v", "name": "IsOpen", "type": "bool", "value": "true" }],
+      "out": [{ "id": "then", "exec": true }] },
+    { "id": "loc", "kind": "pure", "title": "Get Actor Location", "x": 40, "y": 530,
+      "in": [{ "id": "t", "name": "Target", "value": "self" }],
+      "out": [{ "id": "rv", "name": "Return Value", "type": "Vector" }] },
+    { "id": "post", "kind": "call", "title": "Post Event At Location", "subtitle": "Ak Gameplay Statics", "x": 370, "y": 390,
+      "in": [
+        { "id": "in", "exec": true },
+        { "id": "ev", "name": "Ak Event", "type": "Ak Audio Event", "value": "SFX_IO_BunkerDoor_01_Open" },
+        { "id": "loc", "name": "Location", "type": "Vector" },
+        { "id": "rot", "name": "Orientation", "type": "Rotator" }
+      ],
+      "out": [{ "id": "then", "exec": true }, { "id": "rv", "name": "Return Value", "type": "int" }] }
+  ],
+  "links": [
+    ["ov.then", "br.in"],
+    ["ov.other", "eq.a"],
+    ["pawn.rv", "eq.b"],
+    ["eq.rv", "br.cond"],
+    ["br.t", "set.in"],
+    ["set.then", "post.in"],
+    ["loc.rv", "post.loc"]
+  ],
+  "badges": [
+    { "n": 1, "at": "eq" },
+    { "n": 2, "at": "set.v" },
+    { "n": 3, "at": "post.ev" }
+  ],
+  "labels": [
+    { "x": 370, "y": 586, "text": "Then: the one Move Component To of the next figure" }
+  ]
+}

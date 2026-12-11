@@ -1,0 +1,30 @@
+{
+  "out": "public/media/blueprints/bp-guide-host-component-finds-host.svg",
+  "nodes": [
+    { "id": "fe", "kind": "input", "title": "Frame", "x": 0, "y": 0, "out": [{ "id": "then", "exec": true }] },
+    { "id": "hv", "kind": "get", "title": "Host", "x": 0, "y": 110, "out": [{ "id": "v", "type": "BP_MyMod_Host" }] },
+    { "id": "iv", "kind": "pure", "title": "Is Valid", "subtitle": "Kismet System Library", "x": 180, "y": 100, "in": [{ "id": "o", "name": "Object", "type": "Object" }], "out": [{ "id": "rv", "name": "Return Value", "type": "bool" }] },
+    { "id": "br", "kind": "call", "title": "Branch", "x": 470, "y": 0, "in": [{ "id": "in", "exec": true },{ "id": "c", "name": "Condition", "type": "bool" }], "out": [{ "id": "t", "name": "True", "exec": true },{ "id": "f", "name": "False", "exec": true }] },
+    { "id": "go", "kind": "pure", "title": "Get Owner", "subtitle": "Actor Component", "x": 0, "y": 260, "in": [{ "id": "tg", "name": "Target", "type": "Actor Component", "value": "self" }], "out": [{ "id": "rv", "name": "Return Value", "type": "Actor" }] },
+    { "id": "ca", "kind": "call", "title": "Cast To BP_MyMod_Host", "x": 420, "y": 240, "in": [{ "id": "in", "exec": true },{ "id": "o", "name": "Object", "type": "Object" }], "out": [{ "id": "then", "exec": true },{ "id": "fail", "name": "Cast Failed", "exec": true },{ "id": "as", "name": "As BP My Mod Host", "type": "BP_MyMod_Host" }] },
+    { "id": "sh", "kind": "set", "title": "Host", "x": 440, "y": 400, "in": [{ "id": "in", "exec": true },{ "id": "v", "name": "Host", "type": "BP_MyMod_Host" }], "out": [{ "id": "then", "exec": true },{ "id": "o", "type": "BP_MyMod_Host" }] }
+  ],
+  "links": [
+    ["fe.then", "br.in"],
+    ["hv.v", "iv.o"],
+    ["iv.rv", "br.c"],
+    ["br.f", "ca.in"],
+    ["go.rv", "ca.o"],
+    ["ca.then", "sh.in"],
+    ["ca.as", "sh.v"]
+  ],
+  "labels": [
+    { "x": 664, "y": 50, "text": "True: carry on" }
+  ],
+  "badges": [
+    { "n": 1, "at": "iv" },
+    { "n": 2, "at": "go" },
+    { "n": 3, "at": "ca" },
+    { "n": 4, "at": "sh" }
+  ]
+}

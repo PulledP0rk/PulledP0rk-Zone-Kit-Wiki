@@ -1,0 +1,133 @@
+{
+ "out": "public/media/animation/bp-barrel-loop.svg",
+ "nodes": [
+  {
+   "id": "ev",
+   "kind": "event",
+   "title": "Event Blueprint Update Animation",
+   "x": 0,
+   "y": 0,
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    },
+    {
+     "id": "dt",
+     "name": "Delta Time X",
+     "type": "float"
+    }
+   ]
+  },
+  {
+   "id": "own",
+   "kind": "pure",
+   "title": "Get Owning Component",
+   "x": 0,
+   "y": 130,
+   "in": [
+    {
+     "id": "t",
+     "name": "Target",
+     "value": "self"
+    }
+   ],
+   "out": [
+    {
+     "id": "rv",
+     "name": "Return Value"
+    }
+   ]
+  },
+  {
+   "id": "kids",
+   "kind": "pure",
+   "title": "Get Children Components",
+   "x": 236,
+   "y": 130,
+   "in": [
+    {
+     "id": "t",
+     "name": "Target"
+    },
+    {
+     "id": "all",
+     "name": "Include All Descendants",
+     "value": "false"
+    }
+   ],
+   "out": [
+    {
+     "id": "ch",
+     "name": "Children"
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "kind": "macro",
+   "title": "For Each Loop",
+   "x": 476,
+   "y": 0,
+   "in": [
+    {
+     "id": "in",
+     "exec": true,
+     "name": "Exec"
+    },
+    {
+     "id": "arr",
+     "name": "Array"
+    }
+   ],
+   "out": [
+    {
+     "id": "body",
+     "exec": true,
+     "name": "Loop Body"
+    },
+    {
+     "id": "el",
+     "name": "Array Element"
+    },
+    {
+     "id": "ix",
+     "name": "Array Index"
+    },
+    {
+     "id": "done",
+     "exec": true,
+     "name": "Completed"
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "ev.then",
+   "loop.in"
+  ],
+  [
+   "own.rv",
+   "kids.t"
+  ],
+  [
+   "kids.ch",
+   "loop.arr"
+  ]
+ ],
+ "badges": [
+  {
+   "n": 1,
+   "at": "ev"
+  },
+  {
+   "n": 2,
+   "at": "own"
+  },
+  {
+   "n": 3,
+   "at": "loop.body"
+  }
+ ]
+}

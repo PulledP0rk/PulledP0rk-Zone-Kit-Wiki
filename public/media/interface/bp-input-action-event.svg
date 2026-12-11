@@ -1,0 +1,43 @@
+<svg viewBox="0 0 800 315" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line dg-line--bright" d="M359 96 C405 96 405 113 451 113"/>
+  <path class="dg-line" d="M289 280.5 C370 280.5 370 137 451 137"/>
+  <rect class="dg-plate" x="12" y="12" width="346" height="196" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="346" height="196" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="32">Event</text>
+  <text class="dg-title" x="22" y="48">EnhancedInputAction IA_MyMod_Inspect</text>
+  <path class="dg-line dg-line--faint" d="M12 58 H358"/>
+  <path class="dg-line dg-line--bright" d="M347 67 H353 L358 72 L353 77 H347 Z"/>
+  <text class="dg-small dg-small--bright" x="342" y="76" text-anchor="end">Triggered</text>
+  <path class="dg-glyph" d="M347 91 H353 L358 96 L353 101 H347 Z"/>
+  <text class="dg-small dg-small--bright" x="342" y="100" text-anchor="end">Started</text>
+  <path class="dg-line dg-line--bright" d="M347 115 H353 L358 120 L353 125 H347 Z"/>
+  <text class="dg-small dg-small--bright" x="342" y="124" text-anchor="end">Ongoing</text>
+  <path class="dg-line dg-line--bright" d="M347 139 H353 L358 144 L353 149 H347 Z"/>
+  <text class="dg-small dg-small--bright" x="342" y="148" text-anchor="end">Canceled</text>
+  <path class="dg-line dg-line--bright" d="M347 163 H353 L358 168 L353 173 H347 Z"/>
+  <text class="dg-small dg-small--bright" x="342" y="172" text-anchor="end">Completed</text>
+  <circle class="dg-ring" cx="352" cy="192" r="4"/>
+  <text class="dg-small dg-small--bright" x="342" y="196" text-anchor="end">Action Value</text>
+  <text class="dg-mono" x="263" y="196" text-anchor="end">bool</text>
+  <rect class="dg-plate" x="72" y="262" width="216" height="37" rx="4"/>
+  <rect class="dg-line" x="72" y="262" width="216" height="37" rx="4"/>
+  <text class="dg-title" x="82" y="285.5">Inspect</text>
+  <text class="dg-mono" x="156" y="285.5">BPC_MyMod_Inspect</text>
+  <circle class="dg-glyph" cx="282" cy="280.5" r="4"/>
+  <rect class="dg-plate" x="452" y="52" width="202" height="101" rx="4"/>
+  <rect class="dg-line" x="452" y="52" width="202" height="101" rx="4"/>
+  <text class="dg-title" x="462" y="75">Toggle</text>
+  <text class="dg-small" x="462" y="89">Target is BPC My Mod Inspect</text>
+  <path class="dg-line dg-line--faint" d="M452 99 H654"/>
+  <path class="dg-glyph" d="M453 108 H459 L464 113 L459 118 H453 Z"/>
+  <circle class="dg-glyph" cx="458" cy="137" r="4"/>
+  <text class="dg-small dg-small--bright" x="468" y="141">Target</text>
+  <text class="dg-mono" x="516" y="141">BPC_MyMod_Inspect</text>
+  <path class="dg-line dg-line--bright" d="M643 108 H649 L654 113 L649 118 H643 Z"/>
+  <circle class="dg-badge" cx="354" cy="10" r="9"/>
+  <text class="dg-badge-text" x="354" y="14" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="376" cy="96" r="9"/>
+  <text class="dg-badge-text" x="376" y="100" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="650" cy="50" r="9"/>
+  <text class="dg-badge-text" x="650" y="54" text-anchor="middle">3</text>
+</svg>

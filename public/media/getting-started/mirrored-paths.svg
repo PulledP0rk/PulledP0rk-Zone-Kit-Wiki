@@ -1,0 +1,21 @@
+<svg viewBox="0 0 800 176" xmlns="http://www.w3.org/2000/svg">
+  <!-- the game's own file -->
+  <text class="dg-eyebrow" x="54" y="24">The game's file</text>
+  <text class="dg-path" x="318" y="50" text-anchor="end" textLength="136">Stalker2\Content\</text>
+  <text class="dg-path dg-path--bright" x="318" y="50" textLength="280">GameLite\GameData\CoreVariables.cfg</text>
+
+  <!-- what the two paths share -->
+  <path class="dg-line dg-line--faint" d="M318.5 60 V112 M598.5 60 V112"/>
+  <text class="dg-eyebrow" x="458" y="90" text-anchor="middle">Same folders, same name</text>
+
+  <!-- your patch -->
+  <text class="dg-eyebrow" x="54" y="104">Your patch</text>
+  <text class="dg-path" x="318" y="130" text-anchor="end" textLength="264">Stalker2\Mods\MyFirstMod\Content\</text>
+  <text class="dg-path dg-path--bright" x="318" y="130" textLength="280">GameLite\GameData\CoreVariables.cfg</text>
+  <text class="dg-path dg-path--bright" x="598" y="130" textLength="136">_patch_MyFirstMod</text>
+
+  <path class="dg-line dg-line--faint" d="M54.5 140 v6.5 H317.5 v-6.5"/>
+  <text class="dg-small" x="186" y="166" text-anchor="middle">Your mod's Content folder</text>
+  <path class="dg-line dg-line--bright" d="M598.5 140 v6.5 H733.5 v-6.5"/>
+  <text class="dg-small dg-small--bright" x="666" y="166" text-anchor="middle">An ending of your own</text>
+</svg>

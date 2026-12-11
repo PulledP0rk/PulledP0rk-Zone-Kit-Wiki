@@ -1,0 +1,55 @@
+<svg viewBox="0 0 800 296" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line dg-line--bright" d="M161 72 C346 72 346 59 531 59"/>
+  <path class="dg-line" d="M466 216 C505 216 492 107 531 107"/>
+  <rect class="dg-plate" x="12" y="12" width="148" height="76" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="148" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="32">Custom event</text>
+  <text class="dg-title" x="22" y="48">SayReady</text>
+  <path class="dg-line dg-line--faint" d="M12 58 H160"/>
+  <path class="dg-glyph" d="M149 67 H155 L160 72 L155 77 H149 Z"/>
+  <rect class="dg-plate" x="12" y="142" width="453" height="138" rx="4"/>
+  <rect class="dg-line" x="12" y="142" width="453" height="138" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="162">Pure</text>
+  <text class="dg-title" x="22" y="178">Find Text in Live Table (Advanced)</text>
+  <text class="dg-small" x="22" y="192">Kismet Text Library: FindTextInLocalizationTable</text>
+  <path class="dg-line dg-line--faint" d="M12 202 H465"/>
+  <circle class="dg-ring" cx="18" cy="216" r="4"/>
+  <text class="dg-small dg-small--bright" x="28" y="220">Namespace</text>
+  <text class="dg-mono" x="95" y="220">string</text>
+  <rect class="dg-line dg-line--faint" x="143" y="207" width="181" height="18" rx="2"/>
+  <text class="dg-mono" x="149" y="220">ST_S2BaseGameLocalization</text>
+  <circle class="dg-ring" cx="18" cy="240" r="4"/>
+  <text class="dg-small dg-small--bright" x="28" y="244">Key</text>
+  <text class="dg-mono" x="58" y="244">string</text>
+  <rect class="dg-line dg-line--faint" x="106" y="231" width="149" height="18" rx="2"/>
+  <text class="dg-mono" x="112" y="244">sid_misc_mymod_ready</text>
+  <circle class="dg-ring" cx="18" cy="264" r="4"/>
+  <text class="dg-small dg-small--bright" x="28" y="268">Source String</text>
+  <text class="dg-mono" x="116" y="268">string</text>
+  <circle class="dg-glyph" cx="459" cy="216" r="4"/>
+  <text class="dg-small dg-small--bright" x="449" y="220" text-anchor="end">Out Text</text>
+  <text class="dg-mono" x="389" y="220" text-anchor="end">text</text>
+  <circle class="dg-ring" cx="459" cy="240" r="4"/>
+  <text class="dg-small dg-small--bright" x="449" y="244" text-anchor="end">Return Value</text>
+  <text class="dg-mono" x="367" y="244" text-anchor="end">bool</text>
+  <rect class="dg-plate" x="532" y="12" width="219" height="111" rx="4"/>
+  <rect class="dg-line" x="532" y="12" width="219" height="111" rx="4"/>
+  <text class="dg-title" x="542" y="35">Notify</text>
+  <path class="dg-line dg-line--faint" d="M532 45 H751"/>
+  <path class="dg-glyph" d="M533 54 H539 L544 59 L539 64 H533 Z"/>
+  <circle class="dg-ring" cx="538" cy="83" r="4"/>
+  <text class="dg-small dg-small--bright" x="548" y="87">Target</text>
+  <text class="dg-mono" x="596" y="87">BP_MyMod_Host</text>
+  <rect class="dg-line dg-line--faint" x="697" y="74" width="38" height="18" rx="2"/>
+  <text class="dg-mono" x="703" y="87">self</text>
+  <circle class="dg-glyph" cx="538" cy="107" r="4"/>
+  <text class="dg-small dg-small--bright" x="548" y="111">Message</text>
+  <text class="dg-mono" x="603" y="111">text</text>
+  <path class="dg-line dg-line--bright" d="M740 54 H746 L751 59 L746 64 H740 Z"/>
+  <circle class="dg-badge" cx="-6" cy="216" r="9"/>
+  <text class="dg-badge-text" x="-6" y="220" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="-6" cy="240" r="9"/>
+  <text class="dg-badge-text" x="-6" y="244" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="483" cy="240" r="9"/>
+  <text class="dg-badge-text" x="483" y="244" text-anchor="middle">3</text>
+</svg>

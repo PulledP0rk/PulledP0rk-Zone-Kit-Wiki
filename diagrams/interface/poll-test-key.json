@@ -1,0 +1,169 @@
+{
+  "out": "public/media/interface/bp-poll-test-key.svg",
+  "nodes": [
+    {
+      "id": "ev",
+      "kind": "event",
+      "title": "Event Tick",
+      "x": 0,
+      "y": 270,
+      "out": [
+        {
+          "id": "then",
+          "exec": true
+        },
+        {
+          "id": "dt",
+          "name": "Delta Seconds",
+          "type": "float"
+        }
+      ]
+    },
+    {
+      "id": "pc",
+      "kind": "pure",
+      "title": "Get Player Controller",
+      "x": 0,
+      "y": 0,
+      "in": [
+        {
+          "id": "i",
+          "name": "Player Index",
+          "type": "int",
+          "value": "0"
+        }
+      ],
+      "out": [
+        {
+          "id": "rv",
+          "name": "Return Value",
+          "type": "Player Controller"
+        }
+      ]
+    },
+    {
+      "id": "wk",
+      "kind": "pure",
+      "title": "Was Input Key Just Pressed",
+      "x": 398,
+      "y": 0,
+      "in": [
+        {
+          "id": "t",
+          "name": "Target"
+        },
+        {
+          "id": "k",
+          "name": "Key",
+          "type": "Key",
+          "value": "F7"
+        }
+      ],
+      "out": [
+        {
+          "id": "rv",
+          "name": "Return Value",
+          "type": "bool"
+        }
+      ]
+    },
+    {
+      "id": "br",
+      "kind": "call",
+      "title": "Branch",
+      "width": 168,
+      "x": 220,
+      "y": 270,
+      "in": [
+        {
+          "id": "in",
+          "exec": true
+        },
+        {
+          "id": "c",
+          "name": "Condition",
+          "type": "bool"
+        }
+      ],
+      "out": [
+        {
+          "id": "t",
+          "name": "True",
+          "exec": true
+        },
+        {
+          "id": "f",
+          "name": "False",
+          "exec": true
+        }
+      ]
+    },
+    {
+      "id": "ex",
+      "kind": "call",
+      "title": "Execute Console Command",
+      "subtitle": "Kismet System Library",
+      "x": 470,
+      "y": 270,
+      "in": [
+        {
+          "id": "in",
+          "exec": true
+        },
+        {
+          "id": "cmd",
+          "name": "Command",
+          "type": "string",
+          "value": "XSpawnItemNearPlayerBySID GunAK74_ST"
+        },
+        {
+          "id": "pl",
+          "name": "Specific Player",
+          "type": "Player Controller"
+        }
+      ],
+      "out": [
+        {
+          "id": "then",
+          "exec": true
+        }
+      ]
+    }
+  ],
+  "links": [
+    [
+      "ev.then",
+      "br.in"
+    ],
+    [
+      "pc.rv",
+      "wk.t"
+    ],
+    [
+      "wk.rv",
+      "br.c"
+    ],
+    [
+      "br.t",
+      "ex.in"
+    ],
+    [
+      "pc.rv",
+      "ex.pl"
+    ]
+  ],
+  "badges": [
+    {
+      "n": 1,
+      "at": "ev"
+    },
+    {
+      "n": 2,
+      "at": "wk.k"
+    },
+    {
+      "n": 3,
+      "at": "ex.cmd"
+    }
+  ]
+}

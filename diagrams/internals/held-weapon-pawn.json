@@ -1,0 +1,20 @@
+{
+  "out": "public/media/internals/bp-held-weapon-pawn.svg",
+  "nodes": [
+    { "id": "ev", "kind": "event", "title": "Event BeginPlay", "x": 0, "y": 0,
+      "out": [{ "id": "then", "exec": true }] },
+    { "id": "pp", "kind": "pure", "title": "Get Player Pawn", "subtitle": "Gameplay Statics", "x": 0, "y": 100,
+      "in": [{ "id": "idx", "name": "Player Index", "type": "int", "value": "0" }],
+      "out": [{ "id": "rv", "name": "Return Value", "type": "Pawn" }] },
+    { "id": "cast", "kind": "call", "title": "Cast To Obj", "x": 330, "y": 0,
+      "in": [{ "id": "in", "exec": true }, { "id": "obj", "name": "Object", "type": "Object" }],
+      "out": [{ "id": "then", "exec": true }, { "id": "fail", "exec": true, "name": "Cast Failed" }, { "id": "as", "name": "As Obj", "type": "Obj" }] },
+    { "id": "set", "kind": "set", "title": "Pawn", "x": 590, "y": 0,
+      "in": [{ "id": "in", "exec": true }, { "id": "v", "name": "Pawn", "type": "Obj" }],
+      "out": [{ "id": "then", "exec": true }, { "id": "vo", "type": "Obj" }] }
+  ],
+  "links": [
+    ["ev.then", "cast.in"], ["pp.rv", "cast.obj"], ["cast.then", "set.in"], ["cast.as", "set.v"]
+  ],
+  "badges": [{ "n": 1, "at": "pp" }, { "n": 2, "at": "cast" }, { "n": 3, "at": "set" }]
+}

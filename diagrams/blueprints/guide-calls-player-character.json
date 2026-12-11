@@ -1,0 +1,30 @@
+{
+  "out": "public/media/blueprints/bp-guide-calls-player-character.svg",
+  "nodes": [
+    { "id": "ev", "kind": "custom", "title": "TryInspect", "x": 0, "y": 0, "out": [{ "id": "then", "exec": true }] },
+    { "id": "pp", "kind": "pure", "title": "Get Player Pawn", "x": 0, "y": 110, "in": [{ "id": "idx", "name": "Player Index", "type": "int", "value": "0" }], "out": [{ "id": "rv", "name": "Return Value", "type": "Pawn" }] },
+    { "id": "ca", "kind": "call", "title": "Cast To Obj", "x": 330, "y": 0, "in": [{ "id": "in", "exec": true },{ "id": "o", "name": "Object", "type": "Object" }], "out": [{ "id": "then", "exec": true },{ "id": "fail", "name": "Cast Failed", "exec": true },{ "id": "as", "name": "As Obj", "type": "Obj" }] },
+    { "id": "st", "kind": "set", "title": "Pawn", "x": 580, "y": 0, "in": [{ "id": "in", "exec": true },{ "id": "v", "name": "Pawn", "type": "Obj" }], "out": [{ "id": "then", "exec": true },{ "id": "o", "type": "Obj" }] },
+    { "id": "ia", "kind": "pure", "title": "Is Aiming", "subtitle": "Obj", "x": 300, "y": 200, "in": [{ "id": "t", "name": "Target", "type": "Obj" }], "out": [{ "id": "rv", "name": "Return Value", "type": "bool" }] },
+    { "id": "br", "kind": "call", "title": "Branch", "x": 580, "y": 170, "in": [{ "id": "in", "exec": true },{ "id": "c", "name": "Condition", "type": "bool" }], "out": [{ "id": "t", "name": "True", "exec": true },{ "id": "f", "name": "False", "exec": true }] },
+    { "id": "pv", "kind": "get", "title": "Pawn", "x": 110, "y": 236, "out": [{ "id": "v", "type": "Obj" }] }
+  ],
+  "links": [
+    ["ev.then", "ca.in"],
+    ["pp.rv", "ca.o"],
+    ["ca.then", "st.in"],
+    ["ca.as", "st.v"],
+    ["st.then", "br.in"],
+    ["pv.v", "ia.t"],
+    ["ia.rv", "br.c"]
+  ],
+  "labels": [
+    { "x": 590, "y": 276, "text": "True: aiming, stop here" },
+    { "x": 590, "y": 292, "text": "False: carry on" }
+  ],
+  "badges": [
+    { "n": 1, "at": "ca" },
+    { "n": 2, "at": "st" },
+    { "n": 3, "at": "ia" }
+  ]
+}

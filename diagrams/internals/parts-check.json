@@ -1,0 +1,186 @@
+{
+ "out": "public/media/internals/bp-parts-check.svg",
+ "nodes": [
+  {
+   "id": "fn",
+   "kind": "input",
+   "title": "Check Build",
+   "x": 0,
+   "y": 0,
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    }
+   ]
+  },
+  {
+   "id": "parts",
+   "kind": "get",
+   "title": "Parts",
+   "width": 84,
+   "x": 0,
+   "y": 92,
+   "out": [
+    {
+     "id": "v"
+    }
+   ]
+  },
+  {
+   "id": "has",
+   "kind": "pure",
+   "title": "CONTAINS",
+   "subtitle": "Contains Item (array)",
+   "x": 0,
+   "y": 160,
+   "in": [
+    {
+     "id": "arr",
+     "name": "Target Array"
+    },
+    {
+     "id": "item",
+     "name": "Item to Find",
+     "value": "SM_BadStock"
+    }
+   ],
+   "out": [
+    {
+     "id": "rv",
+     "name": "Return Value"
+    }
+   ]
+  },
+  {
+   "id": "br",
+   "kind": "call",
+   "title": "Branch",
+   "x": 212,
+   "y": 0,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    },
+    {
+     "id": "c",
+     "name": "Condition"
+    }
+   ],
+   "out": [
+    {
+     "id": "t",
+     "exec": true,
+     "name": "True"
+    },
+    {
+     "id": "f",
+     "exec": true,
+     "name": "False"
+    }
+   ]
+  },
+  {
+   "id": "pawn",
+   "kind": "get",
+   "title": "Pawn",
+   "width": 64,
+   "x": 286,
+   "y": 130,
+   "out": [
+    {
+     "id": "v"
+    }
+   ]
+  },
+  {
+   "id": "rm",
+   "kind": "call",
+   "title": "Remove Weapon From Hands",
+   "x": 371,
+   "y": 0,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    },
+    {
+     "id": "t",
+     "name": "Target"
+    }
+   ],
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    }
+   ]
+  },
+  {
+   "id": "set",
+   "kind": "set",
+   "title": "Put Away Pending",
+   "width": 168,
+   "x": 606,
+   "y": 0,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    },
+    {
+     "id": "v",
+     "name": "Put Away Pending",
+     "value": "true"
+    }
+   ],
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "fn.then",
+   "br.in"
+  ],
+  [
+   "parts.v",
+   "has.arr"
+  ],
+  [
+   "has.rv",
+   "br.c"
+  ],
+  [
+   "br.t",
+   "rm.in"
+  ],
+  [
+   "pawn.v",
+   "rm.t"
+  ],
+  [
+   "rm.then",
+   "set.in"
+  ]
+ ],
+ "badges": [
+  {
+   "n": 1,
+   "at": "has"
+  },
+  {
+   "n": 2,
+   "at": "rm"
+  },
+  {
+   "n": 3,
+   "at": "set"
+  }
+ ]
+}

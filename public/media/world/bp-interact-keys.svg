@@ -1,0 +1,65 @@
+<svg viewBox="0 0 800 428" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line" d="M283 72 C322 72 262 72 301 72"/>
+  <path class="dg-line" d="M660 72 C797.5 72 243.5 222 381 222"/>
+  <path class="dg-line" d="M640 222 C679 222 608 396 647 396"/>
+  <path class="dg-line dg-line--bright" d="M160 372 C403.5 372 403.5 372 647 372"/>
+  <rect class="dg-plate" x="12" y="12" width="270" height="76" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="270" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="32">Pure</text>
+  <text class="dg-title" x="22" y="48">Get Player Controller</text>
+  <path class="dg-line dg-line--faint" d="M12 58 H282"/>
+  <circle class="dg-ring" cx="18" cy="72" r="4"/>
+  <text class="dg-small dg-small--bright" x="28" y="76">Player Index</text>
+  <text class="dg-mono" x="110" y="76">int</text>
+  <rect class="dg-line dg-line--faint" x="137" y="63" width="20" height="18" rx="2"/>
+  <text class="dg-mono" x="143" y="76">0</text>
+  <circle class="dg-glyph" cx="276" cy="72" r="4"/>
+  <text class="dg-small dg-small--bright" x="266" y="76" text-anchor="end">Return Value</text>
+  <rect class="dg-plate" x="302" y="12" width="357" height="76" rx="4"/>
+  <rect class="dg-line" x="302" y="12" width="357" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="312" y="32">Pure</text>
+  <text class="dg-title" x="312" y="48">Get EnhancedInputLocalPlayerSubsystem</text>
+  <path class="dg-line dg-line--faint" d="M302 58 H659"/>
+  <circle class="dg-glyph" cx="308" cy="72" r="4"/>
+  <text class="dg-small dg-small--bright" x="318" y="76">Player Controller</text>
+  <text class="dg-mono" x="425" y="76">Player Controller</text>
+  <circle class="dg-glyph" cx="653" cy="72" r="4"/>
+  <text class="dg-small dg-small--bright" x="643" y="76" text-anchor="end">Return Value</text>
+  <rect class="dg-plate" x="382" y="162" width="257" height="100" rx="4"/>
+  <rect class="dg-line" x="382" y="162" width="257" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="392" y="182">Pure</text>
+  <text class="dg-title" x="392" y="198">Query Keys Mapped To Action</text>
+  <path class="dg-line dg-line--faint" d="M382 208 H639"/>
+  <circle class="dg-glyph" cx="388" cy="222" r="4"/>
+  <text class="dg-small dg-small--bright" x="398" y="226">Target</text>
+  <circle class="dg-ring" cx="388" cy="246" r="4"/>
+  <text class="dg-small dg-small--bright" x="398" y="250">Action</text>
+  <text class="dg-mono" x="444" y="250">Input Action</text>
+  <rect class="dg-line dg-line--faint" x="532" y="237" width="91" height="18" rx="2"/>
+  <text class="dg-mono" x="538" y="250">IA_Interact</text>
+  <circle class="dg-glyph" cx="633" cy="222" r="4"/>
+  <text class="dg-small dg-small--bright" x="623" y="226" text-anchor="end">Return Value</text>
+  <text class="dg-mono" x="541" y="226" text-anchor="end">Key array</text>
+  <rect class="dg-plate" x="12" y="312" width="147" height="76" rx="4"/>
+  <rect class="dg-line" x="12" y="312" width="147" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="332">Event</text>
+  <text class="dg-title" x="22" y="348">Event BeginPlay</text>
+  <path class="dg-line dg-line--faint" d="M12 358 H159"/>
+  <path class="dg-glyph" d="M148 367 H154 L159 372 L154 377 H148 Z"/>
+  <rect class="dg-plate" x="648" y="312" width="132" height="100" rx="4"/>
+  <rect class="dg-line" x="648" y="312" width="132" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="658" y="332">Set</text>
+  <text class="dg-title" x="658" y="348">Keys</text>
+  <path class="dg-line dg-line--faint" d="M648 358 H780"/>
+  <path class="dg-glyph" d="M649 367 H655 L660 372 L655 377 H649 Z"/>
+  <circle class="dg-glyph" cx="654" cy="396" r="4"/>
+  <text class="dg-small dg-small--bright" x="664" y="400">Keys</text>
+  <text class="dg-mono" x="700" y="400">Key array</text>
+  <path class="dg-line dg-line--bright" d="M769 367 H775 L780 372 L775 377 H769 Z"/>
+  <circle class="dg-badge" cx="655" cy="10" r="9"/>
+  <text class="dg-badge-text" x="655" y="14" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="364" cy="246" r="9"/>
+  <text class="dg-badge-text" x="364" y="250" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="630" cy="396" r="9"/>
+  <text class="dg-badge-text" x="630" y="400" text-anchor="middle">3</text>
+</svg>

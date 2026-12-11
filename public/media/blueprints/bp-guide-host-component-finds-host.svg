@@ -1,0 +1,93 @@
+<svg viewBox="0 0 800 528" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line dg-line--bright" d="M183 72 C332 72 332 59 481 59"/>
+  <path class="dg-line" d="M174 140.5 C213 140.5 152 186 191 186"/>
+  <path class="dg-line" d="M460 186 C499 186 442 83 481 83"/>
+  <path class="dg-line dg-line--bright" d="M669 83 C786 83 314 299 431 299"/>
+  <path class="dg-line" d="M397 346 C436 346 392 323 431 323"/>
+  <path class="dg-line dg-line--bright" d="M674 299 C783.5 299 341.5 472 451 472"/>
+  <path class="dg-line" d="M674 347 C783.5 347 341.5 496 451 496"/>
+  <rect class="dg-plate" x="12" y="12" width="170" height="76" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="170" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="32">Function input</text>
+  <text class="dg-title" x="22" y="48">Frame</text>
+  <path class="dg-line dg-line--faint" d="M12 58 H182"/>
+  <path class="dg-glyph" d="M171 67 H177 L182 72 L177 77 H171 Z"/>
+  <rect class="dg-plate" x="12" y="122" width="161" height="37" rx="4"/>
+  <rect class="dg-line" x="12" y="122" width="161" height="37" rx="4"/>
+  <text class="dg-title" x="22" y="145.5">Host</text>
+  <text class="dg-mono" x="70" y="145.5">BP_MyMod_Host</text>
+  <circle class="dg-glyph" cx="167" cy="140.5" r="4"/>
+  <rect class="dg-plate" x="192" y="112" width="267" height="90" rx="4"/>
+  <rect class="dg-line" x="192" y="112" width="267" height="90" rx="4"/>
+  <text class="dg-eyebrow" x="202" y="132">Pure</text>
+  <text class="dg-title" x="202" y="148">Is Valid</text>
+  <text class="dg-small" x="202" y="162">Kismet System Library</text>
+  <path class="dg-line dg-line--faint" d="M192 172 H459"/>
+  <circle class="dg-glyph" cx="198" cy="186" r="4"/>
+  <text class="dg-small dg-small--bright" x="208" y="190">Object</text>
+  <text class="dg-mono" x="256" y="190">Object</text>
+  <circle class="dg-glyph" cx="453" cy="186" r="4"/>
+  <text class="dg-small dg-small--bright" x="443" y="190" text-anchor="end">Return Value</text>
+  <text class="dg-mono" x="361" y="190" text-anchor="end">bool</text>
+  <rect class="dg-plate" x="482" y="12" width="186" height="87" rx="4"/>
+  <rect class="dg-line" x="482" y="12" width="186" height="87" rx="4"/>
+  <text class="dg-title" x="492" y="35">Branch</text>
+  <path class="dg-line dg-line--faint" d="M482 45 H668"/>
+  <path class="dg-glyph" d="M483 54 H489 L494 59 L489 64 H483 Z"/>
+  <circle class="dg-glyph" cx="488" cy="83" r="4"/>
+  <text class="dg-small dg-small--bright" x="498" y="87">Condition</text>
+  <text class="dg-mono" x="559" y="87">bool</text>
+  <path class="dg-line dg-line--bright" d="M657 54 H663 L668 59 L663 64 H657 Z"/>
+  <text class="dg-small dg-small--bright" x="652" y="63" text-anchor="end">True</text>
+  <path class="dg-glyph" d="M657 78 H663 L668 83 L663 88 H657 Z"/>
+  <text class="dg-small dg-small--bright" x="652" y="87" text-anchor="end">False</text>
+  <rect class="dg-plate" x="12" y="272" width="384" height="90" rx="4"/>
+  <rect class="dg-line" x="12" y="272" width="384" height="90" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="292">Pure</text>
+  <text class="dg-title" x="22" y="308">Get Owner</text>
+  <text class="dg-small" x="22" y="322">Actor Component</text>
+  <path class="dg-line dg-line--faint" d="M12 332 H396"/>
+  <circle class="dg-ring" cx="18" cy="346" r="4"/>
+  <text class="dg-small dg-small--bright" x="28" y="350">Target</text>
+  <text class="dg-mono" x="76" y="350">Actor Component</text>
+  <rect class="dg-line dg-line--faint" x="188" y="337" width="38" height="18" rx="2"/>
+  <text class="dg-mono" x="194" y="350">self</text>
+  <circle class="dg-glyph" cx="390" cy="346" r="4"/>
+  <text class="dg-small dg-small--bright" x="380" y="350" text-anchor="end">Return Value</text>
+  <text class="dg-mono" x="298" y="350" text-anchor="end">Actor</text>
+  <rect class="dg-plate" x="432" y="252" width="241" height="111" rx="4"/>
+  <rect class="dg-line" x="432" y="252" width="241" height="111" rx="4"/>
+  <text class="dg-title" x="442" y="275">Cast To BP_MyMod_Host</text>
+  <path class="dg-line dg-line--faint" d="M432 285 H673"/>
+  <path class="dg-glyph" d="M433 294 H439 L444 299 L439 304 H433 Z"/>
+  <circle class="dg-glyph" cx="438" cy="323" r="4"/>
+  <text class="dg-small dg-small--bright" x="448" y="327">Object</text>
+  <text class="dg-mono" x="496" y="327">Object</text>
+  <path class="dg-glyph" d="M662 294 H668 L673 299 L668 304 H662 Z"/>
+  <path class="dg-line dg-line--bright" d="M662 318 H668 L673 323 L668 328 H662 Z"/>
+  <text class="dg-small dg-small--bright" x="657" y="327" text-anchor="end">Cast Failed</text>
+  <circle class="dg-glyph" cx="667" cy="347" r="4"/>
+  <text class="dg-small dg-small--bright" x="657" y="351" text-anchor="end">As BP My Mod Host</text>
+  <text class="dg-mono" x="541" y="351" text-anchor="end">BP_MyMod_Host</text>
+  <rect class="dg-plate" x="452" y="412" width="299" height="100" rx="4"/>
+  <rect class="dg-line" x="452" y="412" width="299" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="462" y="432">Set</text>
+  <text class="dg-title" x="462" y="448">Host</text>
+  <path class="dg-line dg-line--faint" d="M452 458 H751"/>
+  <path class="dg-glyph" d="M453 467 H459 L464 472 L459 477 H453 Z"/>
+  <circle class="dg-glyph" cx="458" cy="496" r="4"/>
+  <text class="dg-small dg-small--bright" x="468" y="500">Host</text>
+  <text class="dg-mono" x="504" y="500">BP_MyMod_Host</text>
+  <path class="dg-line dg-line--bright" d="M740 467 H746 L751 472 L746 477 H740 Z"/>
+  <circle class="dg-ring" cx="745" cy="496" r="4"/>
+  <text class="dg-mono" x="735" y="500" text-anchor="end">BP_MyMod_Host</text>
+  <circle class="dg-badge" cx="455" cy="110" r="9"/>
+  <text class="dg-badge-text" x="455" y="114" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="392" cy="270" r="9"/>
+  <text class="dg-badge-text" x="392" y="274" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="669" cy="250" r="9"/>
+  <text class="dg-badge-text" x="669" y="254" text-anchor="middle">3</text>
+  <circle class="dg-badge" cx="747" cy="410" r="9"/>
+  <text class="dg-badge-text" x="747" y="414" text-anchor="middle">4</text>
+  <text class="dg-small" x="676" y="62">True: carry on</text>
+</svg>

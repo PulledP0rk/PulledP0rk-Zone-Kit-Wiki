@@ -1,0 +1,19 @@
+{
+  "out": "public/media/internals/bp-held-weapon-loop.svg",
+  "nodes": [
+    { "id": "valid", "kind": "macro", "title": "Is Valid", "x": 0, "y": 0,
+      "in": [{ "id": "in", "exec": true }, { "id": "obj", "name": "Input Object" }],
+      "out": [{ "id": "ok", "exec": true, "name": "Is Valid" }, { "id": "no", "exec": true, "name": "Is Not Valid" }] },
+    { "id": "wm", "kind": "get", "title": "Weapon Mesh", "width": 134, "x": 0, "y": 152, "out": [{ "id": "v" }] },
+    { "id": "kids", "kind": "pure", "title": "Get Children Components", "x": 150, "y": 130,
+      "in": [{ "id": "t", "name": "Target" }, { "id": "all", "name": "Include All Descendants", "type": "bool", "value": "false" }],
+      "out": [{ "id": "ch", "name": "Children", "type": "Scene Component", "array": true }] },
+    { "id": "loop", "kind": "macro", "title": "For Each Loop", "x": 480, "y": 0,
+      "in": [{ "id": "in", "exec": true, "name": "Exec" }, { "id": "arr", "name": "Array" }],
+      "out": [{ "id": "body", "exec": true, "name": "Loop Body" }, { "id": "el", "name": "Array Element", "type": "Scene Component" }, { "id": "ix", "name": "Array Index", "type": "int" }, { "id": "done", "exec": true, "name": "Completed" }] }
+  ],
+  "links": [
+    ["valid.ok", "loop.in"], ["wm.v", "kids.t"], ["kids.ch", "loop.arr"]
+  ],
+  "badges": [{ "n": 1, "at": "kids" }, { "n": 2, "at": "loop.body" }, { "n": 3, "at": "loop.el" }, { "n": 4, "at": "loop.done" }]
+}

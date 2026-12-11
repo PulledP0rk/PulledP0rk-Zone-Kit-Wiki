@@ -1,0 +1,157 @@
+{
+  "out": "public/media/world/bp-quest-find-actor.svg",
+  "nodes": [
+    {
+      "id": "entry",
+      "kind": "input",
+      "title": "Find Container",
+      "x": 10,
+      "y": 30,
+      "out": [
+        {
+          "id": "then",
+          "exec": true
+        }
+      ]
+    },
+    {
+      "id": "guid",
+      "kind": "get",
+      "title": "ContainerGuid",
+      "x": 10,
+      "y": 180,
+      "out": [
+        {
+          "id": "rv",
+          "type": "Guid"
+        }
+      ],
+      "width": 180
+    },
+    {
+      "id": "byguid",
+      "kind": "pure",
+      "title": "Get Actor By Guid",
+      "subtitle": "Cpp Mediator",
+      "x": 215,
+      "y": 166,
+      "in": [
+        {
+          "id": "g",
+          "name": "Target GUID",
+          "type": "Guid"
+        }
+      ],
+      "out": [
+        {
+          "id": "rv",
+          "name": "Return Value",
+          "type": "Actor"
+        }
+      ]
+    },
+    {
+      "id": "valid",
+      "kind": "macro",
+      "title": "Is Valid",
+      "x": 495,
+      "y": 30,
+      "in": [
+        {
+          "id": "in",
+          "name": "Exec",
+          "exec": true
+        },
+        {
+          "id": "obj",
+          "name": "Input Object",
+          "type": "Object"
+        }
+      ],
+      "out": [
+        {
+          "id": "yes",
+          "name": "Is Valid",
+          "exec": true
+        },
+        {
+          "id": "no",
+          "name": "Is Not Valid",
+          "exec": true
+        }
+      ]
+    },
+    {
+      "id": "set",
+      "kind": "set",
+      "title": "Container",
+      "x": 520,
+      "y": 360,
+      "in": [
+        {
+          "id": "in",
+          "exec": true
+        },
+        {
+          "id": "v",
+          "name": "Container",
+          "type": "Actor"
+        }
+      ],
+      "out": [
+        {
+          "id": "then",
+          "exec": true
+        }
+      ]
+    }
+  ],
+  "links": [
+    [
+      "entry.then",
+      "valid.in"
+    ],
+    [
+      "guid.rv",
+      "byguid.g"
+    ],
+    [
+      "byguid.rv",
+      "valid.obj"
+    ],
+    [
+      "valid.yes",
+      "set.in"
+    ],
+    [
+      "byguid.rv",
+      "set.v"
+    ]
+  ],
+  "comments": [
+    {
+      "text": "Function: Find Container",
+      "nodes": [
+        "entry",
+        "guid",
+        "byguid",
+        "valid",
+        "set"
+      ]
+    }
+  ],
+  "badges": [
+    {
+      "n": 1,
+      "at": "guid"
+    },
+    {
+      "n": 2,
+      "at": "byguid"
+    },
+    {
+      "n": 3,
+      "at": "valid.no"
+    }
+  ]
+}

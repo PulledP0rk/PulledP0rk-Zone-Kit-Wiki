@@ -1,0 +1,206 @@
+{
+ "out": "public/media/internals/bp-parts-change.svg",
+ "nodes": [
+  {
+   "id": "fn",
+   "kind": "input",
+   "title": "Detect Change",
+   "x": 0,
+   "y": 0,
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    }
+   ]
+  },
+  {
+   "id": "parts",
+   "kind": "get",
+   "title": "Parts",
+   "width": 84,
+   "x": 0,
+   "y": 112,
+   "out": [
+    {
+     "id": "v"
+    }
+   ]
+  },
+  {
+   "id": "join",
+   "kind": "pure",
+   "title": "Join String Array",
+   "subtitle": "Kismet String Library",
+   "x": 92,
+   "y": 96,
+   "in": [
+    {
+     "id": "a",
+     "name": "Source Array"
+    },
+    {
+     "id": "sep",
+     "name": "Separator",
+     "value": " "
+    }
+   ],
+   "out": [
+    {
+     "id": "rv",
+     "name": "Return Value"
+    }
+   ]
+  },
+  {
+   "id": "last",
+   "kind": "get",
+   "title": "Last Signature",
+   "width": 140,
+   "x": 150,
+   "y": 250,
+   "out": [
+    {
+     "id": "v"
+    }
+   ]
+  },
+  {
+   "id": "neq",
+   "kind": "pure",
+   "title": "!=",
+   "subtitle": "Not Equal (String)",
+   "x": 318,
+   "y": 150,
+   "in": [
+    {
+     "id": "a",
+     "name": "A"
+    },
+    {
+     "id": "b",
+     "name": "B"
+    }
+   ],
+   "out": [
+    {
+     "id": "rv",
+     "name": "Return Value"
+    }
+   ]
+  },
+  {
+   "id": "br",
+   "kind": "call",
+   "title": "Branch",
+   "x": 476,
+   "y": 0,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    },
+    {
+     "id": "c",
+     "name": "Condition"
+    }
+   ],
+   "out": [
+    {
+     "id": "t",
+     "exec": true,
+     "name": "True"
+    },
+    {
+     "id": "f",
+     "exec": true,
+     "name": "False"
+    }
+   ]
+  },
+  {
+   "id": "set",
+   "kind": "set",
+   "title": "Last Signature",
+   "x": 636,
+   "y": 56,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    },
+    {
+     "id": "v",
+     "name": "Last Signature"
+    }
+   ],
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "fn.then",
+   "br.in"
+  ],
+  [
+   "parts.v",
+   "join.a"
+  ],
+  [
+   "join.rv",
+   "neq.a"
+  ],
+  [
+   "last.v",
+   "neq.b"
+  ],
+  [
+   "neq.rv",
+   "br.c"
+  ],
+  [
+   "br.t",
+   "set.in"
+  ],
+  [
+   "join.rv",
+   "set.v"
+  ]
+ ],
+ "badges": [
+  {
+   "n": 1,
+   "at": "join"
+  },
+  {
+   "n": 2,
+   "at": "neq"
+  },
+  {
+   "n": 3,
+   "at": "set"
+  }
+ ],
+ "labels": [
+  {
+   "x": 636,
+   "y": 180,
+   "text": "Then: whatever your"
+  },
+  {
+   "x": 636,
+   "y": 196,
+   "text": "feature does when"
+  },
+  {
+   "x": 636,
+   "y": 212,
+   "text": "the parts change."
+  }
+ ]
+}

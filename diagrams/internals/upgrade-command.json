@@ -1,0 +1,92 @@
+{
+ "out": "public/media/internals/bp-upgrade-command.svg",
+ "nodes": [
+  {
+   "id": "ev",
+   "kind": "custom",
+   "title": "FitLongBarrel",
+   "x": 0,
+   "y": 0,
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    }
+   ]
+  },
+  {
+   "id": "pc",
+   "kind": "pure",
+   "title": "Get Player Controller",
+   "subtitle": "Gameplay Statics",
+   "x": 0,
+   "y": 120,
+   "in": [
+    {
+     "id": "idx",
+     "name": "Player Index",
+     "type": "int",
+     "value": "0"
+    }
+   ],
+   "out": [
+    {
+     "id": "rv",
+     "name": "Return Value",
+     "type": "Player Controller"
+    }
+   ]
+  },
+  {
+   "id": "run",
+   "kind": "call",
+   "title": "Execute Console Command",
+   "subtitle": "Kismet System Library",
+   "x": 400,
+   "y": 0,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    },
+    {
+     "id": "cmd",
+     "name": "Command",
+     "type": "string",
+     "value": "XApplyUpgradeBySID GunMyRifle_ST MyRifle_Long"
+    },
+    {
+     "id": "pl",
+     "name": "Specific Player",
+     "type": "Player Controller"
+    }
+   ],
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "ev.then",
+   "run.in"
+  ],
+  [
+   "pc.rv",
+   "run.pl"
+  ]
+ ],
+ "badges": [
+  {
+   "n": 1,
+   "at": "run.cmd"
+  },
+  {
+   "n": 2,
+   "at": "run.pl"
+  }
+ ]
+}

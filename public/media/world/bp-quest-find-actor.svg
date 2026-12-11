@@ -1,0 +1,62 @@
+<svg viewBox="0 0 800 498" xmlns="http://www.w3.org/2000/svg">
+  <rect class="dg-line dg-line--dash" x="12" y="16" width="770" height="466" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="31">Function: Find Container</text>
+  <path class="dg-line dg-line--bright" d="M193 102 C349.5 102 349.5 102 506 102"/>
+  <path class="dg-line" d="M203 210.5 C242 210.5 187 252 226 252"/>
+  <path class="dg-line" d="M525 252 C564 252 467 126 506 126"/>
+  <path class="dg-line dg-line--bright" d="M773 102 C892 102 412 432 531 432"/>
+  <path class="dg-line" d="M525 252 C564 252 492 456 531 456"/>
+  <rect class="dg-plate" x="22" y="42" width="170" height="76" rx="4"/>
+  <rect class="dg-line" x="22" y="42" width="170" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="32" y="62">Function input</text>
+  <text class="dg-title" x="32" y="78">Find Container</text>
+  <path class="dg-line dg-line--faint" d="M22 88 H192"/>
+  <path class="dg-glyph" d="M181 97 H187 L192 102 L187 107 H181 Z"/>
+  <rect class="dg-plate" x="22" y="192" width="180" height="37" rx="4"/>
+  <rect class="dg-line" x="22" y="192" width="180" height="37" rx="4"/>
+  <text class="dg-title" x="32" y="215.5">ContainerGuid</text>
+  <text class="dg-mono" x="153" y="215.5">Guid</text>
+  <circle class="dg-glyph" cx="196" cy="210.5" r="4"/>
+  <rect class="dg-plate" x="227" y="178" width="297" height="90" rx="4"/>
+  <rect class="dg-line" x="227" y="178" width="297" height="90" rx="4"/>
+  <text class="dg-eyebrow" x="237" y="198">Pure</text>
+  <text class="dg-title" x="237" y="214">Get Actor By Guid</text>
+  <text class="dg-small" x="237" y="228">Cpp Mediator</text>
+  <path class="dg-line dg-line--faint" d="M227 238 H524"/>
+  <circle class="dg-glyph" cx="233" cy="252" r="4"/>
+  <text class="dg-small dg-small--bright" x="243" y="256">Target GUID</text>
+  <text class="dg-mono" x="328" y="256">Guid</text>
+  <circle class="dg-glyph" cx="518" cy="252" r="4"/>
+  <text class="dg-small dg-small--bright" x="508" y="256" text-anchor="end">Return Value</text>
+  <text class="dg-mono" x="426" y="256" text-anchor="end">Actor</text>
+  <rect class="dg-plate" x="507" y="42" width="265" height="100" rx="4"/>
+  <rect class="dg-line" x="507" y="42" width="265" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="517" y="62">Macro</text>
+  <text class="dg-title" x="517" y="78">Is Valid</text>
+  <path class="dg-line dg-line--faint" d="M507 88 H772"/>
+  <path class="dg-glyph" d="M508 97 H514 L519 102 L514 107 H508 Z"/>
+  <text class="dg-small dg-small--bright" x="523" y="106">Exec</text>
+  <circle class="dg-glyph" cx="513" cy="126" r="4"/>
+  <text class="dg-small dg-small--bright" x="523" y="130">Input Object</text>
+  <text class="dg-mono" x="608" y="130">Object</text>
+  <path class="dg-glyph" d="M761 97 H767 L772 102 L767 107 H761 Z"/>
+  <text class="dg-small dg-small--bright" x="756" y="106" text-anchor="end">Is Valid</text>
+  <path class="dg-line dg-line--bright" d="M761 121 H767 L772 126 L767 131 H761 Z"/>
+  <text class="dg-small dg-small--bright" x="756" y="130" text-anchor="end">Is Not Valid</text>
+  <rect class="dg-plate" x="532" y="372" width="140" height="100" rx="4"/>
+  <rect class="dg-line" x="532" y="372" width="140" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="542" y="392">Set</text>
+  <text class="dg-title" x="542" y="408">Container</text>
+  <path class="dg-line dg-line--faint" d="M532 418 H672"/>
+  <path class="dg-glyph" d="M533 427 H539 L544 432 L539 437 H533 Z"/>
+  <circle class="dg-glyph" cx="538" cy="456" r="4"/>
+  <text class="dg-small dg-small--bright" x="548" y="460">Container</text>
+  <text class="dg-mono" x="612" y="460">Actor</text>
+  <path class="dg-line dg-line--bright" d="M661 427 H667 L672 432 L667 437 H661 Z"/>
+  <circle class="dg-badge" cx="198" cy="190" r="9"/>
+  <text class="dg-badge-text" x="198" y="194" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="520" cy="176" r="9"/>
+  <text class="dg-badge-text" x="520" y="180" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="790" cy="126" r="9"/>
+  <text class="dg-badge-text" x="790" y="130" text-anchor="middle">3</text>
+</svg>

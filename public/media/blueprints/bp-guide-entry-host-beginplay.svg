@@ -1,0 +1,75 @@
+<svg viewBox="0 0 800 449" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line dg-line--bright" d="M160 72 C291.5 72 291.5 73 423 73"/>
+  <path class="dg-line" d="M401 192 C440 192 384 121 423 121"/>
+  <path class="dg-line dg-line--bright" d="M673 73 C796 73 300 233 423 233"/>
+  <path class="dg-line dg-line--bright" d="M636 233 C740.5 233 318.5 393 423 393"/>
+  <rect class="dg-plate" x="12" y="12" width="147" height="76" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="147" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="32">Event</text>
+  <text class="dg-title" x="22" y="48">Event BeginPlay</text>
+  <path class="dg-line dg-line--faint" d="M12 58 H159"/>
+  <path class="dg-glyph" d="M148 67 H154 L159 72 L154 77 H148 Z"/>
+  <rect class="dg-plate" x="12" y="132" width="388" height="76" rx="4"/>
+  <rect class="dg-line" x="12" y="132" width="388" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="152">Pure</text>
+  <text class="dg-title" x="22" y="168">Get Player Controller</text>
+  <path class="dg-line dg-line--faint" d="M12 178 H400"/>
+  <circle class="dg-ring" cx="18" cy="192" r="4"/>
+  <text class="dg-small dg-small--bright" x="28" y="196">Player Index</text>
+  <text class="dg-mono" x="110" y="196">int</text>
+  <rect class="dg-line dg-line--faint" x="137" y="183" width="20" height="18" rx="2"/>
+  <text class="dg-mono" x="143" y="196">0</text>
+  <circle class="dg-glyph" cx="394" cy="192" r="4"/>
+  <text class="dg-small dg-small--bright" x="384" y="196" text-anchor="end">Return Value</text>
+  <text class="dg-mono" x="302" y="196" text-anchor="end">Player Controller</text>
+  <rect class="dg-plate" x="424" y="12" width="248" height="125" rx="4"/>
+  <rect class="dg-line" x="424" y="12" width="248" height="125" rx="4"/>
+  <text class="dg-title" x="434" y="35">Enable Input</text>
+  <text class="dg-small" x="434" y="49">Actor</text>
+  <path class="dg-line dg-line--faint" d="M424 59 H672"/>
+  <path class="dg-glyph" d="M425 68 H431 L436 73 L431 78 H425 Z"/>
+  <circle class="dg-ring" cx="430" cy="97" r="4"/>
+  <text class="dg-small dg-small--bright" x="440" y="101">Target</text>
+  <text class="dg-mono" x="488" y="101">Actor</text>
+  <rect class="dg-line dg-line--faint" x="532" y="88" width="38" height="18" rx="2"/>
+  <text class="dg-mono" x="538" y="101">self</text>
+  <circle class="dg-glyph" cx="430" cy="121" r="4"/>
+  <text class="dg-small dg-small--bright" x="440" y="125">Player Controller</text>
+  <text class="dg-mono" x="547" y="125">Player Controller</text>
+  <path class="dg-glyph" d="M661 68 H667 L672 73 L667 78 H661 Z"/>
+  <rect class="dg-plate" x="424" y="172" width="211" height="125" rx="4"/>
+  <rect class="dg-line" x="424" y="172" width="211" height="125" rx="4"/>
+  <text class="dg-title" x="434" y="195">Set Actor Tick Interval</text>
+  <text class="dg-small" x="434" y="209">Actor</text>
+  <path class="dg-line dg-line--faint" d="M424 219 H635"/>
+  <path class="dg-glyph" d="M425 228 H431 L436 233 L431 238 H425 Z"/>
+  <circle class="dg-ring" cx="430" cy="257" r="4"/>
+  <text class="dg-small dg-small--bright" x="440" y="261">Target</text>
+  <text class="dg-mono" x="488" y="261">Actor</text>
+  <rect class="dg-line dg-line--faint" x="532" y="248" width="38" height="18" rx="2"/>
+  <text class="dg-mono" x="538" y="261">self</text>
+  <circle class="dg-ring" cx="430" cy="281" r="4"/>
+  <text class="dg-small dg-small--bright" x="440" y="285">Tick Interval</text>
+  <text class="dg-mono" x="525" y="285">float</text>
+  <rect class="dg-line dg-line--faint" x="566" y="272" width="31" height="18" rx="2"/>
+  <text class="dg-mono" x="572" y="285">0.5</text>
+  <path class="dg-glyph" d="M624 228 H630 L635 233 L630 238 H624 Z"/>
+  <rect class="dg-plate" x="424" y="332" width="315" height="101" rx="4"/>
+  <rect class="dg-line" x="424" y="332" width="315" height="101" rx="4"/>
+  <text class="dg-title" x="434" y="355">Print String</text>
+  <text class="dg-small" x="434" y="369">Kismet System Library</text>
+  <path class="dg-line dg-line--faint" d="M424 379 H739"/>
+  <path class="dg-glyph" d="M425 388 H431 L436 393 L431 398 H425 Z"/>
+  <circle class="dg-ring" cx="430" cy="417" r="4"/>
+  <text class="dg-small dg-small--bright" x="440" y="421">In String</text>
+  <text class="dg-mono" x="503" y="421">string</text>
+  <rect class="dg-line dg-line--faint" x="551" y="408" width="172" height="18" rx="2"/>
+  <text class="dg-mono" x="557" y="421">[MyMod.Host] up (build 7)</text>
+  <path class="dg-line dg-line--bright" d="M728 388 H734 L739 393 L734 398 H728 Z"/>
+  <circle class="dg-badge" cx="668" cy="10" r="9"/>
+  <text class="dg-badge-text" x="668" y="14" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="406" cy="281" r="9"/>
+  <text class="dg-badge-text" x="406" y="285" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="406" cy="417" r="9"/>
+  <text class="dg-badge-text" x="406" y="421" text-anchor="middle">3</text>
+</svg>

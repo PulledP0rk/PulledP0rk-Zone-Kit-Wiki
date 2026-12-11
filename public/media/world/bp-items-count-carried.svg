@@ -1,0 +1,81 @@
+<svg viewBox="0 0 800 454" xmlns="http://www.w3.org/2000/svg">
+  <rect class="dg-line dg-line--dash" x="12" y="16" width="768" height="422" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="31">Function: Count Carried</text>
+  <path class="dg-line dg-line--bright" d="M163 102 C202 102 150 89 189 89"/>
+  <path class="dg-line" d="M293 412 C343 412 139 113 189 113"/>
+  <path class="dg-line dg-line--bright" d="M341 89 C380 89 328 103 367 103"/>
+  <path class="dg-line" d="M341 137 C380 137 328 127 367 127"/>
+  <path class="dg-line" d="M365 235.5 C404 235.5 328 151 367 151"/>
+  <path class="dg-line dg-line--bright" d="M607 103 C646 103 594 102 633 102"/>
+  <path class="dg-line" d="M607 127 C646 127 594 126 633 126"/>
+  <rect class="dg-plate" x="22" y="42" width="140" height="100" rx="4"/>
+  <rect class="dg-line" x="22" y="42" width="140" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="32" y="62">Function input</text>
+  <text class="dg-title" x="32" y="78">Count Carried</text>
+  <path class="dg-line dg-line--faint" d="M22 88 H162"/>
+  <path class="dg-glyph" d="M151 97 H157 L162 102 L157 107 H151 Z"/>
+  <circle class="dg-ring" cx="156" cy="126" r="4"/>
+  <text class="dg-small dg-small--bright" x="146" y="130" text-anchor="end">Sid</text>
+  <text class="dg-mono" x="119" y="130" text-anchor="end">string</text>
+  <rect class="dg-plate" x="190" y="42" width="150" height="111" rx="4"/>
+  <rect class="dg-line" x="190" y="42" width="150" height="111" rx="4"/>
+  <text class="dg-title" x="200" y="65">Cast To Obj</text>
+  <path class="dg-line dg-line--faint" d="M190 75 H340"/>
+  <path class="dg-glyph" d="M191 84 H197 L202 89 L197 94 H191 Z"/>
+  <circle class="dg-glyph" cx="196" cy="113" r="4"/>
+  <text class="dg-small dg-small--bright" x="206" y="117">Object</text>
+  <path class="dg-glyph" d="M329 84 H335 L340 89 L335 94 H329 Z"/>
+  <path class="dg-line dg-line--bright" d="M329 108 H335 L340 113 L335 118 H329 Z"/>
+  <text class="dg-small dg-small--bright" x="324" y="117" text-anchor="end">Cast Failed</text>
+  <circle class="dg-glyph" cx="334" cy="137" r="4"/>
+  <text class="dg-small dg-small--bright" x="324" y="141" text-anchor="end">As Obj</text>
+  <text class="dg-mono" x="276" y="141" text-anchor="end">Obj</text>
+  <rect class="dg-plate" x="368" y="42" width="238" height="125" rx="4"/>
+  <rect class="dg-line" x="368" y="42" width="238" height="125" rx="4"/>
+  <text class="dg-title" x="378" y="65">Get Items Count In Inventory</text>
+  <text class="dg-small" x="378" y="79">Cpp Mediator</text>
+  <path class="dg-line dg-line--faint" d="M368 89 H606"/>
+  <path class="dg-glyph" d="M369 98 H375 L380 103 L375 108 H369 Z"/>
+  <circle class="dg-glyph" cx="374" cy="127" r="4"/>
+  <text class="dg-small dg-small--bright" x="384" y="131">Obj</text>
+  <text class="dg-mono" x="414" y="131">Obj</text>
+  <circle class="dg-glyph" cx="374" cy="151" r="4"/>
+  <text class="dg-small dg-small--bright" x="384" y="155">Item Name</text>
+  <text class="dg-mono" x="450" y="155">string</text>
+  <path class="dg-glyph" d="M595 98 H601 L606 103 L601 108 H595 Z"/>
+  <circle class="dg-glyph" cx="600" cy="127" r="4"/>
+  <text class="dg-small dg-small--bright" x="590" y="131" text-anchor="end">Return Value</text>
+  <text class="dg-mono" x="508" y="131" text-anchor="end">int</text>
+  <rect class="dg-plate" x="634" y="42" width="136" height="100" rx="4"/>
+  <rect class="dg-line" x="634" y="42" width="136" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="644" y="62">Return</text>
+  <text class="dg-title" x="644" y="78">Return Node</text>
+  <path class="dg-line dg-line--faint" d="M634 88 H770"/>
+  <path class="dg-glyph" d="M635 97 H641 L646 102 L641 107 H635 Z"/>
+  <circle class="dg-glyph" cx="640" cy="126" r="4"/>
+  <text class="dg-small dg-small--bright" x="650" y="130">Count</text>
+  <text class="dg-mono" x="692" y="130">int</text>
+  <rect class="dg-plate" x="252" y="217" width="112" height="37" rx="4"/>
+  <rect class="dg-line" x="252" y="217" width="112" height="37" rx="4"/>
+  <text class="dg-title" x="262" y="240.5">Sid</text>
+  <text class="dg-mono" x="297" y="240.5">string</text>
+  <circle class="dg-glyph" cx="358" cy="235.5" r="4"/>
+  <rect class="dg-plate" x="22" y="352" width="270" height="76" rx="4"/>
+  <rect class="dg-line" x="22" y="352" width="270" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="32" y="372">Pure</text>
+  <text class="dg-title" x="32" y="388">Get Player Pawn</text>
+  <path class="dg-line dg-line--faint" d="M22 398 H292"/>
+  <circle class="dg-ring" cx="28" cy="412" r="4"/>
+  <text class="dg-small dg-small--bright" x="38" y="416">Player Index</text>
+  <text class="dg-mono" x="120" y="416">int</text>
+  <rect class="dg-line dg-line--faint" x="147" y="403" width="20" height="18" rx="2"/>
+  <text class="dg-mono" x="153" y="416">0</text>
+  <circle class="dg-glyph" cx="286" cy="412" r="4"/>
+  <text class="dg-small dg-small--bright" x="276" y="416" text-anchor="end">Return Value</text>
+  <circle class="dg-badge" cx="288" cy="350" r="9"/>
+  <text class="dg-badge-text" x="288" y="354" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="336" cy="40" r="9"/>
+  <text class="dg-badge-text" x="336" y="44" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="602" cy="40" r="9"/>
+  <text class="dg-badge-text" x="602" y="44" text-anchor="middle">3</text>
+</svg>

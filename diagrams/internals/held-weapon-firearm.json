@@ -1,0 +1,20 @@
+{
+  "out": "public/media/internals/bp-held-weapon-firearm.svg",
+  "nodes": [
+    { "id": "ev", "kind": "custom", "title": "CheckHeldWeapon", "x": 0, "y": 0,
+      "out": [{ "id": "then", "exec": true }] },
+    { "id": "pawn", "kind": "get", "title": "Pawn", "width": 92, "x": 0, "y": 128,
+      "out": [{ "id": "v", "type": "Obj" }] },
+    { "id": "eq", "kind": "pure", "title": "Get Main Hand Equip Type", "width": 344, "x": 100, "y": 110,
+      "in": [{ "id": "t", "name": "Target", "type": "Obj" }],
+      "out": [{ "id": "rv", "name": "Return Value", "type": "EMainHandEquipmentType" }] },
+    { "id": "sw", "kind": "call", "title": "Switch on EMainHandEquipmentType", "x": 456, "y": 0,
+      "in": [{ "id": "in", "exec": true }, { "id": "sel", "name": "Selection", "type": "EMainHandEquipmentType" }],
+      "out": [{ "id": "pr", "exec": true, "name": "Primary Weapon" }, { "id": "pi", "exec": true, "name": "Pistol" }, { "id": "se", "exec": true, "name": "Secondary Weapon" }] }
+  ],
+  "links": [
+    ["ev.then", "sw.in"], ["pawn.v", "eq.t"], ["eq.rv", "sw.sel"]
+  ],
+  "badges": [{ "n": 1, "at": "eq" }, { "n": 2, "at": "sw" }],
+  "labels": [{ "x": 100, "y": 206, "text": "The switch has an exit for every value of the enum. Only the three firearm exits are drawn here." }]
+}

@@ -1,0 +1,75 @@
+<svg viewBox="0 0 800 244" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line dg-line--bright" d="M183 72 C222 72 168 73 207 73"/>
+  <path class="dg-line" d="M97 118.5 C152 118.5 152 97 207 97"/>
+  <path class="dg-line dg-line--bright" d="M349 73 C388 73 384 72 423 72"/>
+  <path class="dg-line" d="M77 186.5 C116 186.5 44 212 83 212"/>
+  <path class="dg-line" d="M417 212 C456 212 384 96 423 96"/>
+  <path class="dg-line dg-line--bright" d="M565 72 C604 72 532 72 571 72"/>
+  <path class="dg-line" d="M561 198.5 C600 198.5 532 96 571 96"/>
+  <rect class="dg-plate" x="12" y="12" width="170" height="76" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="170" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="32">Function input</text>
+  <text class="dg-title" x="22" y="48">Read Held Weapon</text>
+  <path class="dg-line dg-line--faint" d="M12 58 H182"/>
+  <path class="dg-glyph" d="M171 67 H177 L182 72 L177 77 H171 Z"/>
+  <rect class="dg-plate" x="12" y="100" width="84" height="37" rx="4"/>
+  <rect class="dg-line" x="12" y="100" width="84" height="37" rx="4"/>
+  <text class="dg-title" x="22" y="123.5">Parts</text>
+  <circle class="dg-glyph" cx="90" cy="118.5" r="4"/>
+  <rect class="dg-plate" x="208" y="12" width="140" height="101" rx="4"/>
+  <rect class="dg-line" x="208" y="12" width="140" height="101" rx="4"/>
+  <text class="dg-title" x="218" y="35">Clear</text>
+  <text class="dg-small" x="218" y="49">Array</text>
+  <path class="dg-line dg-line--faint" d="M208 59 H348"/>
+  <path class="dg-glyph" d="M209 68 H215 L220 73 L215 78 H209 Z"/>
+  <circle class="dg-glyph" cx="214" cy="97" r="4"/>
+  <text class="dg-small dg-small--bright" x="224" y="101">Target Array</text>
+  <path class="dg-glyph" d="M337 68 H343 L348 73 L343 78 H337 Z"/>
+  <rect class="dg-plate" x="12" y="168" width="64" height="37" rx="4"/>
+  <rect class="dg-line" x="12" y="168" width="64" height="37" rx="4"/>
+  <text class="dg-title" x="22" y="191.5">Pawn</text>
+  <circle class="dg-glyph" cx="70" cy="186.5" r="4"/>
+  <rect class="dg-plate" x="84" y="152" width="332" height="76" rx="4"/>
+  <rect class="dg-line" x="84" y="152" width="332" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="94" y="172">Pure</text>
+  <text class="dg-title" x="94" y="188">Get Weapon In Hands Mesh Component</text>
+  <path class="dg-line dg-line--faint" d="M84 198 H416"/>
+  <circle class="dg-glyph" cx="90" cy="212" r="4"/>
+  <text class="dg-small dg-small--bright" x="100" y="216">Target</text>
+  <circle class="dg-glyph" cx="410" cy="212" r="4"/>
+  <text class="dg-small dg-small--bright" x="400" y="216" text-anchor="end">Return Value</text>
+  <text class="dg-mono" x="318" y="216" text-anchor="end">Skeletal Mesh Component</text>
+  <rect class="dg-plate" x="424" y="12" width="140" height="100" rx="4"/>
+  <rect class="dg-line" x="424" y="12" width="140" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="434" y="32">Set</text>
+  <text class="dg-title" x="434" y="48">Weapon Mesh</text>
+  <path class="dg-line dg-line--faint" d="M424 58 H564"/>
+  <path class="dg-glyph" d="M425 67 H431 L436 72 L431 77 H425 Z"/>
+  <circle class="dg-glyph" cx="430" cy="96" r="4"/>
+  <text class="dg-small dg-small--bright" x="440" y="100">Weapon Mesh</text>
+  <path class="dg-glyph" d="M553 67 H559 L564 72 L559 77 H553 Z"/>
+  <rect class="dg-plate" x="426" y="180" width="134" height="37" rx="4"/>
+  <rect class="dg-line" x="426" y="180" width="134" height="37" rx="4"/>
+  <text class="dg-title" x="436" y="203.5">Weapon Mesh</text>
+  <circle class="dg-glyph" cx="554" cy="198.5" r="4"/>
+  <rect class="dg-plate" x="572" y="12" width="213" height="100" rx="4"/>
+  <rect class="dg-line" x="572" y="12" width="213" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="582" y="32">Macro</text>
+  <text class="dg-title" x="582" y="48">Is Valid</text>
+  <path class="dg-line dg-line--faint" d="M572 58 H785"/>
+  <path class="dg-glyph" d="M573 67 H579 L584 72 L579 77 H573 Z"/>
+  <circle class="dg-glyph" cx="578" cy="96" r="4"/>
+  <text class="dg-small dg-small--bright" x="588" y="100">Input Object</text>
+  <path class="dg-line dg-line--bright" d="M774 67 H780 L785 72 L780 77 H774 Z"/>
+  <text class="dg-small dg-small--bright" x="769" y="76" text-anchor="end">Is Valid</text>
+  <path class="dg-line dg-line--bright" d="M774 91 H780 L785 96 L780 101 H774 Z"/>
+  <text class="dg-small dg-small--bright" x="769" y="100" text-anchor="end">Is Not Valid</text>
+  <circle class="dg-badge" cx="344" cy="10" r="9"/>
+  <text class="dg-badge-text" x="344" y="14" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="412" cy="150" r="9"/>
+  <text class="dg-badge-text" x="412" y="154" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="560" cy="10" r="9"/>
+  <text class="dg-badge-text" x="560" y="14" text-anchor="middle">3</text>
+  <circle class="dg-badge" cx="781" cy="10" r="9"/>
+  <text class="dg-badge-text" x="781" y="14" text-anchor="middle">4</text>
+</svg>

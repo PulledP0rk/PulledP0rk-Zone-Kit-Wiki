@@ -1,0 +1,26 @@
+{
+  "out": "public/media/world/bp-doors-doorview.svg",
+  "nodes": [
+    { "id": "ev", "kind": "custom", "title": "OpenTheDoor", "x": 0, "y": 0,
+      "out": [{ "id": "then", "exec": true }] },
+    { "id": "door", "kind": "get", "title": "Door", "x": 40, "y": 140, "width": 190,
+      "out": [{ "id": "rv", "type": "BP_DoorView" }] },
+    { "id": "unlock", "kind": "call", "title": "Unlock Door", "x": 270, "y": 0,
+      "in": [{ "id": "in", "exec": true }, { "id": "t", "name": "Target", "type": "Door View" }],
+      "out": [{ "id": "then", "exec": true }] },
+    { "id": "open", "kind": "call", "title": "Open Door", "x": 520, "y": 0,
+      "in": [{ "id": "in", "exec": true }, { "id": "t", "name": "Target", "type": "Door View" }],
+      "out": [{ "id": "then", "exec": true }] }
+  ],
+  "links": [
+    ["ev.then", "unlock.in"],
+    ["unlock.then", "open.in"],
+    ["door.rv", "unlock.t"],
+    ["door.rv", "open.t"]
+  ],
+  "badges": [
+    { "n": 1, "at": "door" },
+    { "n": 2, "at": "unlock" },
+    { "n": 3, "at": "open" }
+  ]
+}

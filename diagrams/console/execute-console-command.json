@@ -1,0 +1,22 @@
+{
+  "out": "public/media/console/bp-execute-console-command.svg",
+  "nodes": [
+    { "id": "ev", "kind": "custom", "title": "SpawnTestRifle", "x": 0, "y": 0,
+      "out": [{ "id": "then", "exec": true }] },
+    { "id": "pc", "kind": "pure", "title": "Get Player Controller", "x": 0, "y": 168,
+      "in": [{ "id": "idx", "name": "Player Index", "type": "int", "value": "0" }],
+      "out": [{ "id": "rv", "name": "Return Value", "type": "Player Controller" }] },
+    { "id": "run", "kind": "call", "title": "Execute Console Command", "subtitle": "Kismet System Library", "x": 440, "y": 0,
+      "in": [
+        { "id": "in", "exec": true },
+        { "id": "cmd", "name": "Command", "type": "string", "value": "XSpawnItemNearPlayerBySID GunAK74_ST" },
+        { "id": "pl", "name": "Specific Player", "type": "Player Controller" }
+      ],
+      "out": [{ "id": "then", "exec": true }] }
+  ],
+  "links": [["ev.then", "run.in"], ["pc.rv", "run.pl"]],
+  "badges": [{ "n": 1, "at": "run.cmd" }, { "n": 2, "at": "run.pl" }]
+}
+
+
+

@@ -1,0 +1,77 @@
+<svg viewBox="0 0 800 447" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line dg-line--bright" d="M166 342 C205 342 192 329 231 329"/>
+  <path class="dg-line" d="M401 72 C440 72 370 72 409 72"/>
+  <path class="dg-line" d="M655 72 C865 72 21 353 231 353"/>
+  <path class="dg-line dg-line--bright" d="M401 329 C441 329 441 343 481 343"/>
+  <path class="dg-line" d="M401 72 C441 72 441 415 481 415"/>
+  <rect class="dg-plate" x="12" y="282" width="153" height="100" rx="4"/>
+  <rect class="dg-line" x="12" y="282" width="153" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="302">Event</text>
+  <text class="dg-title" x="22" y="318">Event Tick</text>
+  <path class="dg-line dg-line--faint" d="M12 328 H165"/>
+  <path class="dg-glyph" d="M154 337 H160 L165 342 L160 347 H154 Z"/>
+  <circle class="dg-ring" cx="159" cy="366" r="4"/>
+  <text class="dg-small dg-small--bright" x="149" y="370" text-anchor="end">Delta Seconds</text>
+  <text class="dg-mono" x="61" y="370" text-anchor="end">float</text>
+  <rect class="dg-plate" x="12" y="12" width="388" height="76" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="388" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="32">Pure</text>
+  <text class="dg-title" x="22" y="48">Get Player Controller</text>
+  <path class="dg-line dg-line--faint" d="M12 58 H400"/>
+  <circle class="dg-ring" cx="18" cy="72" r="4"/>
+  <text class="dg-small dg-small--bright" x="28" y="76">Player Index</text>
+  <text class="dg-mono" x="110" y="76">int</text>
+  <rect class="dg-line dg-line--faint" x="137" y="63" width="20" height="18" rx="2"/>
+  <text class="dg-mono" x="143" y="76">0</text>
+  <circle class="dg-glyph" cx="394" cy="72" r="4"/>
+  <text class="dg-small dg-small--bright" x="384" y="76" text-anchor="end">Return Value</text>
+  <text class="dg-mono" x="302" y="76" text-anchor="end">Player Controller</text>
+  <rect class="dg-plate" x="410" y="12" width="244" height="100" rx="4"/>
+  <rect class="dg-line" x="410" y="12" width="244" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="420" y="32">Pure</text>
+  <text class="dg-title" x="420" y="48">Was Input Key Just Pressed</text>
+  <path class="dg-line dg-line--faint" d="M410 58 H654"/>
+  <circle class="dg-glyph" cx="416" cy="72" r="4"/>
+  <text class="dg-small dg-small--bright" x="426" y="76">Target</text>
+  <circle class="dg-ring" cx="416" cy="96" r="4"/>
+  <text class="dg-small dg-small--bright" x="426" y="100">Key</text>
+  <text class="dg-mono" x="456" y="100">Key</text>
+  <rect class="dg-line dg-line--faint" x="486" y="87" width="27" height="18" rx="2"/>
+  <text class="dg-mono" x="492" y="100">F7</text>
+  <circle class="dg-glyph" cx="648" cy="72" r="4"/>
+  <text class="dg-small dg-small--bright" x="638" y="76" text-anchor="end">Return Value</text>
+  <text class="dg-mono" x="556" y="76" text-anchor="end">bool</text>
+  <rect class="dg-plate" x="232" y="282" width="168" height="87" rx="4"/>
+  <rect class="dg-line" x="232" y="282" width="168" height="87" rx="4"/>
+  <text class="dg-title" x="242" y="305">Branch</text>
+  <path class="dg-line dg-line--faint" d="M232 315 H400"/>
+  <path class="dg-glyph" d="M233 324 H239 L244 329 L239 334 H233 Z"/>
+  <circle class="dg-glyph" cx="238" cy="353" r="4"/>
+  <text class="dg-small dg-small--bright" x="248" y="357">Condition</text>
+  <text class="dg-mono" x="309" y="357">bool</text>
+  <path class="dg-glyph" d="M389 324 H395 L400 329 L395 334 H389 Z"/>
+  <text class="dg-small dg-small--bright" x="384" y="333" text-anchor="end">True</text>
+  <path class="dg-line dg-line--bright" d="M389 348 H395 L400 353 L395 358 H389 Z"/>
+  <text class="dg-small dg-small--bright" x="384" y="357" text-anchor="end">False</text>
+  <rect class="dg-plate" x="482" y="282" width="295" height="149" rx="4"/>
+  <rect class="dg-line" x="482" y="282" width="295" height="149" rx="4"/>
+  <text class="dg-title" x="492" y="305">Execute Console Command</text>
+  <text class="dg-small" x="492" y="319">Kismet System Library</text>
+  <path class="dg-line dg-line--faint" d="M482 329 H777"/>
+  <path class="dg-glyph" d="M483 338 H489 L494 343 L489 348 H483 Z"/>
+  <circle class="dg-ring" cx="488" cy="367" r="4"/>
+  <text class="dg-small dg-small--bright" x="498" y="371">Command</text>
+  <text class="dg-mono" x="553" y="371">string</text>
+  <rect class="dg-line dg-line--faint" x="498" y="382" width="263" height="18" rx="2"/>
+  <text class="dg-mono" x="504" y="395">XSpawnItemNearPlayerBySID GunAK74_ST</text>
+  <circle class="dg-glyph" cx="488" cy="415" r="4"/>
+  <text class="dg-small dg-small--bright" x="498" y="419">Specific Player</text>
+  <text class="dg-mono" x="593" y="419">Player Controller</text>
+  <path class="dg-line dg-line--bright" d="M766 338 H772 L777 343 L772 348 H766 Z"/>
+  <circle class="dg-badge" cx="161" cy="280" r="9"/>
+  <text class="dg-badge-text" x="161" y="284" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="392" cy="96" r="9"/>
+  <text class="dg-badge-text" x="392" y="100" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="464" cy="367" r="9"/>
+  <text class="dg-badge-text" x="464" y="371" text-anchor="middle">3</text>
+</svg>

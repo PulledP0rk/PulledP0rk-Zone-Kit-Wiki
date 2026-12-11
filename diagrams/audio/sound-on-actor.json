@@ -1,0 +1,38 @@
+{
+  "out": "public/media/audio/bp-sound-on-actor.svg",
+  "nodes": [
+    { "id": "on", "kind": "custom", "title": "StartHum", "x": 0, "y": 0,
+      "out": [{ "id": "then", "exec": true }] },
+    { "id": "self1", "kind": "get", "title": "Self", "x": 40, "y": 110,
+      "out": [{ "id": "rv", "type": "Actor" }] },
+    { "id": "post1", "kind": "call", "title": "Post Event", "subtitle": "Ak Gameplay Statics", "x": 300, "y": 0,
+      "in": [
+        { "id": "in", "exec": true },
+        { "id": "ev", "name": "Ak Event", "type": "Ak Audio Event", "value": "SFX_IO_Generator_Start" },
+        { "id": "a", "name": "Actor", "type": "Actor" }
+      ],
+      "out": [{ "id": "then", "exec": true }, { "id": "rv", "name": "Return Value", "type": "int" }] },
+    { "id": "off", "kind": "custom", "title": "StopHum", "x": 0, "y": 220,
+      "out": [{ "id": "then", "exec": true }] },
+    { "id": "self2", "kind": "get", "title": "Self", "x": 40, "y": 330,
+      "out": [{ "id": "rv", "type": "Actor" }] },
+    { "id": "post2", "kind": "call", "title": "Post Event", "subtitle": "Ak Gameplay Statics", "x": 300, "y": 220,
+      "in": [
+        { "id": "in", "exec": true },
+        { "id": "ev", "name": "Ak Event", "type": "Ak Audio Event", "value": "SFX_IO_Generator_Stop" },
+        { "id": "a", "name": "Actor", "type": "Actor" }
+      ],
+      "out": [{ "id": "then", "exec": true }, { "id": "rv", "name": "Return Value", "type": "int" }] }
+  ],
+  "links": [
+    ["on.then", "post1.in"],
+    ["self1.rv", "post1.a"],
+    ["off.then", "post2.in"],
+    ["self2.rv", "post2.a"]
+  ],
+  "badges": [
+    { "n": 1, "at": "post1.ev" },
+    { "n": 2, "at": "post1.a" },
+    { "n": 3, "at": "post2.ev" }
+  ]
+}

@@ -1,0 +1,54 @@
+<svg viewBox="0 0 800 205" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line dg-line--bright" d="M183 72 C222 72 152 72 191 72"/>
+  <path class="dg-line dg-line--bright" d="M383 72 C422 72 352 59 391 59"/>
+  <path class="dg-line" d="M367 170.5 C406 170.5 352 83 391 83"/>
+  <path class="dg-line dg-line--bright" d="M564 59 C603 59 538 59 577 59"/>
+  <path class="dg-line" d="M564 107 C603 107 538 83 577 83"/>
+  <rect class="dg-plate" x="12" y="12" width="170" height="76" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="170" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="32">Function input</text>
+  <text class="dg-title" x="22" y="48">Finish Put Away</text>
+  <path class="dg-line dg-line--faint" d="M12 58 H182"/>
+  <path class="dg-glyph" d="M171 67 H177 L182 72 L177 77 H171 Z"/>
+  <rect class="dg-plate" x="192" y="12" width="190" height="100" rx="4"/>
+  <rect class="dg-line" x="192" y="12" width="190" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="202" y="32">Set</text>
+  <text class="dg-title" x="202" y="48">Put Away Pending</text>
+  <path class="dg-line dg-line--faint" d="M192 58 H382"/>
+  <path class="dg-glyph" d="M193 67 H199 L204 72 L199 77 H193 Z"/>
+  <circle class="dg-ring" cx="198" cy="96" r="4"/>
+  <text class="dg-small dg-small--bright" x="208" y="100">Put Away Pending</text>
+  <rect class="dg-line dg-line--faint" x="322" y="87" width="45" height="18" rx="2"/>
+  <text class="dg-mono" x="328" y="100">false</text>
+  <path class="dg-glyph" d="M371 67 H377 L382 72 L377 77 H371 Z"/>
+  <rect class="dg-plate" x="302" y="152" width="64" height="37" rx="4"/>
+  <rect class="dg-line" x="302" y="152" width="64" height="37" rx="4"/>
+  <text class="dg-title" x="312" y="175.5">Pawn</text>
+  <circle class="dg-glyph" cx="360" cy="170.5" r="4"/>
+  <rect class="dg-plate" x="392" y="12" width="171" height="111" rx="4"/>
+  <rect class="dg-line" x="392" y="12" width="171" height="111" rx="4"/>
+  <text class="dg-title" x="402" y="35">Cast To PC</text>
+  <path class="dg-line dg-line--faint" d="M392 45 H563"/>
+  <path class="dg-glyph" d="M393 54 H399 L404 59 L399 64 H393 Z"/>
+  <circle class="dg-glyph" cx="398" cy="83" r="4"/>
+  <text class="dg-small dg-small--bright" x="408" y="87">Object</text>
+  <path class="dg-glyph" d="M552 54 H558 L563 59 L558 64 H552 Z"/>
+  <path class="dg-line dg-line--bright" d="M552 78 H558 L563 83 L558 88 H552 Z"/>
+  <text class="dg-small dg-small--bright" x="547" y="87" text-anchor="end">Cast Failed</text>
+  <circle class="dg-glyph" cx="557" cy="107" r="4"/>
+  <text class="dg-small dg-small--bright" x="547" y="111" text-anchor="end">As PC</text>
+  <rect class="dg-plate" x="578" y="12" width="185" height="87" rx="4"/>
+  <rect class="dg-line" x="578" y="12" width="185" height="87" rx="4"/>
+  <text class="dg-title" x="588" y="35">Equip Last Held Item</text>
+  <path class="dg-line dg-line--faint" d="M578 45 H763"/>
+  <path class="dg-glyph" d="M579 54 H585 L590 59 L585 64 H579 Z"/>
+  <circle class="dg-glyph" cx="584" cy="83" r="4"/>
+  <text class="dg-small dg-small--bright" x="594" y="87">Target</text>
+  <path class="dg-line dg-line--bright" d="M752 54 H758 L763 59 L758 64 H752 Z"/>
+  <circle class="dg-badge" cx="378" cy="10" r="9"/>
+  <text class="dg-badge-text" x="378" y="14" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="559" cy="10" r="9"/>
+  <text class="dg-badge-text" x="559" y="14" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="759" cy="10" r="9"/>
+  <text class="dg-badge-text" x="759" y="14" text-anchor="middle">3</text>
+</svg>

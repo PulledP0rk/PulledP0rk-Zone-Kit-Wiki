@@ -1,0 +1,53 @@
+<svg viewBox="0 0 800 372" xmlns="http://www.w3.org/2000/svg">
+  <!-- ROW A: how the game offers an object -->
+  <text class="dg-eyebrow" x="10" y="20">How the game offers your object</text>
+
+  <path class="dg-line" d="M100 60 H700"/>
+  <path class="dg-line dg-line--bright" d="M197 55 l5 5 -5 5"/>
+  <path class="dg-line dg-line--bright" d="M397 55 l5 5 -5 5"/>
+  <path class="dg-line dg-line--bright" d="M597 55 l5 5 -5 5"/>
+
+  <circle class="dg-ring" cx="100" cy="60" r="5.5"/>
+  <circle class="dg-ring" cx="300" cy="60" r="5.5"/>
+  <circle class="dg-ring" cx="500" cy="60" r="5.5"/>
+  <circle class="dg-disc" cx="700" cy="60" r="5.5"/>
+
+  <text class="dg-mono" x="100" y="88" text-anchor="middle">01</text>
+  <text class="dg-title" x="100" y="110" text-anchor="middle">The player looks</text>
+  <text class="dg-body" x="100" y="130" text-anchor="middle">a query on the channel</text>
+  <text class="dg-mono" x="100" y="148" text-anchor="middle">InteractiveActor</text>
+
+  <text class="dg-mono" x="300" y="88" text-anchor="middle">02</text>
+  <text class="dg-title" x="300" y="110" text-anchor="middle">A volume answers</text>
+  <text class="dg-body" x="300" y="130" text-anchor="middle">only the game's presets</text>
+  <text class="dg-body" x="300" y="148" text-anchor="middle">block that channel</text>
+
+  <text class="dg-mono" x="500" y="88" text-anchor="middle">03</text>
+  <text class="dg-title" x="500" y="110" text-anchor="middle">The prompt shows</text>
+  <text class="dg-body" x="500" y="130" text-anchor="middle">text and distances from</text>
+  <text class="dg-body" x="500" y="148" text-anchor="middle">the Interact component</text>
+
+  <text class="dg-mono" x="700" y="88" text-anchor="middle">04</text>
+  <text class="dg-title" x="700" y="110" text-anchor="middle">The key is pressed</text>
+  <text class="dg-body" x="700" y="130" text-anchor="middle">On Interacted Event</text>
+  <text class="dg-body" x="700" y="148" text-anchor="middle">runs your graph</text>
+
+  <!-- ROW B: the components of the actor -->
+  <path class="dg-line dg-line--faint" d="M10 182 H790"/>
+  <text class="dg-eyebrow" x="10" y="210">Inside BP_MyMod_Switch</text>
+
+  <path class="dg-line dg-line--faint" d="M30 230 V338 M30 248 H44 M30 338 H44 M60 256 V308 M60 278 H74 M60 308 H74"/>
+  <circle class="dg-ring" cx="30" cy="230" r="4"/>
+
+  <text class="dg-path" x="52" y="252">DefaultSceneRoot</text>
+  <text class="dg-body" x="232" y="252">Its place is the interact point, moved by the component's Offset.</text>
+
+  <text class="dg-path" x="82" y="282">Mesh</text>
+  <text class="dg-body" x="232" y="282">What the player sees. Its own collision does not make it usable.</text>
+
+  <text class="dg-path dg-path--bright" x="82" y="312">InteractVolume</text>
+  <text class="dg-body" x="232" y="312">A hidden box with the preset InteractiveActorNotBlockPlayer.</text>
+
+  <text class="dg-path dg-path--bright" x="52" y="342">Interact</text>
+  <text class="dg-body" x="232" y="342">The game's SingleClickComponent: prompt text, distances, the event.</text>
+</svg>

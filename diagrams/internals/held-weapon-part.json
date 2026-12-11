@@ -1,0 +1,169 @@
+{
+ "out": "public/media/internals/bp-held-weapon-part.svg",
+ "nodes": [
+  {
+   "id": "cast",
+   "kind": "call",
+   "title": "Cast To StaticMeshComponent",
+   "x": 0,
+   "y": 0,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    },
+    {
+     "id": "obj",
+     "name": "Object"
+    }
+   ],
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    },
+    {
+     "id": "fail",
+     "exec": true,
+     "name": "Cast Failed"
+    },
+    {
+     "id": "as",
+     "name": "As Static Mesh Component"
+    }
+   ]
+  },
+  {
+   "id": "parts",
+   "kind": "get",
+   "title": "Parts",
+   "width": 84,
+   "x": 420,
+   "y": 8,
+   "out": [
+    {
+     "id": "v"
+    }
+   ]
+  },
+  {
+   "id": "sm",
+   "kind": "get",
+   "title": "Static Mesh",
+   "x": 262,
+   "y": 140,
+   "in": [
+    {
+     "id": "t",
+     "name": "Target"
+    }
+   ],
+   "out": [
+    {
+     "id": "v",
+     "name": "Static Mesh"
+    }
+   ]
+  },
+  {
+   "id": "name",
+   "kind": "pure",
+   "title": "Get Object Name",
+   "subtitle": "Kismet System Library",
+   "x": 444,
+   "y": 140,
+   "in": [
+    {
+     "id": "o",
+     "name": "Object"
+    }
+   ],
+   "out": [
+    {
+     "id": "rv",
+     "name": "Return Value"
+    }
+   ]
+  },
+  {
+   "id": "add",
+   "kind": "call",
+   "title": "Add",
+   "subtitle": "Array",
+   "x": 634,
+   "y": 0,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    },
+    {
+     "id": "arr",
+     "name": "Target Array"
+    },
+    {
+     "id": "item",
+     "name": "New Item"
+    }
+   ],
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "cast.then",
+   "add.in"
+  ],
+  [
+   "cast.as",
+   "sm.t"
+  ],
+  [
+   "sm.v",
+   "name.o"
+  ],
+  [
+   "name.rv",
+   "add.item"
+  ],
+  [
+   "parts.v",
+   "add.arr"
+  ]
+ ],
+ "badges": [
+  {
+   "n": 1,
+   "at": "cast.fail"
+  },
+  {
+   "n": 2,
+   "at": "sm"
+  },
+  {
+   "n": 3,
+   "at": "name"
+  },
+  {
+   "n": 4,
+   "at": "add"
+  }
+ ],
+ "labels": [
+  {
+   "x": 0,
+   "y": 136,
+   "text": "Wired from the loop: Exec from Loop Body,"
+  },
+  {
+   "x": 0,
+   "y": 152,
+   "text": "Object from Array Element."
+  }
+ ]
+}

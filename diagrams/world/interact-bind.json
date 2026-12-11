@@ -1,0 +1,35 @@
+{
+  "out": "public/media/world/bp-interact-bind.svg",
+  "nodes": [
+    { "id": "begin", "kind": "event", "title": "Event BeginPlay", "x": 0, "y": 0,
+      "out": [{ "id": "then", "exec": true }] },
+    { "id": "comp", "kind": "get", "title": "Interact", "x": 0, "y": 96, "width": 250,
+      "out": [{ "id": "rv", "type": "Single Click Component" }] },
+    { "id": "used", "kind": "custom", "title": "OnUsed", "x": 0, "y": 176,
+      "out": [{ "id": "then", "exec": true }, { "id": "del", "name": "", "type": "delegate" }] },
+    { "id": "bind", "kind": "call", "title": "Bind Event to On Interacted Event", "x": 330, "y": 0,
+      "in": [
+        { "id": "in", "exec": true },
+        { "id": "target", "name": "Target", "type": "Interaction Component" },
+        { "id": "event", "name": "Event", "type": "delegate" }
+      ],
+      "out": [{ "id": "then", "exec": true }] },
+    { "id": "print", "kind": "call", "title": "Print String", "subtitle": "Kismet System Library", "x": 330, "y": 176, "width": 320,
+      "in": [
+        { "id": "in", "exec": true },
+        { "id": "text", "name": "In String", "type": "string", "value": "The switch was used" }
+      ],
+      "out": [{ "id": "then", "exec": true }] }
+  ],
+  "links": [
+    ["begin.then", "bind.in"],
+    ["comp.rv", "bind.target"],
+    ["used.del", "bind.event"],
+    ["used.then", "print.in"]
+  ],
+  "badges": [
+    { "n": 1, "at": "bind.target" },
+    { "n": 2, "at": "bind.event" },
+    { "n": 3, "at": "print.text" }
+  ]
+}

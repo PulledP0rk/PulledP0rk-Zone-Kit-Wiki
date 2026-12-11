@@ -1,0 +1,70 @@
+<svg viewBox="0 0 800 347" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line dg-line--bright" d="M183 72 C222 72 162 59 201 59"/>
+  <path class="dg-line dg-line--bright" d="M412 59 C451 59 392 72 431 72"/>
+  <path class="dg-line" d="M412 83 C451 83 392 96 431 96"/>
+  <path class="dg-line" d="M183 96 C307 96 307 120 431 120"/>
+  <path class="dg-line dg-line--bright" d="M699 72 C891 72 119 243 311 243"/>
+  <path class="dg-line" d="M412 83 C460.5 83 262.5 267 311 267"/>
+  <rect class="dg-plate" x="12" y="12" width="170" height="100" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="170" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="32">Function input</text>
+  <text class="dg-title" x="22" y="48">Set Inspect Key</text>
+  <path class="dg-line dg-line--faint" d="M12 58 H182"/>
+  <path class="dg-glyph" d="M171 67 H177 L182 72 L177 77 H171 Z"/>
+  <circle class="dg-glyph" cx="176" cy="96" r="4"/>
+  <text class="dg-small dg-small--bright" x="166" y="100" text-anchor="end">Key</text>
+  <text class="dg-mono" x="136" y="100" text-anchor="end">Key</text>
+  <rect class="dg-plate" x="202" y="12" width="209" height="87" rx="4"/>
+  <rect class="dg-line" x="202" y="12" width="209" height="87" rx="4"/>
+  <text class="dg-title" x="212" y="35">Load Settings</text>
+  <path class="dg-line dg-line--faint" d="M202 45 H411"/>
+  <path class="dg-glyph" d="M203 54 H209 L214 59 L209 64 H203 Z"/>
+  <path class="dg-glyph" d="M400 54 H406 L411 59 L406 64 H400 Z"/>
+  <circle class="dg-glyph" cx="405" cy="83" r="4"/>
+  <text class="dg-small dg-small--bright" x="395" y="87" text-anchor="end">Settings</text>
+  <text class="dg-mono" x="337" y="87" text-anchor="end">BP_MyMod_Settings</text>
+  <rect class="dg-plate" x="432" y="12" width="266" height="124" rx="4"/>
+  <rect class="dg-line" x="432" y="12" width="266" height="124" rx="4"/>
+  <text class="dg-eyebrow" x="442" y="32">Set</text>
+  <text class="dg-title" x="442" y="48">Inspect Key</text>
+  <path class="dg-line dg-line--faint" d="M432 58 H698"/>
+  <path class="dg-glyph" d="M433 67 H439 L444 72 L439 77 H433 Z"/>
+  <circle class="dg-glyph" cx="438" cy="96" r="4"/>
+  <text class="dg-small dg-small--bright" x="448" y="100">Target</text>
+  <text class="dg-mono" x="496" y="100">BP_MyMod_Settings</text>
+  <circle class="dg-glyph" cx="438" cy="120" r="4"/>
+  <text class="dg-small dg-small--bright" x="448" y="124">Inspect Key</text>
+  <text class="dg-mono" x="526" y="124">Key</text>
+  <path class="dg-glyph" d="M687 67 H693 L698 72 L693 77 H687 Z"/>
+  <circle class="dg-ring" cx="692" cy="96" r="4"/>
+  <text class="dg-mono" x="682" y="100" text-anchor="end">Key</text>
+  <rect class="dg-plate" x="312" y="182" width="346" height="149" rx="4"/>
+  <rect class="dg-line" x="312" y="182" width="346" height="149" rx="4"/>
+  <text class="dg-title" x="322" y="205">Save Game to Slot</text>
+  <text class="dg-small" x="322" y="219">Gameplay Statics</text>
+  <path class="dg-line dg-line--faint" d="M312 229 H658"/>
+  <path class="dg-glyph" d="M313 238 H319 L324 243 L319 248 H313 Z"/>
+  <circle class="dg-glyph" cx="318" cy="267" r="4"/>
+  <text class="dg-small dg-small--bright" x="328" y="271">Save Game Object</text>
+  <text class="dg-mono" x="437" y="271">Save Game</text>
+  <circle class="dg-ring" cx="318" cy="291" r="4"/>
+  <text class="dg-small dg-small--bright" x="328" y="295">Slot Name</text>
+  <text class="dg-mono" x="391" y="295">string</text>
+  <rect class="dg-line dg-line--faint" x="439" y="282" width="109" height="18" rx="2"/>
+  <text class="dg-mono" x="445" y="295">MyMod_Settings</text>
+  <circle class="dg-ring" cx="318" cy="315" r="4"/>
+  <text class="dg-small dg-small--bright" x="328" y="319">User Index</text>
+  <text class="dg-mono" x="400" y="319">int</text>
+  <rect class="dg-line dg-line--faint" x="427" y="306" width="20" height="18" rx="2"/>
+  <text class="dg-mono" x="433" y="319">0</text>
+  <path class="dg-line dg-line--bright" d="M647 238 H653 L658 243 L653 248 H647 Z"/>
+  <circle class="dg-ring" cx="652" cy="267" r="4"/>
+  <text class="dg-small dg-small--bright" x="642" y="271" text-anchor="end">Return Value</text>
+  <text class="dg-mono" x="560" y="271" text-anchor="end">bool</text>
+  <circle class="dg-badge" cx="407" cy="10" r="9"/>
+  <text class="dg-badge-text" x="407" y="14" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="694" cy="10" r="9"/>
+  <text class="dg-badge-text" x="694" y="14" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="294" cy="291" r="9"/>
+  <text class="dg-badge-text" x="294" y="295" text-anchor="middle">3</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg viewBox="0 0 800 249" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line dg-line--bright" d="M165 72 C208 72 208 73 251 73"/>
+  <rect class="dg-plate" x="12" y="12" width="152" height="76" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="152" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="32">Event</text>
+  <text class="dg-title" x="22" y="48">Event Construct</text>
+  <path class="dg-line dg-line--faint" d="M12 58 H164"/>
+  <path class="dg-glyph" d="M153 67 H159 L164 72 L159 77 H153 Z"/>
+  <rect class="dg-plate" x="252" y="12" width="322" height="221" rx="4"/>
+  <rect class="dg-line" x="252" y="12" width="322" height="221" rx="4"/>
+  <text class="dg-title" x="262" y="35">Print String</text>
+  <text class="dg-small" x="262" y="49">Kismet System Library</text>
+  <path class="dg-line dg-line--faint" d="M252 59 H574"/>
+  <path class="dg-glyph" d="M253 68 H259 L264 73 L259 78 H253 Z"/>
+  <circle class="dg-ring" cx="258" cy="97" r="4"/>
+  <text class="dg-small dg-small--bright" x="268" y="101">In String</text>
+  <text class="dg-mono" x="331" y="101">string</text>
+  <rect class="dg-line dg-line--faint" x="379" y="88" width="179" height="18" rx="2"/>
+  <text class="dg-mono" x="385" y="101">[MyMod] agent up (build 7)</text>
+  <circle class="dg-ring" cx="258" cy="121" r="4"/>
+  <text class="dg-small dg-small--bright" x="268" y="125">Print to Screen</text>
+  <text class="dg-mono" x="365" y="125">bool</text>
+  <rect class="dg-line dg-line--faint" x="399" y="112" width="45" height="18" rx="2"/>
+  <text class="dg-mono" x="405" y="125">false</text>
+  <circle class="dg-ring" cx="258" cy="145" r="4"/>
+  <text class="dg-small dg-small--bright" x="268" y="149">Print to Log</text>
+  <text class="dg-mono" x="347" y="149">bool</text>
+  <rect class="dg-line dg-line--faint" x="381" y="136" width="41" height="18" rx="2"/>
+  <text class="dg-mono" x="387" y="149">true</text>
+  <circle class="dg-ring" cx="258" cy="169" r="4"/>
+  <text class="dg-small dg-small--bright" x="268" y="173">Text Color</text>
+  <text class="dg-mono" x="338" y="173">Linear Color</text>
+  <circle class="dg-ring" cx="258" cy="193" r="4"/>
+  <text class="dg-small dg-small--bright" x="268" y="197">Duration</text>
+  <text class="dg-mono" x="326" y="197">float</text>
+  <rect class="dg-line dg-line--faint" x="367" y="184" width="31" height="18" rx="2"/>
+  <text class="dg-mono" x="373" y="197">2.0</text>
+  <circle class="dg-ring" cx="258" cy="217" r="4"/>
+  <text class="dg-small dg-small--bright" x="268" y="221">Key</text>
+  <text class="dg-mono" x="298" y="221">name</text>
+  <rect class="dg-line dg-line--faint" x="335" y="208" width="41" height="18" rx="2"/>
+  <text class="dg-mono" x="341" y="221">None</text>
+  <path class="dg-line dg-line--bright" d="M563 68 H569 L574 73 L569 78 H563 Z"/>
+  <circle class="dg-badge" cx="234" cy="97" r="9"/>
+  <text class="dg-badge-text" x="234" y="101" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="234" cy="121" r="9"/>
+  <text class="dg-badge-text" x="234" y="125" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="234" cy="145" r="9"/>
+  <text class="dg-badge-text" x="234" y="149" text-anchor="middle">3</text>
+</svg>

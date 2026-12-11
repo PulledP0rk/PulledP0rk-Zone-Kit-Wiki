@@ -1,0 +1,33 @@
+{
+  "out": "public/media/packaging/bp-guide-log-on-change.svg",
+  "nodes": [
+    { "id": "ev", "kind": "custom", "title": "ReportHeld", "x": 0, "y": 0,
+      "out": [{ "id": "then", "exec": true }, { "id": "v", "name": "Value", "type": "string" }] },
+    { "id": "lh", "kind": "get", "title": "LastHeld", "x": 0, "y": 150,
+      "out": [{ "id": "v", "type": "string" }] },
+    { "id": "ne", "kind": "pure", "title": "Not Equal (String)", "x": 190, "y": 110,
+      "in": [{ "id": "a", "name": "A", "type": "string" }, { "id": "b", "name": "B", "type": "string" }],
+      "out": [{ "id": "rv", "name": "Return Value", "type": "bool" }] },
+    { "id": "br", "kind": "call", "title": "Branch", "x": 450, "y": 0,
+      "in": [{ "id": "in", "exec": true }, { "id": "c", "name": "Condition", "type": "bool" }],
+      "out": [{ "id": "t", "name": "True", "exec": true }, { "id": "f", "name": "False", "exec": true }] },
+    { "id": "sl", "kind": "set", "title": "LastHeld", "x": 450, "y": 140,
+      "in": [{ "id": "in", "exec": true }, { "id": "v", "name": "LastHeld", "type": "string" }],
+      "out": [{ "id": "then", "exec": true }, { "id": "o", "type": "string" }] },
+    { "id": "ap", "kind": "pure", "title": "Append", "x": 90, "y": 290,
+      "in": [
+        { "id": "a", "name": "A", "type": "string", "value": "[MyMod.Host] now holding " },
+        { "id": "b", "name": "B", "type": "string" }
+      ],
+      "out": [{ "id": "rv", "name": "Return Value", "type": "string" }] },
+    { "id": "ps", "kind": "call", "title": "Print String", "subtitle": "Kismet System Library", "x": 540, "y": 290,
+      "in": [{ "id": "in", "exec": true }, { "id": "s", "name": "In String", "type": "string" }],
+      "out": [{ "id": "then", "exec": true }] }
+  ],
+  "links": [
+    ["ev.then", "br.in"], ["ev.v", "ne.a"], ["lh.v", "ne.b"], ["ne.rv", "br.c"],
+    ["br.t", "sl.in"], ["ev.v", "sl.v"], ["sl.then", "ps.in"], ["sl.o", "ap.b"], ["ap.rv", "ps.s"]
+  ],
+  "labels": [{ "x": 650, "y": 76, "text": "False: no line" }],
+  "badges": [{ "n": 1, "at": "ne" }, { "n": 2, "at": "sl" }, { "n": 3, "at": "ap.a" }]
+}

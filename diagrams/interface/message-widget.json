@@ -1,0 +1,201 @@
+{
+  "out": "public/media/interface/bp-message-widget.svg",
+  "nodes": [
+    {
+      "id": "ce",
+      "kind": "custom",
+      "title": "ShowMessage",
+      "x": 0,
+      "y": 0,
+      "out": [
+        {
+          "id": "then",
+          "exec": true
+        },
+        {
+          "id": "msg",
+          "name": "Message",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "gv",
+      "kind": "get",
+      "title": "Message Text",
+      "x": 0,
+      "y": 150,
+      "out": [
+        {
+          "id": "v",
+          "type": "Text Block"
+        }
+      ]
+    },
+    {
+      "id": "st",
+      "kind": "call",
+      "title": "SetText (Text)",
+      "x": 230,
+      "y": 0,
+      "in": [
+        {
+          "id": "in",
+          "exec": true
+        },
+        {
+          "id": "t",
+          "name": "Target",
+          "type": "Text Block"
+        },
+        {
+          "id": "txt",
+          "name": "In Text",
+          "type": "text"
+        }
+      ],
+      "out": [
+        {
+          "id": "then",
+          "exec": true
+        }
+      ]
+    },
+    {
+      "id": "so",
+      "kind": "call",
+      "title": "Set Render Opacity",
+      "x": 440,
+      "y": 0,
+      "in": [
+        {
+          "id": "in",
+          "exec": true
+        },
+        {
+          "id": "t",
+          "name": "Target",
+          "type": "Widget",
+          "value": "self"
+        },
+        {
+          "id": "op",
+          "name": "In Opacity",
+          "type": "float",
+          "value": "1.0"
+        }
+      ],
+      "out": [
+        {
+          "id": "then",
+          "exec": true
+        }
+      ]
+    },
+    {
+      "id": "rd",
+      "kind": "latent",
+      "title": "Retriggerable Delay",
+      "x": 230,
+      "y": 200,
+      "in": [
+        {
+          "id": "in",
+          "exec": true
+        },
+        {
+          "id": "d",
+          "name": "Duration",
+          "type": "float",
+          "value": "4.0"
+        }
+      ],
+      "out": [
+        {
+          "id": "done",
+          "name": "Completed",
+          "exec": true
+        }
+      ]
+    },
+    {
+      "id": "so2",
+      "kind": "call",
+      "title": "Set Render Opacity",
+      "x": 460,
+      "y": 200,
+      "in": [
+        {
+          "id": "in",
+          "exec": true
+        },
+        {
+          "id": "t",
+          "name": "Target",
+          "type": "Widget",
+          "value": "self"
+        },
+        {
+          "id": "op",
+          "name": "In Opacity",
+          "type": "float",
+          "value": "0.0"
+        }
+      ],
+      "out": [
+        {
+          "id": "then",
+          "exec": true
+        }
+      ]
+    }
+  ],
+  "links": [
+    [
+      "ce.then",
+      "st.in"
+    ],
+    [
+      "gv.v",
+      "st.t"
+    ],
+    [
+      "ce.msg",
+      "st.txt"
+    ],
+    [
+      "st.then",
+      "so.in"
+    ],
+    [
+      "so.then",
+      "rd.in"
+    ],
+    [
+      "rd.done",
+      "so2.in"
+    ]
+  ],
+  "badges": [
+    {
+      "n": 1,
+      "at": "ce"
+    },
+    {
+      "n": 2,
+      "at": "st.t"
+    },
+    {
+      "n": 3,
+      "at": "so.op"
+    },
+    {
+      "n": 4,
+      "at": "rd.d"
+    },
+    {
+      "n": 5,
+      "at": "so2.op"
+    }
+  ]
+}

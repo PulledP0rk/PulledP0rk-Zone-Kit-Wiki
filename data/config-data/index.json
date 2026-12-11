@@ -1,0 +1,2431 @@
+{
+ "game": "2.1.0",
+ "files": 151618,
+ "bytes": 352012712,
+ "units": [
+  {
+   "id": "AIGlobals",
+   "file": "AIGlobals.json",
+   "files": 1,
+   "bytes": 23129,
+   "entries": 2,
+   "keys": 183
+  },
+  {
+   "id": "AIPrototypes/ConstraintPrototypes",
+   "file": "AIPrototypes__ConstraintPrototypes.json",
+   "files": 1,
+   "bytes": 288,
+   "entries": 1,
+   "keys": 7
+  },
+  {
+   "id": "AIPrototypes/FlairSensorPrototypes",
+   "file": "AIPrototypes__FlairSensorPrototypes.json",
+   "files": 1,
+   "bytes": 5768,
+   "entries": 11,
+   "keys": 16
+  },
+  {
+   "id": "AIPrototypes/FocusLocationSelectorPrototypes",
+   "file": "AIPrototypes__FocusLocationSelectorPrototypes.json",
+   "files": 1,
+   "bytes": 0,
+   "entries": 0,
+   "keys": 0
+  },
+  {
+   "id": "AIPrototypes/HearingSensorPrototypes",
+   "file": "AIPrototypes__HearingSensorPrototypes.json",
+   "files": 1,
+   "bytes": 8714,
+   "entries": 6,
+   "keys": 7
+  },
+  {
+   "id": "AIPrototypes/MovementSensorPrototypes",
+   "file": "AIPrototypes__MovementSensorPrototypes.json",
+   "files": 1,
+   "bytes": 1845,
+   "entries": 5,
+   "keys": 9
+  },
+  {
+   "id": "AIPrototypes/ThreatPrototypes",
+   "file": "AIPrototypes__ThreatPrototypes.json",
+   "files": 1,
+   "bytes": 40617,
+   "entries": 8,
+   "keys": 28
+  },
+  {
+   "id": "AIPrototypes/VisionScannerPrototypes",
+   "file": "AIPrototypes__VisionScannerPrototypes.json",
+   "files": 1,
+   "bytes": 9086,
+   "entries": 7,
+   "keys": 33
+  },
+  {
+   "id": "AIPrototypes/VisionTickPrototypes",
+   "file": "AIPrototypes__VisionTickPrototypes.json",
+   "files": 1,
+   "bytes": 295,
+   "entries": 1,
+   "keys": 10
+  },
+  {
+   "id": "ALifePrototypes/ALifeDirectorScenarioPrototypes",
+   "file": "ALifePrototypes__ALifeDirectorScenarioPrototypes.json",
+   "files": 1,
+   "bytes": 82497,
+   "entries": 1,
+   "keys": 167
+  },
+  {
+   "id": "ALifePrototypes/ALifePolicyPrototypes",
+   "file": "ALifePrototypes__ALifePolicyPrototypes.json",
+   "files": 1,
+   "bytes": 553,
+   "entries": 1,
+   "keys": 14
+  },
+  {
+   "id": "ALifePrototypes/ALifePopulationManagerFactionPrototypes",
+   "file": "ALifePrototypes__ALifePopulationManagerFactionPrototypes.json",
+   "files": 1,
+   "bytes": 21463,
+   "entries": 1,
+   "keys": 22
+  },
+  {
+   "id": "AbilityPrototypes",
+   "file": "AbilityPrototypes.json",
+   "files": 1,
+   "bytes": 2870,
+   "entries": 7,
+   "keys": 39
+  },
+  {
+   "id": "AbilityPrototypes/AshyBloodsuckerAbilities",
+   "file": "AbilityPrototypes__AshyBloodsuckerAbilities.json",
+   "files": 1,
+   "bytes": 11218,
+   "entries": 10,
+   "keys": 44
+  },
+  {
+   "id": "AbilityPrototypes/BlindDogAbilities",
+   "file": "AbilityPrototypes__BlindDogAbilities.json",
+   "files": 1,
+   "bytes": 11974,
+   "entries": 15,
+   "keys": 33
+  },
+  {
+   "id": "AbilityPrototypes/BloodsuckerAbilities",
+   "file": "AbilityPrototypes__BloodsuckerAbilities.json",
+   "files": 1,
+   "bytes": 15304,
+   "entries": 17,
+   "keys": 55
+  },
+  {
+   "id": "AbilityPrototypes/BoarAbilities",
+   "file": "AbilityPrototypes__BoarAbilities.json",
+   "files": 1,
+   "bytes": 10674,
+   "entries": 12,
+   "keys": 38
+  },
+  {
+   "id": "AbilityPrototypes/BoggyFleshAbilities",
+   "file": "AbilityPrototypes__BoggyFleshAbilities.json",
+   "files": 1,
+   "bytes": 7735,
+   "entries": 7,
+   "keys": 39
+  },
+  {
+   "id": "AbilityPrototypes/BurerAbilities",
+   "file": "AbilityPrototypes__BurerAbilities.json",
+   "files": 1,
+   "bytes": 17169,
+   "entries": 10,
+   "keys": 128
+  },
+  {
+   "id": "AbilityPrototypes/CatAbilities",
+   "file": "AbilityPrototypes__CatAbilities.json",
+   "files": 1,
+   "bytes": 42381,
+   "entries": 20,
+   "keys": 87
+  },
+  {
+   "id": "AbilityPrototypes/ChimeraAbilities",
+   "file": "AbilityPrototypes__ChimeraAbilities.json",
+   "files": 1,
+   "bytes": 22674,
+   "entries": 15,
+   "keys": 64
+  },
+  {
+   "id": "AbilityPrototypes/ControllerAbilities",
+   "file": "AbilityPrototypes__ControllerAbilities.json",
+   "files": 1,
+   "bytes": 9322,
+   "entries": 9,
+   "keys": 61
+  },
+  {
+   "id": "AbilityPrototypes/DeerAbilities",
+   "file": "AbilityPrototypes__DeerAbilities.json",
+   "files": 1,
+   "bytes": 9992,
+   "entries": 8,
+   "keys": 70
+  },
+  {
+   "id": "AbilityPrototypes/FaustAbilities",
+   "file": "AbilityPrototypes__FaustAbilities.json",
+   "files": 1,
+   "bytes": 7980,
+   "entries": 5,
+   "keys": 55
+  },
+  {
+   "id": "AbilityPrototypes/FleshAbilities",
+   "file": "AbilityPrototypes__FleshAbilities.json",
+   "files": 1,
+   "bytes": 8106,
+   "entries": 8,
+   "keys": 39
+  },
+  {
+   "id": "AbilityPrototypes/HelmedBoarAbilities",
+   "file": "AbilityPrototypes__HelmedBoarAbilities.json",
+   "files": 1,
+   "bytes": 9719,
+   "entries": 11,
+   "keys": 38
+  },
+  {
+   "id": "AbilityPrototypes/HumanAbilities",
+   "file": "AbilityPrototypes__HumanAbilities.json",
+   "files": 1,
+   "bytes": 4683,
+   "entries": 6,
+   "keys": 39
+  },
+  {
+   "id": "AbilityPrototypes/KorshunovAbilities",
+   "file": "AbilityPrototypes__KorshunovAbilities.json",
+   "files": 1,
+   "bytes": 5943,
+   "entries": 4,
+   "keys": 59
+  },
+  {
+   "id": "AbilityPrototypes/MoldyBlindDogAbilities",
+   "file": "AbilityPrototypes__MoldyBlindDogAbilities.json",
+   "files": 1,
+   "bytes": 10325,
+   "entries": 13,
+   "keys": 30
+  },
+  {
+   "id": "AbilityPrototypes/PoltergeistAbilities",
+   "file": "AbilityPrototypes__PoltergeistAbilities.json",
+   "files": 1,
+   "bytes": 11205,
+   "entries": 13,
+   "keys": 90
+  },
+  {
+   "id": "AbilityPrototypes/PorcupineBoarAbilities",
+   "file": "AbilityPrototypes__PorcupineBoarAbilities.json",
+   "files": 1,
+   "bytes": 9791,
+   "entries": 11,
+   "keys": 38
+  },
+  {
+   "id": "AbilityPrototypes/PrologueBloodsuckerAbilities",
+   "file": "AbilityPrototypes__PrologueBloodsuckerAbilities.json",
+   "files": 1,
+   "bytes": 9479,
+   "entries": 9,
+   "keys": 44
+  },
+  {
+   "id": "AbilityPrototypes/PseudoDogAbilities",
+   "file": "AbilityPrototypes__PseudoDogAbilities.json",
+   "files": 1,
+   "bytes": 17937,
+   "entries": 16,
+   "keys": 51
+  },
+  {
+   "id": "AbilityPrototypes/PseudogiantAbilities",
+   "file": "AbilityPrototypes__PseudogiantAbilities.json",
+   "files": 1,
+   "bytes": 16433,
+   "entries": 11,
+   "keys": 91
+  },
+  {
+   "id": "AbilityPrototypes/SnorkAbilities",
+   "file": "AbilityPrototypes__SnorkAbilities.json",
+   "files": 1,
+   "bytes": 14070,
+   "entries": 14,
+   "keys": 58
+  },
+  {
+   "id": "AbilityPrototypes/StrelokAbilities",
+   "file": "AbilityPrototypes__StrelokAbilities.json",
+   "files": 1,
+   "bytes": 5666,
+   "entries": 4,
+   "keys": 48
+  },
+  {
+   "id": "AbilityPrototypes/TushkanAbilities",
+   "file": "AbilityPrototypes__TushkanAbilities.json",
+   "files": 1,
+   "bytes": 5841,
+   "entries": 6,
+   "keys": 28
+  },
+  {
+   "id": "Achievements",
+   "file": "Achievements.json",
+   "files": 1,
+   "bytes": 15148,
+   "entries": 19,
+   "keys": 34
+  },
+  {
+   "id": "AimAssistConePrototypes",
+   "file": "AimAssistConePrototypes.json",
+   "files": 1,
+   "bytes": 42907,
+   "entries": 79,
+   "keys": 6
+  },
+  {
+   "id": "AimAssistPresetPrototypes",
+   "file": "AimAssistPresetPrototypes.json",
+   "files": 1,
+   "bytes": 10567,
+   "entries": 15,
+   "keys": 14
+  },
+  {
+   "id": "AimAssistWeightsPrototypes",
+   "file": "AimAssistWeightsPrototypes.json",
+   "files": 1,
+   "bytes": 725,
+   "entries": 3,
+   "keys": 7
+  },
+  {
+   "id": "AnimationBudgetPrototypes",
+   "file": "AnimationBudgetPrototypes.json",
+   "files": 1,
+   "bytes": 3909,
+   "entries": 5,
+   "keys": 27
+  },
+  {
+   "id": "AnomalyOverlapPrototypes",
+   "file": "AnomalyOverlapPrototypes.json",
+   "files": 1,
+   "bytes": 10803,
+   "entries": 56,
+   "keys": 4
+  },
+  {
+   "id": "AnomalyPrototypes",
+   "file": "AnomalyPrototypes.json",
+   "files": 1,
+   "bytes": 24940,
+   "entries": 26,
+   "keys": 179
+  },
+  {
+   "id": "AnomalyPrototypes/QuestAnomalyPrototypes",
+   "file": "AnomalyPrototypes__QuestAnomalyPrototypes.json",
+   "files": 1,
+   "bytes": 675,
+   "entries": 2,
+   "keys": 14
+  },
+  {
+   "id": "ArtifactPrototypes/QuestArtifactPrototypes",
+   "file": "ArtifactPrototypes__QuestArtifactPrototypes.json",
+   "files": 1,
+   "bytes": 2627,
+   "entries": 3,
+   "keys": 26
+  },
+  {
+   "id": "ArtifactSpawnerPrototypes",
+   "file": "ArtifactSpawnerPrototypes.json",
+   "files": 1,
+   "bytes": 143986,
+   "entries": 93,
+   "keys": 21
+  },
+  {
+   "id": "ArtifactSpawnerPrototypes/QuestArtifactSpawnerPrototypes",
+   "file": "ArtifactSpawnerPrototypes__QuestArtifactSpawnerPrototypes.json",
+   "files": 1,
+   "bytes": 6390,
+   "entries": 5,
+   "keys": 17
+  },
+  {
+   "id": "AssetLibrary",
+   "file": "AssetLibrary.json",
+   "files": 1,
+   "bytes": 13566,
+   "entries": 2,
+   "keys": 117
+  },
+  {
+   "id": "AudioRoomPrototypes",
+   "file": "AudioRoomPrototypes.json",
+   "files": 1,
+   "bytes": 42856,
+   "entries": 46,
+   "keys": 15
+  },
+  {
+   "id": "AudioScattererPrototypes",
+   "file": "AudioScattererPrototypes.json",
+   "files": 1,
+   "bytes": 30460,
+   "entries": 1,
+   "keys": 24
+  },
+  {
+   "id": "AutoSaveVariables",
+   "file": "AutoSaveVariables.json",
+   "files": 1,
+   "bytes": 211,
+   "entries": 1,
+   "keys": 3
+  },
+  {
+   "id": "BackpackAttachPrototypes",
+   "file": "BackpackAttachPrototypes.json",
+   "files": 1,
+   "bytes": 363,
+   "entries": 2,
+   "keys": 11
+  },
+  {
+   "id": "BackpackPrototypes",
+   "file": "BackpackPrototypes.json",
+   "files": 1,
+   "bytes": 381,
+   "entries": 2,
+   "keys": 4
+  },
+  {
+   "id": "BarbedWirePrototypes",
+   "file": "BarbedWirePrototypes.json",
+   "files": 1,
+   "bytes": 850,
+   "entries": 3,
+   "keys": 12
+  },
+  {
+   "id": "BodyMeshPrototypes",
+   "file": "BodyMeshPrototypes.json",
+   "files": 1,
+   "bytes": 933,
+   "entries": 1,
+   "keys": 30
+  },
+  {
+   "id": "BodyMeshPrototypes/AttachMeshPrototypes",
+   "file": "BodyMeshPrototypes__AttachMeshPrototypes.json",
+   "files": 1,
+   "bytes": 6775386,
+   "entries": 2731,
+   "keys": 103
+  },
+  {
+   "id": "BodyMeshSimulatePhysicsPrototypes",
+   "file": "BodyMeshSimulatePhysicsPrototypes.json",
+   "files": 1,
+   "bytes": 353,
+   "entries": 2,
+   "keys": 6
+  },
+  {
+   "id": "BoltPrototypes",
+   "file": "BoltPrototypes.json",
+   "files": 1,
+   "bytes": 202,
+   "entries": 2,
+   "keys": 3
+  },
+  {
+   "id": "BoolProviderPrototypes",
+   "file": "BoolProviderPrototypes.json",
+   "files": 1,
+   "bytes": 2931,
+   "entries": 15,
+   "keys": 9
+  },
+  {
+   "id": "BoolProviderPrototypes/ConstBoolProviderPrototypes",
+   "file": "BoolProviderPrototypes__ConstBoolProviderPrototypes.json",
+   "files": 1,
+   "bytes": 253,
+   "entries": 2,
+   "keys": 3
+  },
+  {
+   "id": "BoolProviderPrototypes/EffectBoolProviderPrototypes",
+   "file": "BoolProviderPrototypes__EffectBoolProviderPrototypes.json",
+   "files": 1,
+   "bytes": 5281,
+   "entries": 19,
+   "keys": 4
+  },
+  {
+   "id": "BoolProviderPrototypes/OffsetAimingBoolProviderPrototypes",
+   "file": "BoolProviderPrototypes__OffsetAimingBoolProviderPrototypes.json",
+   "files": 1,
+   "bytes": 758,
+   "entries": 3,
+   "keys": 5
+  },
+  {
+   "id": "BoolProviderPrototypes/TradeTestBoolProviderPrototypes",
+   "file": "BoolProviderPrototypes__TradeTestBoolProviderPrototypes.json",
+   "files": 1,
+   "bytes": 5489,
+   "entries": 19,
+   "keys": 11
+  },
+  {
+   "id": "BrokenConfigWhiteList",
+   "file": "BrokenConfigWhiteList.json",
+   "files": 1,
+   "bytes": 36,
+   "entries": 1,
+   "keys": 1
+  },
+  {
+   "id": "BrokenGameDataManagerConstants",
+   "file": "BrokenGameDataManagerConstants.json",
+   "files": 1,
+   "bytes": 114,
+   "entries": 0,
+   "keys": 4
+  },
+  {
+   "id": "CameraManagerConstants",
+   "file": "CameraManagerConstants.json",
+   "files": 1,
+   "bytes": 2900,
+   "entries": 1,
+   "keys": 4
+  },
+  {
+   "id": "CameraShakeGroupPrototypes",
+   "file": "CameraShakeGroupPrototypes.json",
+   "files": 1,
+   "bytes": 724,
+   "entries": 6,
+   "keys": 4
+  },
+  {
+   "id": "CameraShakePrototypes",
+   "file": "CameraShakePrototypes.json",
+   "files": 1,
+   "bytes": 15385,
+   "entries": 60,
+   "keys": 11
+  },
+  {
+   "id": "CombatSynchronizationPrototypes",
+   "file": "CombatSynchronizationPrototypes.json",
+   "files": 1,
+   "bytes": 30601,
+   "entries": 5,
+   "keys": 16
+  },
+  {
+   "id": "ContextualActionBlueprintPrototypes",
+   "file": "ContextualActionBlueprintPrototypes.json",
+   "files": 1,
+   "bytes": 233,
+   "entries": 1,
+   "keys": 9
+  },
+  {
+   "id": "ContextualActionBlueprintPrototypes/*",
+   "file": "ContextualActionBlueprintPrototypes__all.json",
+   "files": 318,
+   "bytes": 245348,
+   "entries": 318,
+   "keys": 27
+  },
+  {
+   "id": "ContextualActionBodyPartsPrototypes",
+   "file": "ContextualActionBodyPartsPrototypes.json",
+   "files": 1,
+   "bytes": 1311,
+   "entries": 2,
+   "keys": 6
+  },
+  {
+   "id": "ContextualActionDialogSettingsPrototypes",
+   "file": "ContextualActionDialogSettingsPrototypes.json",
+   "files": 1,
+   "bytes": 320,
+   "entries": 2,
+   "keys": 6
+  },
+  {
+   "id": "ContextualActionNodePrototypes",
+   "file": "ContextualActionNodePrototypes.json",
+   "files": 1,
+   "bytes": 160,
+   "entries": 1,
+   "keys": 5
+  },
+  {
+   "id": "ContextualActionNodePrototypes/*",
+   "file": "ContextualActionNodePrototypes__all.json",
+   "files": 318,
+   "bytes": 5756995,
+   "entries": 318,
+   "keys": 812
+  },
+  {
+   "id": "CookedMapsList",
+   "file": "CookedMapsList.json",
+   "files": 1,
+   "bytes": 109,
+   "entries": 1,
+   "keys": 2
+  },
+  {
+   "id": "CoreVariables",
+   "file": "CoreVariables.json",
+   "files": 1,
+   "bytes": 69429,
+   "entries": 4,
+   "keys": 719
+  },
+  {
+   "id": "CoreVariablesCustom",
+   "file": "CoreVariablesCustom.json",
+   "files": 1,
+   "bytes": 476,
+   "entries": 1,
+   "keys": 11
+  },
+  {
+   "id": "CorpseClueStashPrototypes",
+   "file": "CorpseClueStashPrototypes.json",
+   "files": 1,
+   "bytes": 5124,
+   "entries": 24,
+   "keys": 12
+  },
+  {
+   "id": "CorpsePrototypes",
+   "file": "CorpsePrototypes.json",
+   "files": 1,
+   "bytes": 2222,
+   "entries": 6,
+   "keys": 14
+  },
+  {
+   "id": "CoverEvaluatorPrototypes",
+   "file": "CoverEvaluatorPrototypes.json",
+   "files": 1,
+   "bytes": 7594,
+   "entries": 10,
+   "keys": 51
+  },
+  {
+   "id": "Credits",
+   "file": "Credits.json",
+   "files": 1,
+   "bytes": 226168,
+   "entries": 42,
+   "keys": 7
+  },
+  {
+   "id": "DailySchedulePrototypes",
+   "file": "DailySchedulePrototypes.json",
+   "files": 1,
+   "bytes": 21457,
+   "entries": 15,
+   "keys": 7
+  },
+  {
+   "id": "DamageSourcePrototypes",
+   "file": "DamageSourcePrototypes.json",
+   "files": 1,
+   "bytes": 20833,
+   "entries": 56,
+   "keys": 11
+  },
+  {
+   "id": "DestructibleObjectPrototypes",
+   "file": "DestructibleObjectPrototypes.json",
+   "files": 1,
+   "bytes": 343793,
+   "entries": 436,
+   "keys": 34
+  },
+  {
+   "id": "DialogChainPrototypes",
+   "file": "DialogChainPrototypes.json",
+   "files": 1,
+   "bytes": 387,
+   "entries": 1,
+   "keys": 12
+  },
+  {
+   "id": "DialogChainPrototypes/*",
+   "file": "DialogChainPrototypes__all.json",
+   "files": 8314,
+   "bytes": 4616855,
+   "entries": 8314,
+   "keys": 14
+  },
+  {
+   "id": "DialogPoolPrototypes",
+   "file": "DialogPoolPrototypes.json",
+   "files": 1,
+   "bytes": 2663,
+   "entries": 6,
+   "keys": 17
+  },
+  {
+   "id": "DialogPoolPrototypes/Brodyaga",
+   "file": "DialogPoolPrototypes__Brodyaga.json",
+   "files": 1,
+   "bytes": 24060,
+   "entries": 47,
+   "keys": 8
+  },
+  {
+   "id": "DialogPoolPrototypes/Dalin",
+   "file": "DialogPoolPrototypes__Dalin.json",
+   "files": 1,
+   "bytes": 3055,
+   "entries": 6,
+   "keys": 8
+  },
+  {
+   "id": "DialogPoolPrototypes/Degtarev",
+   "file": "DialogPoolPrototypes__Degtarev.json",
+   "files": 1,
+   "bytes": 17282,
+   "entries": 31,
+   "keys": 8
+  },
+  {
+   "id": "DialogPoolPrototypes/Faust",
+   "file": "DialogPoolPrototypes__Faust.json",
+   "files": 1,
+   "bytes": 15322,
+   "entries": 30,
+   "keys": 8
+  },
+  {
+   "id": "DialogPoolPrototypes/German",
+   "file": "DialogPoolPrototypes__German.json",
+   "files": 1,
+   "bytes": 4558,
+   "entries": 9,
+   "keys": 8
+  },
+  {
+   "id": "DialogPoolPrototypes/GroupAgnostic_Army",
+   "file": "DialogPoolPrototypes__GroupAgnostic_Army.json",
+   "files": 1,
+   "bytes": 37903,
+   "entries": 50,
+   "keys": 11
+  },
+  {
+   "id": "DialogPoolPrototypes/GroupAgnostic_Bandits",
+   "file": "DialogPoolPrototypes__GroupAgnostic_Bandits.json",
+   "files": 1,
+   "bytes": 25776,
+   "entries": 50,
+   "keys": 8
+  },
+  {
+   "id": "DialogPoolPrototypes/GroupAgnostic_FreeStalkers",
+   "file": "DialogPoolPrototypes__GroupAgnostic_FreeStalkers.json",
+   "files": 1,
+   "bytes": 52473,
+   "entries": 57,
+   "keys": 13
+  },
+  {
+   "id": "DialogPoolPrototypes/GroupAgnostic_Monolith",
+   "file": "DialogPoolPrototypes__GroupAgnostic_Monolith.json",
+   "files": 1,
+   "bytes": 27562,
+   "entries": 49,
+   "keys": 10
+  },
+  {
+   "id": "DialogPoolPrototypes/Group_Army",
+   "file": "DialogPoolPrototypes__Group_Army.json",
+   "files": 1,
+   "bytes": 28365,
+   "entries": 36,
+   "keys": 13
+  },
+  {
+   "id": "DialogPoolPrototypes/Group_Bandits",
+   "file": "DialogPoolPrototypes__Group_Bandits.json",
+   "files": 1,
+   "bytes": 22725,
+   "entries": 38,
+   "keys": 11
+  },
+  {
+   "id": "DialogPoolPrototypes/Group_FreeStalkers",
+   "file": "DialogPoolPrototypes__Group_FreeStalkers.json",
+   "files": 1,
+   "bytes": 39825,
+   "entries": 39,
+   "keys": 15
+  },
+  {
+   "id": "DialogPoolPrototypes/Group_Monolith",
+   "file": "DialogPoolPrototypes__Group_Monolith.json",
+   "files": 1,
+   "bytes": 20029,
+   "entries": 30,
+   "keys": 11
+  },
+  {
+   "id": "DialogPoolPrototypes/Hub_Emission",
+   "file": "DialogPoolPrototypes__Hub_Emission.json",
+   "files": 1,
+   "bytes": 19795,
+   "entries": 45,
+   "keys": 10
+  },
+  {
+   "id": "DialogPoolPrototypes/Kajmanov",
+   "file": "DialogPoolPrototypes__Kajmanov.json",
+   "files": 1,
+   "bytes": 4597,
+   "entries": 9,
+   "keys": 8
+  },
+  {
+   "id": "DialogPoolPrototypes/Korshunov",
+   "file": "DialogPoolPrototypes__Korshunov.json",
+   "files": 1,
+   "bytes": 15971,
+   "entries": 28,
+   "keys": 8
+  },
+  {
+   "id": "DialogPoolPrototypes/Mikluha",
+   "file": "DialogPoolPrototypes__Mikluha.json",
+   "files": 1,
+   "bytes": 16187,
+   "entries": 31,
+   "keys": 8
+  },
+  {
+   "id": "DialogPoolPrototypes/QuestNPC_Busy_Notopics",
+   "file": "DialogPoolPrototypes__QuestNPC_Busy_Notopics.json",
+   "files": 1,
+   "bytes": 8999,
+   "entries": 20,
+   "keys": 7
+  },
+  {
+   "id": "DialogPoolPrototypes/QuestNPC_Death",
+   "file": "DialogPoolPrototypes__QuestNPC_Death.json",
+   "files": 1,
+   "bytes": 4190,
+   "entries": 9,
+   "keys": 7
+  },
+  {
+   "id": "DialogPoolPrototypes/Rihter",
+   "file": "DialogPoolPrototypes__Rihter.json",
+   "files": 1,
+   "bytes": 15072,
+   "entries": 29,
+   "keys": 8
+  },
+  {
+   "id": "DialogPoolPrototypes/Scar",
+   "file": "DialogPoolPrototypes__Scar.json",
+   "files": 1,
+   "bytes": 15157,
+   "entries": 30,
+   "keys": 8
+  },
+  {
+   "id": "DialogPoolPrototypes/Strelok",
+   "file": "DialogPoolPrototypes__Strelok.json",
+   "files": 1,
+   "bytes": 13691,
+   "entries": 26,
+   "keys": 8
+  },
+  {
+   "id": "DialogPoolPrototypes/Voronin",
+   "file": "DialogPoolPrototypes__Voronin.json",
+   "files": 1,
+   "bytes": 18096,
+   "entries": 31,
+   "keys": 8
+  },
+  {
+   "id": "DialogPoolPrototypes/Zombie",
+   "file": "DialogPoolPrototypes__Zombie.json",
+   "files": 1,
+   "bytes": 8104,
+   "entries": 12,
+   "keys": 10
+  },
+  {
+   "id": "DialogPrototypes",
+   "file": "DialogPrototypes.json",
+   "files": 1,
+   "bytes": 368,
+   "entries": 1,
+   "keys": 16
+  },
+  {
+   "id": "DialogPrototypes/*",
+   "file": "DialogPrototypes__all.json",
+   "files": 8227,
+   "bytes": 29009129,
+   "entries": 27486,
+   "keys": 270
+  },
+  {
+   "id": "DifficultyPrototypes",
+   "file": "DifficultyPrototypes.json",
+   "files": 1,
+   "bytes": 22751,
+   "entries": 11,
+   "keys": 81
+  },
+  {
+   "id": "DoorPrototypes",
+   "file": "DoorPrototypes.json",
+   "files": 1,
+   "bytes": 1724,
+   "entries": 6,
+   "keys": 18
+  },
+  {
+   "id": "EffectPrototypes",
+   "file": "EffectPrototypes.json",
+   "files": 1,
+   "bytes": 919326,
+   "entries": 2426,
+   "keys": 135
+  },
+  {
+   "id": "EffectSourcePriorityPrototypes",
+   "file": "EffectSourcePriorityPrototypes.json",
+   "files": 1,
+   "bytes": 1074,
+   "entries": 2,
+   "keys": 5
+  },
+  {
+   "id": "EmissionPrototypes",
+   "file": "EmissionPrototypes.json",
+   "files": 1,
+   "bytes": 7875,
+   "entries": 6,
+   "keys": 34
+  },
+  {
+   "id": "EnemyEvaluatorPrototypes",
+   "file": "EnemyEvaluatorPrototypes.json",
+   "files": 1,
+   "bytes": 749,
+   "entries": 1,
+   "keys": 15
+  },
+  {
+   "id": "ExplosionPrototypes",
+   "file": "ExplosionPrototypes.json",
+   "files": 1,
+   "bytes": 14908,
+   "entries": 12,
+   "keys": 36
+  },
+  {
+   "id": "FaceBlockingBlendMaskPrototypes",
+   "file": "FaceBlockingBlendMaskPrototypes.json",
+   "files": 1,
+   "bytes": 21381,
+   "entries": 16,
+   "keys": 10
+  },
+  {
+   "id": "FactionActionRestrictionPrototypes",
+   "file": "FactionActionRestrictionPrototypes.json",
+   "files": 1,
+   "bytes": 625,
+   "entries": 3,
+   "keys": 4
+  },
+  {
+   "id": "FactionPrototypes",
+   "file": "FactionPrototypes.json",
+   "files": 1,
+   "bytes": 0,
+   "entries": 0,
+   "keys": 0
+  },
+  {
+   "id": "FastTravelDestinationPrototypes",
+   "file": "FastTravelDestinationPrototypes.json",
+   "files": 1,
+   "bytes": 32225,
+   "entries": 72,
+   "keys": 26
+  },
+  {
+   "id": "FastTravelEconomyPrototypes",
+   "file": "FastTravelEconomyPrototypes.json",
+   "files": 1,
+   "bytes": 7193,
+   "entries": 2,
+   "keys": 51
+  },
+  {
+   "id": "FastTravelLocationPrototypes",
+   "file": "FastTravelLocationPrototypes.json",
+   "files": 1,
+   "bytes": 5581,
+   "entries": 15,
+   "keys": 16
+  },
+  {
+   "id": "FastTravelPrototypes",
+   "file": "FastTravelPrototypes.json",
+   "files": 1,
+   "bytes": 43196,
+   "entries": 15,
+   "keys": 33
+  },
+  {
+   "id": "FlashlightPrototypes",
+   "file": "FlashlightPrototypes.json",
+   "files": 1,
+   "bytes": 442645,
+   "entries": 4,
+   "keys": 97
+  },
+  {
+   "id": "FloatProviderPrototypes",
+   "file": "FloatProviderPrototypes.json",
+   "files": 1,
+   "bytes": 4581,
+   "entries": 19,
+   "keys": 17
+  },
+  {
+   "id": "FloatProviderPrototypes/ConstFloatProviderPrototypes",
+   "file": "FloatProviderPrototypes__ConstFloatProviderPrototypes.json",
+   "files": 1,
+   "bytes": 581,
+   "entries": 5,
+   "keys": 3
+  },
+  {
+   "id": "FloatProviderPrototypes/EffectFloatProviderPrototypes",
+   "file": "FloatProviderPrototypes__EffectFloatProviderPrototypes.json",
+   "files": 1,
+   "bytes": 1343,
+   "entries": 6,
+   "keys": 6
+  },
+  {
+   "id": "FloatProviderPrototypes/PostEffectFloatProviderPrototypes",
+   "file": "FloatProviderPrototypes__PostEffectFloatProviderPrototypes.json",
+   "files": 1,
+   "bytes": 355,
+   "entries": 2,
+   "keys": 3
+  },
+  {
+   "id": "FloatProviderPrototypes/VitalFloatProviderProtototypes",
+   "file": "FloatProviderPrototypes__VitalFloatProviderProtototypes.json",
+   "files": 1,
+   "bytes": 1315,
+   "entries": 9,
+   "keys": 3
+  },
+  {
+   "id": "FloatProviderPrototypes/WeaponFloatProviderPrototypes",
+   "file": "FloatProviderPrototypes__WeaponFloatProviderPrototypes.json",
+   "files": 1,
+   "bytes": 4167,
+   "entries": 16,
+   "keys": 5
+  },
+  {
+   "id": "GameLoadingVariables",
+   "file": "GameLoadingVariables.json",
+   "files": 1,
+   "bytes": 402,
+   "entries": 1,
+   "keys": 10
+  },
+  {
+   "id": "GlobalVariablePrototypes",
+   "file": "GlobalVariablePrototypes.json",
+   "files": 1,
+   "bytes": 50551,
+   "entries": 333,
+   "keys": 5
+  },
+  {
+   "id": "GlobalVariablePrototypes/CluePrototypes",
+   "file": "GlobalVariablePrototypes__CluePrototypes.json",
+   "files": 1,
+   "bytes": 11670,
+   "entries": 112,
+   "keys": 5
+  },
+  {
+   "id": "GlobalVariablePrototypes/QuestDependencyPrototypes",
+   "file": "GlobalVariablePrototypes__QuestDependencyPrototypes.json",
+   "files": 1,
+   "bytes": 4149,
+   "entries": 24,
+   "keys": 5
+  },
+  {
+   "id": "GlobalVariablePrototypes/SQ95_GlobalVariablePrototypes",
+   "file": "GlobalVariablePrototypes__SQ95_GlobalVariablePrototypes.json",
+   "files": 1,
+   "bytes": 182,
+   "entries": 1,
+   "keys": 3
+  },
+  {
+   "id": "GreetingsPopupPrototypes",
+   "file": "GreetingsPopupPrototypes.json",
+   "files": 1,
+   "bytes": 1657,
+   "entries": 6,
+   "keys": 4
+  },
+  {
+   "id": "GroomBlockingMappingPrototypes",
+   "file": "GroomBlockingMappingPrototypes.json",
+   "files": 1,
+   "bytes": 16088,
+   "entries": 45,
+   "keys": 5
+  },
+  {
+   "id": "GroomGeneratorPrototypes",
+   "file": "GroomGeneratorPrototypes.json",
+   "files": 1,
+   "bytes": 10048617,
+   "entries": 91,
+   "keys": 72
+  },
+  {
+   "id": "HappyHoursPrototypes",
+   "file": "HappyHoursPrototypes.json",
+   "files": 1,
+   "bytes": 3469,
+   "entries": 6,
+   "keys": 7
+  },
+  {
+   "id": "ImpactPhysicalMaterialPrototypes",
+   "file": "ImpactPhysicalMaterialPrototypes.json",
+   "files": 1,
+   "bytes": 401048,
+   "entries": 11,
+   "keys": 15
+  },
+  {
+   "id": "InfotopicPrototypes",
+   "file": "InfotopicPrototypes.json",
+   "files": 1,
+   "bytes": 25434,
+   "entries": 38,
+   "keys": 49
+  },
+  {
+   "id": "InputManagerConstants",
+   "file": "InputManagerConstants.json",
+   "files": 1,
+   "bytes": 1742,
+   "entries": 2,
+   "keys": 12
+  },
+  {
+   "id": "InputMappingContextPrototypes",
+   "file": "InputMappingContextPrototypes.json",
+   "files": 1,
+   "bytes": 16875,
+   "entries": 50,
+   "keys": 7
+  },
+  {
+   "id": "ItemContainerPrototypes",
+   "file": "ItemContainerPrototypes.json",
+   "files": 1,
+   "bytes": 8594,
+   "entries": 26,
+   "keys": 12
+  },
+  {
+   "id": "ItemGeneratorPrototypes",
+   "file": "ItemGeneratorPrototypes.json",
+   "files": 1,
+   "bytes": 768730,
+   "entries": 417,
+   "keys": 31
+  },
+  {
+   "id": "ItemGeneratorPrototypes/BenchmarkItemGeneratorPrototypes",
+   "file": "ItemGeneratorPrototypes__BenchmarkItemGeneratorPrototypes.json",
+   "files": 1,
+   "bytes": 205457,
+   "entries": 26,
+   "keys": 18
+  },
+  {
+   "id": "ItemGeneratorPrototypes/DebugItemGeneratorPrototypes",
+   "file": "ItemGeneratorPrototypes__DebugItemGeneratorPrototypes.json",
+   "files": 1,
+   "bytes": 27253,
+   "entries": 4,
+   "keys": 16
+  },
+  {
+   "id": "ItemGeneratorPrototypes/DynamicItemGenerator",
+   "file": "ItemGeneratorPrototypes__DynamicItemGenerator.json",
+   "files": 1,
+   "bytes": 837021,
+   "entries": 279,
+   "keys": 41
+  },
+  {
+   "id": "ItemGeneratorPrototypes/GDItemGeneratorPrototype/*",
+   "file": "ItemGeneratorPrototypes__GDItemGeneratorPrototype__all.json",
+   "files": 2,
+   "bytes": 1125,
+   "entries": 2,
+   "keys": 12
+  },
+  {
+   "id": "ItemGeneratorPrototypes/Gamepass_ItemGenerators",
+   "file": "ItemGeneratorPrototypes__Gamepass_ItemGenerators.json",
+   "files": 1,
+   "bytes": 632835,
+   "entries": 893,
+   "keys": 30
+  },
+  {
+   "id": "ItemGeneratorPrototypes/QuestItemGeneratorPrototypes",
+   "file": "ItemGeneratorPrototypes__QuestItemGeneratorPrototypes.json",
+   "files": 1,
+   "bytes": 791227,
+   "entries": 727,
+   "keys": 41
+  },
+  {
+   "id": "ItemGeneratorPrototypes/QuestNPCGeneratorPrototypes/*",
+   "file": "ItemGeneratorPrototypes__QuestNPCGeneratorPrototypes__all.json",
+   "files": 14,
+   "bytes": 7049,
+   "entries": 21,
+   "keys": 20
+  },
+  {
+   "id": "ItemGeneratorPrototypes/QuestRewardsPrototype",
+   "file": "ItemGeneratorPrototypes__QuestRewardsPrototype.json",
+   "files": 1,
+   "bytes": 255,
+   "entries": 1,
+   "keys": 3
+  },
+  {
+   "id": "ItemGeneratorPrototypes/QuestRewardsPrototypes/*",
+   "file": "ItemGeneratorPrototypes__QuestRewardsPrototypes__all.json",
+   "files": 212,
+   "bytes": 182289,
+   "entries": 608,
+   "keys": 27
+  },
+  {
+   "id": "ItemGeneratorPrototypes/QuestStashBodyItemGeneratorPrototypes/*",
+   "file": "ItemGeneratorPrototypes__QuestStashBodyItemGeneratorPrototypes__all.json",
+   "files": 71,
+   "bytes": 86894,
+   "entries": 108,
+   "keys": 29
+  },
+  {
+   "id": "ItemPrototypes",
+   "file": "ItemPrototypes.json",
+   "files": 1,
+   "bytes": 1450,
+   "entries": 1,
+   "keys": 34
+  },
+  {
+   "id": "ItemPrototypes/AmmoPrototypes",
+   "file": "ItemPrototypes__AmmoPrototypes.json",
+   "files": 1,
+   "bytes": 22951,
+   "entries": 35,
+   "keys": 36
+  },
+  {
+   "id": "ItemPrototypes/ArmorPrototypes",
+   "file": "ItemPrototypes__ArmorPrototypes.json",
+   "files": 1,
+   "bytes": 268823,
+   "entries": 87,
+   "keys": 63
+  },
+  {
+   "id": "ItemPrototypes/ArtifactPrototypes",
+   "file": "ItemPrototypes__ArtifactPrototypes.json",
+   "files": 1,
+   "bytes": 146000,
+   "entries": 150,
+   "keys": 100
+  },
+  {
+   "id": "ItemPrototypes/AttachPrototypes",
+   "file": "ItemPrototypes__AttachPrototypes.json",
+   "files": 1,
+   "bytes": 132859,
+   "entries": 218,
+   "keys": 84
+  },
+  {
+   "id": "ItemPrototypes/BinocularsPrototypes",
+   "file": "ItemPrototypes__BinocularsPrototypes.json",
+   "files": 1,
+   "bytes": 12572,
+   "entries": 4,
+   "keys": 72
+  },
+  {
+   "id": "ItemPrototypes/BlueprintPrototypes",
+   "file": "ItemPrototypes__BlueprintPrototypes.json",
+   "files": 1,
+   "bytes": 22651,
+   "entries": 81,
+   "keys": 14
+  },
+  {
+   "id": "ItemPrototypes/ConsumablePrototypes",
+   "file": "ItemPrototypes__ConsumablePrototypes.json",
+   "files": 1,
+   "bytes": 29689,
+   "entries": 21,
+   "keys": 45
+  },
+  {
+   "id": "ItemPrototypes/DetectorPrototypes",
+   "file": "ItemPrototypes__DetectorPrototypes.json",
+   "files": 1,
+   "bytes": 7341,
+   "entries": 5,
+   "keys": 37
+  },
+  {
+   "id": "ItemPrototypes/GDItemPrototypes",
+   "file": "ItemPrototypes__GDItemPrototypes.json",
+   "files": 1,
+   "bytes": 883,
+   "entries": 4,
+   "keys": 11
+  },
+  {
+   "id": "ItemPrototypes/GrenadePrototypes",
+   "file": "ItemPrototypes__GrenadePrototypes.json",
+   "files": 1,
+   "bytes": 2494,
+   "entries": 3,
+   "keys": 31
+  },
+  {
+   "id": "ItemPrototypes/KeyItemPrototypes",
+   "file": "ItemPrototypes__KeyItemPrototypes.json",
+   "files": 1,
+   "bytes": 4168,
+   "entries": 30,
+   "keys": 3
+  },
+  {
+   "id": "ItemPrototypes/MoneyPrototypes",
+   "file": "ItemPrototypes__MoneyPrototypes.json",
+   "files": 1,
+   "bytes": 2197,
+   "entries": 5,
+   "keys": 17
+  },
+  {
+   "id": "ItemPrototypes/MutantLootPrototypes",
+   "file": "ItemPrototypes__MutantLootPrototypes.json",
+   "files": 1,
+   "bytes": 5979,
+   "entries": 15,
+   "keys": 13
+  },
+  {
+   "id": "ItemPrototypes/NightVisionGogglesPrototypes",
+   "file": "ItemPrototypes__NightVisionGogglesPrototypes.json",
+   "files": 1,
+   "bytes": 5921,
+   "entries": 8,
+   "keys": 21
+  },
+  {
+   "id": "ItemPrototypes/QuestItemPrototypes",
+   "file": "ItemPrototypes__QuestItemPrototypes.json",
+   "files": 1,
+   "bytes": 127409,
+   "entries": 581,
+   "keys": 52
+  },
+  {
+   "id": "ItemPrototypes/WeaponPrototypes",
+   "file": "ItemPrototypes__WeaponPrototypes.json",
+   "files": 1,
+   "bytes": 146683,
+   "entries": 127,
+   "keys": 36
+  },
+  {
+   "id": "JournalQuestPrototypes",
+   "file": "JournalQuestPrototypes.json",
+   "files": 1,
+   "bytes": 146,
+   "entries": 1,
+   "keys": 7
+  },
+  {
+   "id": "JournalQuestPrototypes/*",
+   "file": "JournalQuestPrototypes__all.json",
+   "files": 193,
+   "bytes": 340419,
+   "entries": 197,
+   "keys": 18
+  },
+  {
+   "id": "KeyboardLayoutPresets/AZERTY_CustomizeControls",
+   "file": "KeyboardLayoutPresets__AZERTY_CustomizeControls.json",
+   "files": 1,
+   "bytes": 28897,
+   "entries": 1,
+   "keys": 294
+  },
+  {
+   "id": "KeyboardLayoutPresets/QWERTZ_CustomizeControls",
+   "file": "KeyboardLayoutPresets__QWERTZ_CustomizeControls.json",
+   "files": 1,
+   "bytes": 2256,
+   "entries": 1,
+   "keys": 86
+  },
+  {
+   "id": "LairPrototypes",
+   "file": "LairPrototypes.json",
+   "files": 1,
+   "bytes": 2888,
+   "entries": 1,
+   "keys": 19
+  },
+  {
+   "id": "LairPrototypes/GenericLairPrototypes",
+   "file": "LairPrototypes__GenericLairPrototypes.json",
+   "files": 1,
+   "bytes": 916056,
+   "entries": 74,
+   "keys": 30
+  },
+  {
+   "id": "LevelStreamingPrototypes",
+   "file": "LevelStreamingPrototypes.json",
+   "files": 1,
+   "bytes": 292,
+   "entries": 2,
+   "keys": 4
+  },
+  {
+   "id": "MarkerPrototypes",
+   "file": "MarkerPrototypes.json",
+   "files": 1,
+   "bytes": 92057,
+   "entries": 359,
+   "keys": 14
+  },
+  {
+   "id": "MeleeWeaponPrototypes",
+   "file": "MeleeWeaponPrototypes.json",
+   "files": 1,
+   "bytes": 1933,
+   "entries": 3,
+   "keys": 29
+  },
+  {
+   "id": "MeshGeneratorPrototypes",
+   "file": "MeshGeneratorPrototypes.json",
+   "files": 1,
+   "bytes": 3367987,
+   "entries": 179,
+   "keys": 71
+  },
+  {
+   "id": "MeshGeneratorPrototypes/BenchmarkMeshGeneratorPrototypes",
+   "file": "MeshGeneratorPrototypes__BenchmarkMeshGeneratorPrototypes.json",
+   "files": 1,
+   "bytes": 163986,
+   "entries": 30,
+   "keys": 34
+  },
+  {
+   "id": "MeshGeneratorPrototypes/PlayerMeshGeneratorPrototypes",
+   "file": "MeshGeneratorPrototypes__PlayerMeshGeneratorPrototypes.json",
+   "files": 1,
+   "bytes": 24287,
+   "entries": 57,
+   "keys": 8
+  },
+  {
+   "id": "MeshGeneratorPrototypes/PsyMeshGeneratorPrototypes",
+   "file": "MeshGeneratorPrototypes__PsyMeshGeneratorPrototypes.json",
+   "files": 1,
+   "bytes": 27589,
+   "entries": 19,
+   "keys": 16
+  },
+  {
+   "id": "MeshGeneratorPrototypes/QuestMeshGeneratorPrototypes",
+   "file": "MeshGeneratorPrototypes__QuestMeshGeneratorPrototypes.json",
+   "files": 1,
+   "bytes": 8640576,
+   "entries": 976,
+   "keys": 57
+  },
+  {
+   "id": "MeshGeneratorPrototypes/SettingsMeshGeneratorPrototypes/LR_MeshGeneratorPrototypes",
+   "file": "MeshGeneratorPrototypes__SettingsMeshGeneratorPrototypes__LR_MeshGeneratorPrototypes.json",
+   "files": 1,
+   "bytes": 3333495,
+   "entries": 179,
+   "keys": 70
+  },
+  {
+   "id": "MeshPrototypes",
+   "file": "MeshPrototypes.json",
+   "files": 1,
+   "bytes": 209762,
+   "entries": 873,
+   "keys": 22
+  },
+  {
+   "id": "MisansceneNodePrototypes/TestMisanscene",
+   "file": "MisansceneNodePrototypes__TestMisanscene.json",
+   "files": 1,
+   "bytes": 3431,
+   "entries": 8,
+   "keys": 16
+  },
+  {
+   "id": "MovementFXPrototypes",
+   "file": "MovementFXPrototypes.json",
+   "files": 1,
+   "bytes": 1006711,
+   "entries": 22,
+   "keys": 44
+  },
+  {
+   "id": "MusicManagerPrototypes",
+   "file": "MusicManagerPrototypes.json",
+   "files": 1,
+   "bytes": 14731,
+   "entries": 41,
+   "keys": 4
+  },
+  {
+   "id": "NPCNames",
+   "file": "NPCNames.json",
+   "files": 1,
+   "bytes": 46734,
+   "entries": 12,
+   "keys": 5
+  },
+  {
+   "id": "NPCNeedsPresetPrototypes",
+   "file": "NPCNeedsPresetPrototypes.json",
+   "files": 1,
+   "bytes": 64558,
+   "entries": 26,
+   "keys": 31
+  },
+  {
+   "id": "NPCNightVisionSetupPrototypes",
+   "file": "NPCNightVisionSetupPrototypes.json",
+   "files": 1,
+   "bytes": 211390,
+   "entries": 4,
+   "keys": 46
+  },
+  {
+   "id": "NPCPrototypes",
+   "file": "NPCPrototypes.json",
+   "files": 1,
+   "bytes": 878048,
+   "entries": 1354,
+   "keys": 30
+  },
+  {
+   "id": "NPCSpawnerPrototypes",
+   "file": "NPCSpawnerPrototypes.json",
+   "files": 1,
+   "bytes": 7072,
+   "entries": 33,
+   "keys": 8
+  },
+  {
+   "id": "NotePrototypes",
+   "file": "NotePrototypes.json",
+   "files": 1,
+   "bytes": 74913,
+   "entries": 563,
+   "keys": 7
+  },
+  {
+   "id": "NotificationEventPrototypes",
+   "file": "NotificationEventPrototypes.json",
+   "files": 1,
+   "bytes": 22119,
+   "entries": 8,
+   "keys": 9
+  },
+  {
+   "id": "ObjAimAssistParamsPrototypes",
+   "file": "ObjAimAssistParamsPrototypes.json",
+   "files": 1,
+   "bytes": 25000,
+   "entries": 17,
+   "keys": 7
+  },
+  {
+   "id": "ObjBinocularsParamsPrototypes",
+   "file": "ObjBinocularsParamsPrototypes.json",
+   "files": 1,
+   "bytes": 628,
+   "entries": 3,
+   "keys": 6
+  },
+  {
+   "id": "ObjCrouchParamsPrototypes",
+   "file": "ObjCrouchParamsPrototypes.json",
+   "files": 1,
+   "bytes": 217,
+   "entries": 2,
+   "keys": 3
+  },
+  {
+   "id": "ObjCustomAbilityDialogPrototypes",
+   "file": "ObjCustomAbilityDialogPrototypes.json",
+   "files": 1,
+   "bytes": 1207,
+   "entries": 2,
+   "keys": 6
+  },
+  {
+   "id": "ObjEffectMaxParamsPrototypes",
+   "file": "ObjEffectMaxParamsPrototypes.json",
+   "files": 1,
+   "bytes": 1415,
+   "entries": 2,
+   "keys": 5
+  },
+  {
+   "id": "ObjHoldBreathParamsPrototypes",
+   "file": "ObjHoldBreathParamsPrototypes.json",
+   "files": 1,
+   "bytes": 2482,
+   "entries": 2,
+   "keys": 11
+  },
+  {
+   "id": "ObjOnHitParamsPrototypes",
+   "file": "ObjOnHitParamsPrototypes.json",
+   "files": 1,
+   "bytes": 5922,
+   "entries": 2,
+   "keys": 21
+  },
+  {
+   "id": "ObjPrototypes",
+   "file": "ObjPrototypes.json",
+   "files": 1,
+   "bytes": 31587,
+   "entries": 2,
+   "keys": 382
+  },
+  {
+   "id": "ObjPrototypes/AshyBloodsucker",
+   "file": "ObjPrototypes__AshyBloodsucker.json",
+   "files": 1,
+   "bytes": 10016,
+   "entries": 1,
+   "keys": 192
+  },
+  {
+   "id": "ObjPrototypes/BlindDog",
+   "file": "ObjPrototypes__BlindDog.json",
+   "files": 1,
+   "bytes": 12967,
+   "entries": 2,
+   "keys": 214
+  },
+  {
+   "id": "ObjPrototypes/Bloodsucker",
+   "file": "ObjPrototypes__Bloodsucker.json",
+   "files": 1,
+   "bytes": 14485,
+   "entries": 3,
+   "keys": 211
+  },
+  {
+   "id": "ObjPrototypes/Boar",
+   "file": "ObjPrototypes__Boar.json",
+   "files": 1,
+   "bytes": 10142,
+   "entries": 1,
+   "keys": 179
+  },
+  {
+   "id": "ObjPrototypes/BoggyFlesh",
+   "file": "ObjPrototypes__BoggyFlesh.json",
+   "files": 1,
+   "bytes": 8723,
+   "entries": 1,
+   "keys": 164
+  },
+  {
+   "id": "ObjPrototypes/Burer",
+   "file": "ObjPrototypes__Burer.json",
+   "files": 1,
+   "bytes": 8573,
+   "entries": 2,
+   "keys": 110
+  },
+  {
+   "id": "ObjPrototypes/Cat",
+   "file": "ObjPrototypes__Cat.json",
+   "files": 1,
+   "bytes": 15020,
+   "entries": 4,
+   "keys": 221
+  },
+  {
+   "id": "ObjPrototypes/Chimera",
+   "file": "ObjPrototypes__Chimera.json",
+   "files": 1,
+   "bytes": 14243,
+   "entries": 1,
+   "keys": 250
+  },
+  {
+   "id": "ObjPrototypes/Controller",
+   "file": "ObjPrototypes__Controller.json",
+   "files": 1,
+   "bytes": 8435,
+   "entries": 3,
+   "keys": 119
+  },
+  {
+   "id": "ObjPrototypes/Deer",
+   "file": "ObjPrototypes__Deer.json",
+   "files": 1,
+   "bytes": 8303,
+   "entries": 1,
+   "keys": 164
+  },
+  {
+   "id": "ObjPrototypes/Faust",
+   "file": "ObjPrototypes__Faust.json",
+   "files": 1,
+   "bytes": 4448,
+   "entries": 3,
+   "keys": 81
+  },
+  {
+   "id": "ObjPrototypes/Flesh",
+   "file": "ObjPrototypes__Flesh.json",
+   "files": 1,
+   "bytes": 9624,
+   "entries": 1,
+   "keys": 177
+  },
+  {
+   "id": "ObjPrototypes/GeneralNPCObjPrototypes",
+   "file": "ObjPrototypes__GeneralNPCObjPrototypes.json",
+   "files": 1,
+   "bytes": 118089,
+   "entries": 217,
+   "keys": 161
+  },
+  {
+   "id": "ObjPrototypes/Granit",
+   "file": "ObjPrototypes__Granit.json",
+   "files": 1,
+   "bytes": 3159,
+   "entries": 4,
+   "keys": 47
+  },
+  {
+   "id": "ObjPrototypes/HelmedBoar",
+   "file": "ObjPrototypes__HelmedBoar.json",
+   "files": 1,
+   "bytes": 9089,
+   "entries": 1,
+   "keys": 163
+  },
+  {
+   "id": "ObjPrototypes/Korshunov",
+   "file": "ObjPrototypes__Korshunov.json",
+   "files": 1,
+   "bytes": 3193,
+   "entries": 1,
+   "keys": 53
+  },
+  {
+   "id": "ObjPrototypes/MoldyBlindDog",
+   "file": "ObjPrototypes__MoldyBlindDog.json",
+   "files": 1,
+   "bytes": 11952,
+   "entries": 1,
+   "keys": 206
+  },
+  {
+   "id": "ObjPrototypes/MutantBase",
+   "file": "ObjPrototypes__MutantBase.json",
+   "files": 1,
+   "bytes": 5264,
+   "entries": 1,
+   "keys": 133
+  },
+  {
+   "id": "ObjPrototypes/Poltergeist",
+   "file": "ObjPrototypes__Poltergeist.json",
+   "files": 1,
+   "bytes": 8948,
+   "entries": 6,
+   "keys": 101
+  },
+  {
+   "id": "ObjPrototypes/PorcupineBoar",
+   "file": "ObjPrototypes__PorcupineBoar.json",
+   "files": 1,
+   "bytes": 9170,
+   "entries": 1,
+   "keys": 163
+  },
+  {
+   "id": "ObjPrototypes/PrologueBloodsucker",
+   "file": "ObjPrototypes__PrologueBloodsucker.json",
+   "files": 1,
+   "bytes": 11179,
+   "entries": 1,
+   "keys": 208
+  },
+  {
+   "id": "ObjPrototypes/PseudoDog",
+   "file": "ObjPrototypes__PseudoDog.json",
+   "files": 1,
+   "bytes": 14506,
+   "entries": 4,
+   "keys": 160
+  },
+  {
+   "id": "ObjPrototypes/Pseudogiant",
+   "file": "ObjPrototypes__Pseudogiant.json",
+   "files": 1,
+   "bytes": 9239,
+   "entries": 2,
+   "keys": 163
+  },
+  {
+   "id": "ObjPrototypes/QuestObjPrototypes",
+   "file": "ObjPrototypes__QuestObjPrototypes.json",
+   "files": 1,
+   "bytes": 342993,
+   "entries": 1380,
+   "keys": 71
+  },
+  {
+   "id": "ObjPrototypes/RatSwarm",
+   "file": "ObjPrototypes__RatSwarm.json",
+   "files": 1,
+   "bytes": 3176,
+   "entries": 5,
+   "keys": 56
+  },
+  {
+   "id": "ObjPrototypes/Scar",
+   "file": "ObjPrototypes__Scar.json",
+   "files": 1,
+   "bytes": 4169,
+   "entries": 1,
+   "keys": 89
+  },
+  {
+   "id": "ObjPrototypes/Snork",
+   "file": "ObjPrototypes__Snork.json",
+   "files": 1,
+   "bytes": 24551,
+   "entries": 2,
+   "keys": 401
+  },
+  {
+   "id": "ObjPrototypes/Strelok",
+   "file": "ObjPrototypes__Strelok.json",
+   "files": 1,
+   "bytes": 5691,
+   "entries": 1,
+   "keys": 95
+  },
+  {
+   "id": "ObjPrototypes/Supersoldier",
+   "file": "ObjPrototypes__Supersoldier.json",
+   "files": 1,
+   "bytes": 3762,
+   "entries": 1,
+   "keys": 99
+  },
+  {
+   "id": "ObjPrototypes/TestNPCObjPrototypes",
+   "file": "ObjPrototypes__TestNPCObjPrototypes.json",
+   "files": 1,
+   "bytes": 617,
+   "entries": 2,
+   "keys": 6
+  },
+  {
+   "id": "ObjPrototypes/Tushkan",
+   "file": "ObjPrototypes__Tushkan.json",
+   "files": 1,
+   "bytes": 8790,
+   "entries": 1,
+   "keys": 171
+  },
+  {
+   "id": "ObjSleepParamsPrototypes",
+   "file": "ObjSleepParamsPrototypes.json",
+   "files": 1,
+   "bytes": 1002,
+   "entries": 2,
+   "keys": 13
+  },
+  {
+   "id": "ObjWeatherParamsPrototypes",
+   "file": "ObjWeatherParamsPrototypes.json",
+   "files": 1,
+   "bytes": 443,
+   "entries": 2,
+   "keys": 8
+  },
+  {
+   "id": "ObjWeightParamsPrototypes",
+   "file": "ObjWeightParamsPrototypes.json",
+   "files": 1,
+   "bytes": 1403,
+   "entries": 2,
+   "keys": 8
+  },
+  {
+   "id": "PDATutorialPrototypes",
+   "file": "PDATutorialPrototypes.json",
+   "files": 1,
+   "bytes": 66480,
+   "entries": 148,
+   "keys": 23
+  },
+  {
+   "id": "PackOfItemsGroupPrototypes",
+   "file": "PackOfItemsGroupPrototypes.json",
+   "files": 1,
+   "bytes": 158846,
+   "entries": 47,
+   "keys": 12
+  },
+  {
+   "id": "PassiveDetectorPrototypes",
+   "file": "PassiveDetectorPrototypes.json",
+   "files": 1,
+   "bytes": 2647,
+   "entries": 4,
+   "keys": 10
+  },
+  {
+   "id": "PhysicsInteractionPrototypes",
+   "file": "PhysicsInteractionPrototypes.json",
+   "files": 1,
+   "bytes": 135499,
+   "entries": 88,
+   "keys": 31
+  },
+  {
+   "id": "PostEffectProcessorPrototypes",
+   "file": "PostEffectProcessorPrototypes.json",
+   "files": 1,
+   "bytes": 31709,
+   "entries": 99,
+   "keys": 16
+  },
+  {
+   "id": "PostProcessMaterialPrototypes",
+   "file": "PostProcessMaterialPrototypes.json",
+   "files": 1,
+   "bytes": 15175,
+   "entries": 54,
+   "keys": 4
+  },
+  {
+   "id": "PostProcessParamPrototypes",
+   "file": "PostProcessParamPrototypes.json",
+   "files": 1,
+   "bytes": 12842,
+   "entries": 86,
+   "keys": 3
+  },
+  {
+   "id": "ProjectilePrototypes",
+   "file": "ProjectilePrototypes.json",
+   "files": 1,
+   "bytes": 7748,
+   "entries": 16,
+   "keys": 29
+  },
+  {
+   "id": "QuestNodePrototypes",
+   "file": "QuestNodePrototypes.json",
+   "files": 1,
+   "bytes": 197,
+   "entries": 1,
+   "keys": 7
+  },
+  {
+   "id": "QuestNodePrototypes/*",
+   "file": "QuestNodePrototypes__all.json",
+   "files": 1295,
+   "bytes": 70450913,
+   "entries": 84547,
+   "keys": 507
+  },
+  {
+   "id": "QuestPrototypes",
+   "file": "QuestPrototypes.json",
+   "files": 1,
+   "bytes": 161,
+   "entries": 1,
+   "keys": 7
+  },
+  {
+   "id": "QuestPrototypes/*",
+   "file": "QuestPrototypes__all.json",
+   "files": 1307,
+   "bytes": 102049,
+   "entries": 1307,
+   "keys": 8
+  },
+  {
+   "id": "QuickSaveVariables",
+   "file": "QuickSaveVariables.json",
+   "files": 1,
+   "bytes": 195,
+   "entries": 1,
+   "keys": 2
+  },
+  {
+   "id": "RegionMusicPrototypes",
+   "file": "RegionMusicPrototypes.json",
+   "files": 1,
+   "bytes": 6162,
+   "entries": 23,
+   "keys": 5
+  },
+  {
+   "id": "RelationPrototypes",
+   "file": "RelationPrototypes.json",
+   "files": 1,
+   "bytes": 34791,
+   "entries": 1,
+   "keys": 148
+  },
+  {
+   "id": "RestrictorsPrototypes",
+   "file": "RestrictorsPrototypes.json",
+   "files": 1,
+   "bytes": 494477,
+   "entries": 1,
+   "keys": 11
+  },
+  {
+   "id": "SaveLoadVariables",
+   "file": "SaveLoadVariables.json",
+   "files": 1,
+   "bytes": 2161,
+   "entries": 1,
+   "keys": 36
+  },
+  {
+   "id": "Scripts/OnGameLaunch/*",
+   "file": "Scripts__OnGameLaunch__all.json",
+   "files": 333,
+   "bytes": 97548,
+   "entries": 335,
+   "keys": 3
+  },
+  {
+   "id": "Scripts/ScenarioFlagScripts",
+   "file": "Scripts__ScenarioFlagScripts.json",
+   "files": 1,
+   "bytes": 854,
+   "entries": 3,
+   "keys": 9
+  },
+  {
+   "id": "SettingsVariablesPC",
+   "file": "SettingsVariablesPC.json",
+   "files": 1,
+   "bytes": 9791,
+   "entries": 10,
+   "keys": 231
+  },
+  {
+   "id": "SettingsVariablesPS5Base",
+   "file": "SettingsVariablesPS5Base.json",
+   "files": 1,
+   "bytes": 9444,
+   "entries": 9,
+   "keys": 199
+  },
+  {
+   "id": "SettingsVariablesPS5Pro",
+   "file": "SettingsVariablesPS5Pro.json",
+   "files": 1,
+   "bytes": 9396,
+   "entries": 9,
+   "keys": 198
+  },
+  {
+   "id": "SettingsVariablesWin64",
+   "file": "SettingsVariablesWin64.json",
+   "files": 1,
+   "bytes": 10654,
+   "entries": 10,
+   "keys": 253
+  },
+  {
+   "id": "SettingsVariablesWinGDK",
+   "file": "SettingsVariablesWinGDK.json",
+   "files": 1,
+   "bytes": 10654,
+   "entries": 10,
+   "keys": 253
+  },
+  {
+   "id": "SettingsVariablesXSS",
+   "file": "SettingsVariablesXSS.json",
+   "files": 1,
+   "bytes": 9988,
+   "entries": 9,
+   "keys": 214
+  },
+  {
+   "id": "SettingsVariablesXSX",
+   "file": "SettingsVariablesXSX.json",
+   "files": 1,
+   "bytes": 9705,
+   "entries": 8,
+   "keys": 208
+  },
+  {
+   "id": "SingletonConstants",
+   "file": "SingletonConstants.json",
+   "files": 1,
+   "bytes": 4694,
+   "entries": 6,
+   "keys": 65
+  },
+  {
+   "id": "SingletonConstants/BarkManager",
+   "file": "SingletonConstants__BarkManager.json",
+   "files": 1,
+   "bytes": 5478,
+   "entries": 8,
+   "keys": 109
+  },
+  {
+   "id": "SingletonConstants/DialogLight",
+   "file": "SingletonConstants__DialogLight.json",
+   "files": 1,
+   "bytes": 4819,
+   "entries": 6,
+   "keys": 34
+  },
+  {
+   "id": "SmartCoverPrototypes",
+   "file": "SmartCoverPrototypes.json",
+   "files": 1,
+   "bytes": 24442,
+   "entries": 3,
+   "keys": 22
+  },
+  {
+   "id": "SpawnActorPrototypes",
+   "file": "SpawnActorPrototypes.json",
+   "files": 1,
+   "bytes": 458,
+   "entries": 1,
+   "keys": 19
+  },
+  {
+   "id": "SpawnActorPrototypes/*",
+   "file": "SpawnActorPrototypes__all.json",
+   "files": 130718,
+   "bytes": 191187325,
+   "entries": 130688,
+   "keys": 341
+  },
+  {
+   "id": "StashPrototypes",
+   "file": "StashPrototypes.json",
+   "files": 1,
+   "bytes": 417648,
+   "entries": 19,
+   "keys": 82
+  },
+  {
+   "id": "Statistics",
+   "file": "Statistics.json",
+   "files": 1,
+   "bytes": 7534,
+   "entries": 3,
+   "keys": 17
+  },
+  {
+   "id": "TeleportGroupPrototypes",
+   "file": "TeleportGroupPrototypes.json",
+   "files": 1,
+   "bytes": 200,
+   "entries": 2,
+   "keys": 2
+  },
+  {
+   "id": "TeleportPrototypes",
+   "file": "TeleportPrototypes.json",
+   "files": 1,
+   "bytes": 2769,
+   "entries": 12,
+   "keys": 4
+  },
+  {
+   "id": "Texts/*",
+   "file": "Texts__all.json",
+   "files": 7,
+   "bytes": 2363,
+   "entries": 0,
+   "keys": 0
+  },
+  {
+   "id": "TradePrototypes",
+   "file": "TradePrototypes.json",
+   "files": 1,
+   "bytes": 96158,
+   "entries": 74,
+   "keys": 24
+  },
+  {
+   "id": "UpdatePopupPrototypes",
+   "file": "UpdatePopupPrototypes.json",
+   "files": 1,
+   "bytes": 7562,
+   "entries": 3,
+   "keys": 14
+  },
+  {
+   "id": "UpgradePrototypes",
+   "file": "UpgradePrototypes.json",
+   "files": 1,
+   "bytes": 1278995,
+   "entries": 1288,
+   "keys": 42
+  },
+  {
+   "id": "UserNotificationPrototypes",
+   "file": "UserNotificationPrototypes.json",
+   "files": 1,
+   "bytes": 1032,
+   "entries": 5,
+   "keys": 6
+  },
+  {
+   "id": "VoiceModulatorPrototypes",
+   "file": "VoiceModulatorPrototypes.json",
+   "files": 1,
+   "bytes": 2709,
+   "entries": 6,
+   "keys": 7
+  },
+  {
+   "id": "WaterVariables",
+   "file": "WaterVariables.json",
+   "files": 1,
+   "bytes": 3362,
+   "entries": 1,
+   "keys": 4
+  },
+  {
+   "id": "WeaponData/CharacterWeaponSettingsPrototypes",
+   "file": "WeaponData__CharacterWeaponSettingsPrototypes.json",
+   "files": 1,
+   "bytes": 7099,
+   "entries": 9,
+   "keys": 49
+  },
+  {
+   "id": "WeaponData/CharacterWeaponSettingsPrototypes/NPCWeaponSettingsPrototypes",
+   "file": "WeaponData__CharacterWeaponSettingsPrototypes__NPCWeaponSettingsPrototypes.json",
+   "files": 1,
+   "bytes": 45844,
+   "entries": 75,
+   "keys": 19
+  },
+  {
+   "id": "WeaponData/CharacterWeaponSettingsPrototypes/PlayerWeaponSettingsPrototypes",
+   "file": "WeaponData__CharacterWeaponSettingsPrototypes__PlayerWeaponSettingsPrototypes.json",
+   "files": 1,
+   "bytes": 40643,
+   "entries": 66,
+   "keys": 25
+  },
+  {
+   "id": "WeaponData/WeaponAttributesPrototypes",
+   "file": "WeaponData__WeaponAttributesPrototypes.json",
+   "files": 1,
+   "bytes": 6597,
+   "entries": 2,
+   "keys": 35
+  },
+  {
+   "id": "WeaponData/WeaponAttributesPrototypes/NPCWeaponAttributesPrototypes",
+   "file": "WeaponData__WeaponAttributesPrototypes__NPCWeaponAttributesPrototypes.json",
+   "files": 1,
+   "bytes": 383849,
+   "entries": 77,
+   "keys": 44
+  },
+  {
+   "id": "WeaponData/WeaponAttributesPrototypes/PlayerWeaponAttributesPrototypes",
+   "file": "WeaponData__WeaponAttributesPrototypes__PlayerWeaponAttributesPrototypes.json",
+   "files": 1,
+   "bytes": 48807,
+   "entries": 69,
+   "keys": 16
+  },
+  {
+   "id": "WeaponData/WeaponGeneralSetupPrototypes",
+   "file": "WeaponData__WeaponGeneralSetupPrototypes.json",
+   "files": 1,
+   "bytes": 776002,
+   "entries": 92,
+   "keys": 212
+  },
+  {
+   "id": "WeatherChainPrototypes",
+   "file": "WeatherChainPrototypes.json",
+   "files": 1,
+   "bytes": 10205,
+   "entries": 18,
+   "keys": 10
+  },
+  {
+   "id": "WeatherPrototypes/Cloudy",
+   "file": "WeatherPrototypes__Cloudy.json",
+   "files": 1,
+   "bytes": 60206,
+   "entries": 1,
+   "keys": 168
+  },
+  {
+   "id": "WeatherPrototypes/DefaultTest",
+   "file": "WeatherPrototypes__DefaultTest.json",
+   "files": 1,
+   "bytes": 184192,
+   "entries": 1,
+   "keys": 161
+  },
+  {
+   "id": "WeatherPrototypes/Emission",
+   "file": "WeatherPrototypes__Emission.json",
+   "files": 1,
+   "bytes": 149294,
+   "entries": 1,
+   "keys": 168
+  },
+  {
+   "id": "WeatherPrototypes/HeavyClouds",
+   "file": "WeatherPrototypes__HeavyClouds.json",
+   "files": 1,
+   "bytes": 149487,
+   "entries": 1,
+   "keys": 168
+  },
+  {
+   "id": "WeatherSelectionPrototypes",
+   "file": "WeatherSelectionPrototypes.json",
+   "files": 1,
+   "bytes": 52750,
+   "entries": 45,
+   "keys": 11
+  },
+  {
+   "id": "ref/refs",
+   "file": "ref__refs.json",
+   "files": 1,
+   "bytes": 4446,
+   "entries": 7,
+   "keys": 10
+  }
+ ]
+}

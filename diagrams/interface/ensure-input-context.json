@@ -1,0 +1,109 @@
+{
+  "out": "public/media/interface/bp-ensure-input-context.svg",
+  "nodes": [
+    {
+      "id": "fe",
+      "kind": "input",
+      "title": "Add Input Context",
+      "x": 0,
+      "y": 0,
+      "out": [
+        {
+          "id": "then",
+          "exec": true
+        },
+        {
+          "id": "pc",
+          "name": "Player",
+          "type": "Player Controller"
+        }
+      ]
+    },
+    {
+      "id": "ss",
+      "kind": "pure",
+      "title": "Get EnhancedInputLocalPlayerSubsystem",
+      "x": 200,
+      "y": 180,
+      "in": [
+        {
+          "id": "p",
+          "name": "Player Controller",
+          "type": "Player Controller"
+        }
+      ],
+      "out": [
+        {
+          "id": "rv",
+          "name": "Return Value"
+        }
+      ]
+    },
+    {
+      "id": "add",
+      "kind": "call",
+      "title": "Add Mapping Context",
+      "x": 566,
+      "y": 0,
+      "in": [
+        {
+          "id": "in",
+          "exec": true
+        },
+        {
+          "id": "t",
+          "name": "Target"
+        },
+        {
+          "id": "m",
+          "name": "Mapping Context",
+          "value": "IMC_MyMod"
+        },
+        {
+          "id": "p",
+          "name": "Priority",
+          "type": "int",
+          "value": "-100"
+        }
+      ],
+      "out": [
+        {
+          "id": "then",
+          "exec": true
+        }
+      ]
+    }
+  ],
+  "links": [
+    [
+      "fe.then",
+      "add.in"
+    ],
+    [
+      "fe.pc",
+      "ss.p"
+    ],
+    [
+      "ss.rv",
+      "add.t"
+    ]
+  ],
+  "badges": [
+    {
+      "n": 1,
+      "at": "fe"
+    },
+    {
+      "n": 2,
+      "at": "ss"
+    },
+    {
+      "n": 3,
+      "at": "add.m"
+    },
+    {
+      "n": 4,
+      "at": "add.p"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+<svg viewBox="0 0 800 418" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line dg-line--bright" d="M161 72 C200 72 142 73 181 73"/>
+  <path class="dg-line" d="M444 97 C658.5 97 -203.5 212 11 212"/>
+  <path class="dg-line" d="M529 236 C711 236 -21 386 161 386"/>
+  <path class="dg-line dg-line--bright" d="M444 73 C527.5 73 527.5 73 611 73"/>
+  <path class="dg-line" d="M515 362 C563 362 563 97 611 97"/>
+  <rect class="dg-plate" x="12" y="12" width="148" height="76" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="148" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="32">Custom event</text>
+  <text class="dg-title" x="22" y="48">LogHeldItem</text>
+  <path class="dg-line dg-line--faint" d="M12 58 H160"/>
+  <path class="dg-glyph" d="M149 67 H155 L160 72 L155 77 H149 Z"/>
+  <rect class="dg-plate" x="182" y="12" width="261" height="101" rx="4"/>
+  <rect class="dg-line" x="182" y="12" width="261" height="101" rx="4"/>
+  <text class="dg-title" x="192" y="35">Get Player Item in Hands Data</text>
+  <text class="dg-small" x="192" y="49">Cpp Mediator</text>
+  <path class="dg-line dg-line--faint" d="M182 59 H443"/>
+  <path class="dg-glyph" d="M183 68 H189 L194 73 L189 78 H183 Z"/>
+  <path class="dg-glyph" d="M432 68 H438 L443 73 L438 78 H432 Z"/>
+  <circle class="dg-glyph" cx="437" cy="97" r="4"/>
+  <text class="dg-small dg-small--bright" x="427" y="101" text-anchor="end">Return Value</text>
+  <text class="dg-mono" x="345" y="101" text-anchor="end">PlayerItemInHandsData</text>
+  <rect class="dg-plate" x="12" y="152" width="516" height="100" rx="4"/>
+  <rect class="dg-line" x="12" y="152" width="516" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="172">Pure</text>
+  <text class="dg-title" x="22" y="188">Break PlayerItemInHandsData</text>
+  <path class="dg-line dg-line--faint" d="M12 198 H528"/>
+  <circle class="dg-glyph" cx="18" cy="212" r="4"/>
+  <text class="dg-small dg-small--bright" x="28" y="216">Player Item in Hands Data</text>
+  <circle class="dg-ring" cx="522" cy="212" r="4"/>
+  <text class="dg-small dg-small--bright" x="512" y="216" text-anchor="end">Main Hand Equipment Type</text>
+  <text class="dg-mono" x="361" y="216" text-anchor="end">EMainHandEquipmentType</text>
+  <circle class="dg-glyph" cx="522" cy="236" r="4"/>
+  <text class="dg-small dg-small--bright" x="512" y="240" text-anchor="end">Main Hand Item Prototype ID</text>
+  <text class="dg-mono" x="338" y="240" text-anchor="end">string</text>
+  <rect class="dg-plate" x="162" y="302" width="352" height="100" rx="4"/>
+  <rect class="dg-line" x="162" y="302" width="352" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="172" y="322">Pure</text>
+  <text class="dg-title" x="172" y="338">Append</text>
+  <path class="dg-line dg-line--faint" d="M162 348 H514"/>
+  <circle class="dg-ring" cx="168" cy="362" r="4"/>
+  <text class="dg-small dg-small--bright" x="178" y="366">A</text>
+  <text class="dg-mono" x="196" y="366">string</text>
+  <rect class="dg-line dg-line--faint" x="244" y="353" width="96" height="18" rx="2"/>
+  <text class="dg-mono" x="250" y="366">[MyMod] held </text>
+  <circle class="dg-glyph" cx="168" cy="386" r="4"/>
+  <text class="dg-small dg-small--bright" x="178" y="390">B</text>
+  <text class="dg-mono" x="196" y="390">string</text>
+  <circle class="dg-glyph" cx="508" cy="362" r="4"/>
+  <text class="dg-small dg-small--bright" x="498" y="366" text-anchor="end">Return Value</text>
+  <text class="dg-mono" x="416" y="366" text-anchor="end">string</text>
+  <rect class="dg-plate" x="612" y="12" width="145" height="101" rx="4"/>
+  <rect class="dg-line" x="612" y="12" width="145" height="101" rx="4"/>
+  <text class="dg-title" x="622" y="35">Print String</text>
+  <text class="dg-small" x="622" y="49">Kismet System Library</text>
+  <path class="dg-line dg-line--faint" d="M612 59 H757"/>
+  <path class="dg-glyph" d="M613 68 H619 L624 73 L619 78 H613 Z"/>
+  <circle class="dg-glyph" cx="618" cy="97" r="4"/>
+  <text class="dg-small dg-small--bright" x="628" y="101">In String</text>
+  <text class="dg-mono" x="691" y="101">string</text>
+  <path class="dg-line dg-line--bright" d="M746 68 H752 L757 73 L752 78 H746 Z"/>
+  <circle class="dg-badge" cx="439" cy="10" r="9"/>
+  <text class="dg-badge-text" x="439" y="14" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="546" cy="212" r="9"/>
+  <text class="dg-badge-text" x="546" y="216" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="546" cy="236" r="9"/>
+  <text class="dg-badge-text" x="546" y="240" text-anchor="middle">3</text>
+</svg>

@@ -1,0 +1,28 @@
+{
+  "out": "public/media/interface/bp-input-action-event.svg",
+  "nodes": [
+    { "id": "ia", "kind": "event", "title": "EnhancedInputAction IA_MyMod_Inspect", "x": 0, "y": 0,
+      "out": [
+        { "id": "tr", "name": "Triggered", "exec": true },
+        { "id": "st", "name": "Started", "exec": true },
+        { "id": "on", "name": "Ongoing", "exec": true },
+        { "id": "ca", "name": "Canceled", "exec": true },
+        { "id": "co", "name": "Completed", "exec": true },
+        { "id": "av", "name": "Action Value", "type": "bool" }
+      ] },
+    { "id": "gv", "kind": "get", "title": "Inspect", "x": 60, "y": 250,
+      "out": [{ "id": "v", "type": "BPC_MyMod_Inspect" }] },
+    { "id": "tg", "kind": "call", "title": "Toggle", "subtitle": "Target is BPC My Mod Inspect", "x": 440, "y": 40,
+      "in": [
+        { "id": "in", "exec": true },
+        { "id": "t", "name": "Target", "type": "BPC_MyMod_Inspect" }
+      ],
+      "out": [{ "id": "then", "exec": true }] }
+  ],
+  "links": [["ia.st", "tg.in"], ["gv.v", "tg.t"]],
+  "badges": [
+    { "n": 1, "at": "ia" },
+    { "n": 2, "at": "ia.st" },
+    { "n": 3, "at": "tg" }
+  ]
+}

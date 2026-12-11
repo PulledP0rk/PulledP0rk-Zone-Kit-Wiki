@@ -1,0 +1,63 @@
+<svg viewBox="0 0 800 258" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line dg-line--bright" d="M226 72 C358.5 72 358.5 72 491 72"/>
+  <path class="dg-line" d="M147 182.5 C186 182.5 122 202 161 202"/>
+  <path class="dg-line" d="M469 202 C508 202 452 96 491 96"/>
+  <rect class="dg-plate" x="12" y="12" width="213" height="100" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="213" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="32">Macro</text>
+  <text class="dg-title" x="22" y="48">Is Valid</text>
+  <path class="dg-line dg-line--faint" d="M12 58 H225"/>
+  <path class="dg-line dg-line--bright" d="M13 67 H19 L24 72 L19 77 H13 Z"/>
+  <circle class="dg-ring" cx="18" cy="96" r="4"/>
+  <text class="dg-small dg-small--bright" x="28" y="100">Input Object</text>
+  <path class="dg-glyph" d="M214 67 H220 L225 72 L220 77 H214 Z"/>
+  <text class="dg-small dg-small--bright" x="209" y="76" text-anchor="end">Is Valid</text>
+  <path class="dg-line dg-line--bright" d="M214 91 H220 L225 96 L220 101 H214 Z"/>
+  <text class="dg-small dg-small--bright" x="209" y="100" text-anchor="end">Is Not Valid</text>
+  <rect class="dg-plate" x="12" y="164" width="134" height="37" rx="4"/>
+  <rect class="dg-line" x="12" y="164" width="134" height="37" rx="4"/>
+  <text class="dg-title" x="22" y="187.5">Weapon Mesh</text>
+  <circle class="dg-glyph" cx="140" cy="182.5" r="4"/>
+  <rect class="dg-plate" x="162" y="142" width="306" height="100" rx="4"/>
+  <rect class="dg-line" x="162" y="142" width="306" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="172" y="162">Pure</text>
+  <text class="dg-title" x="172" y="178">Get Children Components</text>
+  <path class="dg-line dg-line--faint" d="M162 188 H468"/>
+  <circle class="dg-glyph" cx="168" cy="202" r="4"/>
+  <text class="dg-small dg-small--bright" x="178" y="206">Target</text>
+  <circle class="dg-ring" cx="168" cy="226" r="4"/>
+  <text class="dg-small dg-small--bright" x="178" y="230">Include All Descendants</text>
+  <text class="dg-mono" x="321" y="230">bool</text>
+  <rect class="dg-line dg-line--faint" x="355" y="217" width="45" height="18" rx="2"/>
+  <text class="dg-mono" x="361" y="230">false</text>
+  <circle class="dg-glyph" cx="462" cy="202" r="4"/>
+  <text class="dg-small dg-small--bright" x="452" y="206" text-anchor="end">Children</text>
+  <text class="dg-mono" x="397" y="206" text-anchor="end">Scene Component array</text>
+  <rect class="dg-plate" x="492" y="12" width="293" height="148" rx="4"/>
+  <rect class="dg-line" x="492" y="12" width="293" height="148" rx="4"/>
+  <text class="dg-eyebrow" x="502" y="32">Macro</text>
+  <text class="dg-title" x="502" y="48">For Each Loop</text>
+  <path class="dg-line dg-line--faint" d="M492 58 H785"/>
+  <path class="dg-glyph" d="M493 67 H499 L504 72 L499 77 H493 Z"/>
+  <text class="dg-small dg-small--bright" x="508" y="76">Exec</text>
+  <circle class="dg-glyph" cx="498" cy="96" r="4"/>
+  <text class="dg-small dg-small--bright" x="508" y="100">Array</text>
+  <path class="dg-line dg-line--bright" d="M774 67 H780 L785 72 L780 77 H774 Z"/>
+  <text class="dg-small dg-small--bright" x="769" y="76" text-anchor="end">Loop Body</text>
+  <circle class="dg-ring" cx="779" cy="96" r="4"/>
+  <text class="dg-small dg-small--bright" x="769" y="100" text-anchor="end">Array Element</text>
+  <text class="dg-mono" x="681" y="100" text-anchor="end">Scene Component</text>
+  <circle class="dg-ring" cx="779" cy="120" r="4"/>
+  <text class="dg-small dg-small--bright" x="769" y="124" text-anchor="end">Array Index</text>
+  <text class="dg-mono" x="691" y="124" text-anchor="end">int</text>
+  <path class="dg-line dg-line--bright" d="M774 139 H780 L785 144 L780 149 H774 Z"/>
+  <text class="dg-small dg-small--bright" x="769" y="148" text-anchor="end">Completed</text>
+  <circle class="dg-badge" cx="464" cy="140" r="9"/>
+  <text class="dg-badge-text" x="464" y="144" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="803" cy="72" r="9"/>
+  <text class="dg-badge-text" x="803" y="76" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="803" cy="96" r="9"/>
+  <text class="dg-badge-text" x="803" y="100" text-anchor="middle">3</text>
+  <circle class="dg-badge" cx="803" cy="144" r="9"/>
+  <text class="dg-badge-text" x="803" y="148" text-anchor="middle">4</text>
+</svg>

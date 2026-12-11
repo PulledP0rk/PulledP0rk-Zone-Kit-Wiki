@@ -1,0 +1,216 @@
+{
+ "out": "public/media/animation/bp-fp-anim-play.svg",
+ "nodes": [
+  {
+   "id": "fn",
+   "kind": "input",
+   "title": "Play Pair",
+   "x": 0,
+   "y": 0,
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    }
+   ]
+  },
+  {
+   "id": "aa",
+   "kind": "get",
+   "title": "Arms Anim",
+   "width": 120,
+   "x": 0,
+   "y": 100,
+   "out": [
+    {
+     "id": "v"
+    }
+   ]
+  },
+  {
+   "id": "am",
+   "kind": "get",
+   "title": "Arms Montage",
+   "width": 136,
+   "x": 0,
+   "y": 150,
+   "out": [
+    {
+     "id": "v"
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "kind": "call",
+   "title": "Montage Play",
+   "subtitle": "Anim Instance",
+   "x": 180,
+   "y": 0,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    },
+    {
+     "id": "t",
+     "name": "Target"
+    },
+    {
+     "id": "m",
+     "name": "Montage to Play"
+    },
+    {
+     "id": "r",
+     "name": "In Play Rate",
+     "value": "1.0"
+    },
+    {
+     "id": "rt",
+     "name": "Return Value Type",
+     "value": "Montage Length"
+    },
+    {
+     "id": "st",
+     "name": "In Time to Start Montage At",
+     "value": "0.0"
+    },
+    {
+     "id": "sa",
+     "name": "Stop All Montages",
+     "value": "false"
+    }
+   ],
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    },
+    {
+     "id": "rv",
+     "name": "Return Value",
+     "type": "float"
+    }
+   ]
+  },
+  {
+   "id": "wa",
+   "kind": "get",
+   "title": "Weapon Anim",
+   "width": 130,
+   "x": 324,
+   "y": 252,
+   "out": [
+    {
+     "id": "v"
+    }
+   ]
+  },
+  {
+   "id": "wmo",
+   "kind": "get",
+   "title": "Weapon Montage",
+   "width": 150,
+   "x": 310,
+   "y": 300,
+   "out": [
+    {
+     "id": "v"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "kind": "call",
+   "title": "Montage Play",
+   "subtitle": "Anim Instance",
+   "x": 480,
+   "y": 0,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    },
+    {
+     "id": "t",
+     "name": "Target"
+    },
+    {
+     "id": "m",
+     "name": "Montage to Play"
+    },
+    {
+     "id": "r",
+     "name": "In Play Rate",
+     "value": "1.0"
+    },
+    {
+     "id": "rt",
+     "name": "Return Value Type",
+     "value": "Montage Length"
+    },
+    {
+     "id": "st",
+     "name": "In Time to Start Montage At",
+     "value": "0.0"
+    },
+    {
+     "id": "sa",
+     "name": "Stop All Montages",
+     "value": "false"
+    }
+   ],
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    },
+    {
+     "id": "rv",
+     "name": "Return Value",
+     "type": "float"
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "fn.then",
+   "p1.in"
+  ],
+  [
+   "aa.v",
+   "p1.t"
+  ],
+  [
+   "am.v",
+   "p1.m"
+  ],
+  [
+   "p1.then",
+   "p2.in"
+  ],
+  [
+   "wa.v",
+   "p2.t"
+  ],
+  [
+   "wmo.v",
+   "p2.m"
+  ]
+ ],
+ "badges": [
+  {
+   "n": 1,
+   "at": "p1"
+  },
+  {
+   "n": 2,
+   "at": "p1.sa"
+  },
+  {
+   "n": 3,
+   "at": "p2"
+  }
+ ]
+}

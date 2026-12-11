@@ -1,0 +1,35 @@
+{
+  "out": "public/media/world/bp-quest-run-node.svg",
+  "nodes": [
+    { "id": "entry", "kind": "input", "title": "Run Node", "x": 0, "y": 30,
+      "out": [{ "id": "then", "exec": true }, { "id": "node", "name": "Node", "type": "string" }] },
+    { "id": "append", "kind": "pure", "title": "Append", "x": 175, "y": 150,
+      "in": [
+        { "id": "a", "name": "A", "value": "XStartQuestNodeBySID " },
+        { "id": "b", "name": "B" }
+      ],
+      "out": [{ "id": "rv", "name": "Return Value" }] },
+    { "id": "pc", "kind": "pure", "title": "Get Player Controller", "x": 175, "y": 280,
+      "in": [{ "id": "idx", "name": "Player Index", "type": "int", "value": "0" }],
+      "out": [{ "id": "rv", "name": "Return Value" }] },
+    { "id": "run", "kind": "call", "title": "Execute Console Command", "subtitle": "Kismet System Library", "x": 525, "y": 30,
+      "in": [
+        { "id": "in", "exec": true },
+        { "id": "cmd", "name": "Command", "type": "string" },
+        { "id": "pl", "name": "Specific Player", "type": "Player Controller" }
+      ],
+      "out": [{ "id": "then", "exec": true }] }
+  ],
+  "links": [
+    ["entry.then", "run.in"],
+    ["entry.node", "append.b"],
+    ["append.rv", "run.cmd"],
+    ["pc.rv", "run.pl"]
+  ],
+  "comments": [{ "text": "Function: Run Node", "nodes": ["entry", "append", "pc", "run"] }],
+  "badges": [
+    { "n": 1, "at": "entry.node", "dy": 22, "dx": -6 },
+    { "n": 2, "at": "append.a", "dx": 236 },
+    { "n": 3, "at": "run.pl" }
+  ]
+}

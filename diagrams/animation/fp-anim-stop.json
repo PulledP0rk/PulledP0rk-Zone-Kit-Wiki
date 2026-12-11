@@ -1,0 +1,24 @@
+{
+  "out": "public/media/animation/bp-fp-anim-stop.svg",
+  "nodes": [
+    { "id": "fn", "kind": "input", "title": "Stop Pair", "x": 0, "y": 0,
+      "out": [{ "id": "then", "exec": true }] },
+    { "id": "aa", "kind": "get", "title": "Arms Anim", "width": 120, "x": 0, "y": 100, "out": [{ "id": "v" }] },
+    { "id": "am", "kind": "get", "title": "Arms Montage", "width": 136, "x": 0, "y": 150, "out": [{ "id": "v" }] },
+    { "id": "s1", "kind": "call", "title": "Montage Stop", "subtitle": "Anim Instance", "x": 180, "y": 0,
+      "in": [{ "id": "in", "exec": true }, { "id": "t", "name": "Target" }, { "id": "b", "name": "In Blend Out Time", "value": "0.25" }, { "id": "m", "name": "Montage" }],
+      "out": [{ "id": "then", "exec": true }] },
+    { "id": "wa", "kind": "get", "title": "Weapon Anim", "width": 130, "x": 230, "y": 180, "out": [{ "id": "v" }] },
+    { "id": "wm", "kind": "get", "title": "Weapon Montage", "width": 150, "x": 214, "y": 230, "out": [{ "id": "v" }] },
+    { "id": "s2", "kind": "call", "title": "Montage Stop", "subtitle": "Anim Instance", "x": 380, "y": 0,
+      "in": [{ "id": "in", "exec": true }, { "id": "t", "name": "Target" }, { "id": "b", "name": "In Blend Out Time", "value": "0.25" }, { "id": "m", "name": "Montage" }],
+      "out": [{ "id": "then", "exec": true }] },
+    { "id": "set", "kind": "set", "title": "Playing", "width": 150, "x": 590, "y": 0,
+      "in": [{ "id": "in", "exec": true }, { "id": "v", "name": "Playing", "value": "false" }],
+      "out": [{ "id": "then", "exec": true }] }
+  ],
+  "links": [
+    ["fn.then", "s1.in"], ["aa.v", "s1.t"], ["am.v", "s1.m"], ["s1.then", "s2.in"], ["wa.v", "s2.t"], ["wm.v", "s2.m"], ["s2.then", "set.in"]
+  ],
+  "badges": [{ "n": 1, "at": "s1.b" }, { "n": 2, "at": "s2" }, { "n": 3, "at": "set" }]
+}

@@ -1,0 +1,32 @@
+{
+  "out": "public/media/packaging/bp-guide-saves-load-settings.svg",
+  "nodes": [
+    { "id": "fe", "kind": "input", "title": "Load Settings", "x": 0, "y": 0, "out": [{ "id": "then", "exec": true }] },
+    { "id": "ex", "kind": "call", "title": "Does Save Game Exist", "subtitle": "Gameplay Statics", "x": 186, "y": 0, "in": [{ "id": "in", "exec": true },{ "id": "sn", "name": "Slot Name", "type": "string", "value": "MyMod_Settings" },{ "id": "ui", "name": "User Index", "type": "int", "value": "0" }], "out": [{ "id": "then", "exec": true },{ "id": "rv", "name": "Return Value", "type": "bool" }] },
+    { "id": "br", "kind": "call", "title": "Branch", "x": 100, "y": 150, "in": [{ "id": "in", "exec": true },{ "id": "c", "name": "Condition", "type": "bool" }], "out": [{ "id": "t", "name": "True", "exec": true },{ "id": "f", "name": "False", "exec": true }] },
+    { "id": "lg", "kind": "call", "title": "Load Game from Slot", "subtitle": "Gameplay Statics", "x": 302, "y": 150, "in": [{ "id": "in", "exec": true },{ "id": "sn", "name": "Slot Name", "type": "string", "value": "MyMod_Settings" },{ "id": "ui", "name": "User Index", "type": "int", "value": "0" }], "out": [{ "id": "then", "exec": true },{ "id": "rv", "name": "Return Value", "type": "Save Game" }] },
+    { "id": "ca", "kind": "call", "title": "Cast To BP_MyMod_Settings", "x": 240, "y": 300, "in": [{ "id": "in", "exec": true },{ "id": "o", "name": "Object", "type": "Object" }], "out": [{ "id": "then", "exec": true },{ "id": "fail", "name": "Cast Failed", "exec": true },{ "id": "as", "name": "As BP My Mod Settings", "type": "BP_MyMod_Settings" }] },
+    { "id": "r1", "kind": "return", "title": "Return Node", "x": 544, "y": 300, "in": [{ "id": "in", "exec": true },{ "id": "s", "name": "Settings", "type": "BP_MyMod_Settings" }] },
+    { "id": "cs", "kind": "call", "title": "Create Save Game Object", "subtitle": "Gameplay Statics", "x": 200, "y": 470, "in": [{ "id": "in", "exec": true },{ "id": "cl", "name": "Save Game Class", "type": "class", "value": "BP_MyMod_Settings" }], "out": [{ "id": "then", "exec": true },{ "id": "rv", "name": "Return Value", "type": "BP_MyMod_Settings" }] },
+    { "id": "r2", "kind": "return", "title": "Return Node", "x": 500, "y": 600, "in": [{ "id": "in", "exec": true },{ "id": "s", "name": "Settings", "type": "BP_MyMod_Settings" }] }
+  ],
+  "links": [
+    ["fe.then", "ex.in"],
+    ["ex.then", "br.in"],
+    ["ex.rv", "br.c"],
+    ["br.t", "lg.in"],
+    ["lg.then", "ca.in"],
+    ["lg.rv", "ca.o"],
+    ["ca.then", "r1.in"],
+    ["ca.as", "r1.s"],
+    ["br.f", "cs.in"],
+    ["ca.fail", "cs.in"],
+    ["cs.then", "r2.in"],
+    ["cs.rv", "r2.s"]
+  ],
+  "badges": [
+    { "n": 1, "at": "ex.sn" },
+    { "n": 2, "at": "ca" },
+    { "n": 3, "at": "cs.cl" }
+  ]
+}

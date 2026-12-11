@@ -1,0 +1,202 @@
+{
+ "out": "public/media/internals/bp-held-weapon-mesh.svg",
+ "nodes": [
+  {
+   "id": "fn",
+   "kind": "input",
+   "title": "Read Held Weapon",
+   "x": 0,
+   "y": 0,
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    }
+   ]
+  },
+  {
+   "id": "parts",
+   "kind": "get",
+   "title": "Parts",
+   "width": 84,
+   "x": 0,
+   "y": 88,
+   "out": [
+    {
+     "id": "v"
+    }
+   ]
+  },
+  {
+   "id": "clear",
+   "kind": "call",
+   "title": "Clear",
+   "subtitle": "Array",
+   "x": 196,
+   "y": 0,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    },
+    {
+     "id": "arr",
+     "name": "Target Array"
+    }
+   ],
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    }
+   ]
+  },
+  {
+   "id": "pawn",
+   "kind": "get",
+   "title": "Pawn",
+   "width": 64,
+   "x": 0,
+   "y": 156,
+   "out": [
+    {
+     "id": "v"
+    }
+   ]
+  },
+  {
+   "id": "wmc",
+   "kind": "pure",
+   "title": "Get Weapon In Hands Mesh Component",
+   "width": 332,
+   "x": 72,
+   "y": 140,
+   "in": [
+    {
+     "id": "t",
+     "name": "Target"
+    }
+   ],
+   "out": [
+    {
+     "id": "rv",
+     "name": "Return Value",
+     "type": "Skeletal Mesh Component"
+    }
+   ]
+  },
+  {
+   "id": "set",
+   "kind": "set",
+   "title": "Weapon Mesh",
+   "x": 412,
+   "y": 0,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    },
+    {
+     "id": "v",
+     "name": "Weapon Mesh"
+    }
+   ],
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    }
+   ]
+  },
+  {
+   "id": "wm",
+   "kind": "get",
+   "title": "Weapon Mesh",
+   "width": 134,
+   "x": 414,
+   "y": 168,
+   "out": [
+    {
+     "id": "v"
+    }
+   ]
+  },
+  {
+   "id": "valid",
+   "kind": "macro",
+   "title": "Is Valid",
+   "x": 560,
+   "y": 0,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    },
+    {
+     "id": "obj",
+     "name": "Input Object"
+    }
+   ],
+   "out": [
+    {
+     "id": "ok",
+     "exec": true,
+     "name": "Is Valid"
+    },
+    {
+     "id": "no",
+     "exec": true,
+     "name": "Is Not Valid"
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "fn.then",
+   "clear.in"
+  ],
+  [
+   "parts.v",
+   "clear.arr"
+  ],
+  [
+   "clear.then",
+   "set.in"
+  ],
+  [
+   "pawn.v",
+   "wmc.t"
+  ],
+  [
+   "wmc.rv",
+   "set.v"
+  ],
+  [
+   "set.then",
+   "valid.in"
+  ],
+  [
+   "wm.v",
+   "valid.obj"
+  ]
+ ],
+ "badges": [
+  {
+   "n": 1,
+   "at": "clear"
+  },
+  {
+   "n": 2,
+   "at": "wmc"
+  },
+  {
+   "n": 3,
+   "at": "set"
+  },
+  {
+   "n": 4,
+   "at": "valid"
+  }
+ ]
+}

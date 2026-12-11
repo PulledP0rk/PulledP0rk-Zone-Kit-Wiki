@@ -1,0 +1,2187 @@
+@tailwind base;
+
+/* ============================================================================
+   ORBITAL design tokens: the single source of truth.
+
+   The LOOK is the Proximo marketing site's: monochrome FUI, true-black ground,
+   hairline strokes, signal-white as the only accent, Chakra Petch + Space Mono.
+   The LAYOUT is Proxima-Frontend's borderless language: content sits on the
+   ground, grouped by heading, hairline, tint and air, never by a box.
+
+   Every visual literal lives in this file. Feature files reference tokens and
+   utilities only. Rules: CLAUDE.md. Rationale: DESIGN.md.
+   ========================================================================= */
+:root {
+  /* fonts (loaded in index.html). Two families, one per role. Do not add a third. */
+  --font-display: 'Chakra Petch', system-ui, sans-serif;
+  --font-mono: 'Space Mono', ui-monospace, monospace;
+
+  /* surfaces. Depth is LIGHTNESS: a thing nearer the reader is lighter. */
+  --void: #000000;
+  --panel-0: #060607;
+  --panel-1: #0c0d0f;
+  --panel-2: #141517;
+
+  /* strokes */
+  --line: rgba(255, 255, 255, 0.1);
+  --line-strong: rgba(255, 255, 255, 0.22);
+
+  /* text ramp. Greyscale only. There is no hue anywhere in the system. */
+  --steel-dim: #4a4e53; /* decoration only: fails AA as text */
+  --steel: #71767c; /* secondary text, 4.6:1 on the void */
+  --ghost: #d7dade; /* body text */
+  --signal: #ffffff; /* headings, the current thing, the one accent */
+
+  /* tints: the ground shifting, never a surface arriving */
+  --tint-band: rgba(255, 255, 255, 0.04);
+  --tint-lift: rgba(255, 255, 255, 0.06);
+  --tint-code: rgba(255, 255, 255, 0.08);
+  --selection: rgba(255, 255, 255, 0.16);
+  --scrim: rgba(0, 0, 0, 0.72);
+
+  /* effects. Bloom is light from a signal element; it is not decoration. */
+  --bloom: 0 0 12px rgba(255, 255, 255, 0.35), 0 0 34px rgba(255, 255, 255, 0.1);
+  --bloom-soft: 0 0 22px -6px rgba(255, 255, 255, 0.35);
+  --bloom-primary: 0 0 26px -6px rgba(255, 255, 255, 0.5);
+  --bloom-primary-hover: 0 0 40px -6px rgba(255, 255, 255, 0.7);
+  --bloom-filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.7));
+  --shadow-float: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 24px 48px -24px rgba(0, 0, 0, 0.9);
+  --focus-line: rgba(255, 255, 255, 0.6);
+
+  /* shape. One radius, and only on things that are surfaces or controls. */
+  --radius: 3px;
+
+  /* motion: mirrored in src/shared/easing.js. --ease-standard is the default. */
+  --ease-standard: cubic-bezier(0.45, 0, 0.55, 1);
+  --ease-out: cubic-bezier(0.16, 0.9, 0.3, 1);
+  --ease-in: cubic-bezier(0.5, 0, 0.75, 0);
+  --ease-in-out: cubic-bezier(0.45, 0, 0.55, 1);
+  --ease-emphasized: cubic-bezier(0.2, 0, 0, 1);
+  --ease-linear: linear;
+  --dur-fast: 150ms; /* colour, border, opacity */
+  --dur-base: 250ms; /* small transforms, glow */
+  --dur-popup: 280ms; /* anything that slides in from an edge */
+
+  /* type scale, named by role (wired to `text-*` utilities in tailwind.config.js) */
+  --text-micro: 11px; /* eyebrows, lamps, table heads */
+  --text-meta: 12px; /* machine values: dates, versions, counts */
+  --text-detail: 13px; /* code, the on-this-page list */
+  --text-ui: 14px; /* navigation, row descriptions, tables */
+  --text-body: 16px; /* prose */
+  --text-lede: 18px; /* a page's one-line summary */
+  --text-title: 22px; /* a region heading inside a page */
+  --text-display: clamp(2rem, 1.25rem + 3cqi, 2.75rem); /* the page title */
+
+  /* ── Flow rhythm ───────────────────────────────────────────────────────────
+     With no boxes, whitespace does the grouping, so it is a named system and
+     not a per-page judgement. Each step doubles: at 2x, "belongs to" and "is
+     next to" are told apart by eye alone. Reach for a step by its MEANING.
+
+       pair     a thing and its own annotation     title + description
+       item     siblings in one group              rows in a list
+       group    distinct groups inside a region    a heading and its content
+       region   one region and the next            the page's top-level joints
+       chapter  one major part and the next        an h2 in prose, the page ends
+
+     A gap that wants a value BETWEEN two steps means the structure is wrong.
+     Use the `.flow-*` stacks rather than these tokens directly. */
+  --flow-pair: 4px;
+  --flow-item: 8px;
+  --flow-group: 16px;
+  --flow-region: 32px;
+  --flow-chapter: 64px;
+
+  /* A heading takes MORE space above it than below: the gap above ends the
+     last region, the gap below binds the heading to what it introduces. */
+  --flow-heading-above: var(--flow-region);
+  --flow-heading-below: var(--flow-group);
+
+  /* shell metrics */
+  --shell-bar: 56px;
+  --shell-rail: 280px;
+  --shell-toc: 224px;
+  /* The article grows with the window, so a wide screen shows a table's far
+     columns instead of scrolling for them, and stops at --article-max: past
+     that a row is too long to follow across. --shell-max is what the shell
+     needs to give the article that much (rail + its inset + article + gap +
+     on-this-page list + gutter): change the two together. Running text does
+     not grow with it; it keeps to --measure. */
+  --shell-max: 2256px;
+  --shell-gutter: 24px;
+  --article-max: 1600px;
+  --page-max: 800px; /* a page with no tables: the index, the 404 */
+  --figure-max: 800px; /* a diagram is drawn at this width and never enlarged */
+  --table-bar: 12px; /* the height of a table's own scrollbar */
+  --table-thumb-min: 32px; /* the least its thumb shrinks to */
+  --measure: 70ch; /* a paragraph's line length */
+  --diagram-min: 680px; /* below this a diagram scrolls sideways instead of shrinking */
+  --cfg-table-min: 640px; /* a config key table: same idea, it scrolls instead of crushing */
+  --cfg-col: 192px; /* the least a values or a notes column is given */
+  --cfg-term: 144px; /* the label column of a config file's facts */
+  --hit: 36px; /* icon-button edge; 44px on a coarse pointer */
+  --search-field: 280px; /* the search field in the top bar */
+  --search-panel: 560px; /* its panel of results: the widest and the tallest it gets */
+
+  /* stacking */
+  --z-bar: 30;
+  --z-drawer: 40;
+  --z-tooltip: 50;
+}
+
+/* ---------------------------------------------------------------- base ---- */
+@layer base {
+  html {
+    /* Anchor jumps land below the sticky bar instead of under it. */
+    scroll-padding-top: calc(var(--shell-bar) + var(--flow-group));
+    scrollbar-color: var(--line-strong) transparent;
+  }
+  /* Set while the navigation drawer is open, so the page behind cannot scroll. */
+  html.is-locked {
+    overflow: hidden;
+  }
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background: var(--void);
+    color: var(--ghost);
+    font-family: var(--font-display);
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    background: var(--selection);
+    color: var(--signal);
+  }
+
+  /* Keyboard focus affordance on everything interactive. An outline, not a
+     box-shadow: several controls already spend their shadow on bloom. */
+  :focus-visible {
+    outline: 1px solid var(--focus-line);
+    outline-offset: 2px;
+    border-radius: var(--radius);
+  }
+}
+
+@tailwind components;
+
+/* -------------------------------------------------------- components ---- */
+@layer components {
+  /* ══ Type helpers ═══════════════════════════════════════════════════════ */
+  .mono {
+    font-family: var(--font-mono);
+  }
+  .eyebrow {
+    font-size: var(--text-micro);
+    letter-spacing: 0.34em;
+    text-transform: uppercase;
+    color: var(--steel);
+    font-weight: 500;
+  }
+  a.eyebrow {
+    /* In a flow stack a link would stretch to the full column: its target and
+       its focus ring should be the words, not the row. */
+    align-self: flex-start;
+    transition: color var(--dur-fast) var(--ease-standard);
+  }
+  a.eyebrow:hover {
+    color: var(--signal);
+  }
+
+  /* The page title. The single source of truth for large type: tightened
+     tracking and a snug line-height set TOGETHER, never inline at a call-site.
+     The word-spacing hands each space back what the tracking took. */
+  .display {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: var(--text-display);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    word-spacing: 0.02em;
+    color: var(--signal);
+    text-wrap: balance;
+  }
+  /* A page's one-line summary, under its title. */
+  .lede {
+    font-size: var(--text-lede);
+    line-height: 1.55;
+    color: var(--steel);
+    text-wrap: pretty;
+  }
+  /* One cap for a line of running text. */
+  .measure {
+    max-width: var(--measure);
+  }
+
+  /* ══ Flow rhythm ════════════════════════════════════════════════════════
+     The stack utilities of a borderless page. Each sets ONE gap between its
+     own children, so a page's structure is legible from its classes alone.
+
+     They are `gap`, never margins: a Solid <Show> that renders nothing still
+     leaves comment markers, and an adjacent-sibling margin spends a gap on an
+     absent block. Nothing here sets a background, a border or padding. */
+  .flow-chapter,
+  .flow-region,
+  .flow-group,
+  .flow-item,
+  .flow-pair {
+    display: flex;
+    flex-direction: column;
+    /* Otherwise a flex column's children refuse to shrink below their content
+       width and long words overflow instead of wrapping. */
+    min-width: 0;
+  }
+  .flow-chapter {
+    gap: var(--flow-chapter);
+  }
+  .flow-region {
+    gap: var(--flow-region);
+  }
+  .flow-group {
+    gap: var(--flow-group);
+  }
+  .flow-item {
+    gap: var(--flow-item);
+  }
+  .flow-pair {
+    gap: var(--flow-pair);
+  }
+
+  /* The horizontal counterparts, for a run of controls or facts on one line. */
+  .flow-row-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--flow-group);
+  }
+  .flow-row-item {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--flow-item);
+  }
+  .flow-row-pair {
+    display: flex;
+    align-items: center;
+    gap: var(--flow-pair);
+    min-width: 0;
+  }
+
+  /* A line with its subject at the start and its counterpart at the end. The
+     last child keeps to the END whether or not it shares the line. */
+  .flow-split {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    column-gap: var(--flow-group);
+    row-gap: var(--flow-group);
+    min-width: 0;
+  }
+  .flow-split > :last-child:not(:first-child) {
+    margin-inline-start: auto;
+    justify-content: flex-end;
+    text-align: end;
+  }
+
+  /* ══ Grouping without a box ═════════════════════════════════════════════
+     Reach for these in order: whitespace first (the flow scale), then a
+     hairline, then a tint, and stop there. A boundary that still does not
+     read after all three is a hierarchy problem a fourth device would hide.
+
+     `.flow-divide` puts a hairline BETWEEN siblings and never around them. A
+     rule that closes a group has drawn three of a card's four sides. */
+  .flow-divide > * + * {
+    border-top: 1px solid var(--line);
+  }
+  /* A band of ground, not a panel: tint only. No border, no radius, no shadow. */
+  .flow-band {
+    background: var(--tint-band);
+  }
+
+  /* ══ Inline hierarchy ═══════════════════════════════════════════════════
+     Inside a row, rank is carried by WEIGHT and micro-spacing, not enclosure:
+     one line at 600 in the bright ink, its supporting facts at 400 in the dim
+     one, four pixels apart. Neither sets a size; that belongs to the context. */
+  .line-primary {
+    font-weight: 600;
+    color: var(--signal);
+    min-width: 0;
+  }
+  .line-meta {
+    font-weight: 400;
+    color: var(--steel);
+    min-width: 0;
+  }
+
+  /* A run of facts on one line, joined by middots the markup does not carry.
+     The joint CLOSES an item (::after), so a wrapped line never begins with
+     punctuation and no trailing dot survives a conditionally-rendered item. */
+  .meta-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--flow-item);
+    min-width: 0;
+    color: var(--steel);
+  }
+  .meta-list > *:not(:last-child)::after {
+    content: '·';
+    content: '·' / '';
+    margin-inline-start: var(--flow-item);
+    opacity: 0.55;
+  }
+  /* The lamp is itself a flex row with a gap; its joint must not take a second one. */
+  .meta-list > .status-lamp:not(:last-child)::after {
+    margin-inline-start: 0;
+  }
+
+  /* ══ Rows ═══════════════════════════════════════════════════════════════
+     A pressable row LIFTS on approach: it gets lighter, because in a dark
+     system lighter is nearer. Hover and focus resolve to the same state, so
+     arriving by keyboard looks like arriving by mouse. */
+  .lift-row {
+    cursor: pointer;
+    transition: background-color var(--dur-fast) var(--ease-standard),
+      color var(--dur-fast) var(--ease-standard);
+  }
+  .lift-row:hover,
+  .lift-row:focus-visible {
+    background: var(--tint-lift);
+  }
+  .lift-row:focus-visible {
+    /* Pulled inside: a row is full-width, so an outset ring is clipped. */
+    outline-offset: -1px;
+  }
+
+  /* One entry in a ledger: optional ordinal, a title over its description,
+     and a trailing fact. Sits on the ground; `.flow-divide` supplies the
+     hairlines between rows, and nothing draws a box. */
+  .ledger-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: var(--flow-group);
+    padding: var(--flow-group) var(--flow-item);
+  }
+  .ledger-row--led {
+    grid-template-columns: 2ch minmax(0, 1fr) auto;
+  }
+  .ledger-row__lead {
+    font-family: var(--font-mono);
+    font-size: var(--text-meta);
+    color: var(--steel);
+  }
+  .ledger-row__end {
+    display: flex;
+    align-items: center;
+    gap: var(--flow-group);
+    color: var(--steel);
+    white-space: nowrap;
+    transition: color var(--dur-fast) var(--ease-standard);
+  }
+  .ledger-row:hover .ledger-row__end,
+  .ledger-row:focus-visible .ledger-row__end {
+    color: var(--signal);
+  }
+
+  /* ══ Region heading ═════════════════════════════════════════════════════
+     SectionRule: label, hairline, count. The unit that replaces a card with a
+     header. Every rule stands the same height whether or not it carries a
+     trailing control, so two rules heading adjacent columns sit level. */
+  .section-rule {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--flow-group);
+    min-height: var(--flow-region);
+  }
+  .section-rule__line {
+    flex: 1 1 0;
+    min-width: 0;
+    height: 1px;
+    background: var(--line);
+  }
+  .section-rule__count {
+    font-family: var(--font-mono);
+    font-size: var(--text-meta);
+    color: var(--steel);
+    white-space: nowrap;
+  }
+  .section-rule > :last-child:not(:first-child) {
+    margin-inline-start: auto;
+  }
+
+  /* ══ Status ═════════════════════════════════════════════════════════════
+     A status is a READOUT: a mark and a word, with no border, no fill and no
+     padding. An enclosed word is drawn like a button and advertises a press.
+     The mark is a ring when the state is merely true and a filled, lit disc
+     when it is live: fill, not hue, so it reads in greyscale. */
+  .lamp-mark {
+    flex: none;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    box-shadow: inset 0 0 0 1.5px currentColor;
+  }
+  .lamp-mark--live {
+    background: var(--signal);
+    box-shadow: var(--bloom);
+  }
+  .status-lamp {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--flow-item);
+    font-family: var(--font-mono);
+    font-size: var(--text-micro);
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--steel);
+    white-space: nowrap;
+  }
+  .status-lamp[data-rank='faint'] {
+    opacity: 0.7;
+  }
+  .status-lamp[data-rank='strong'] {
+    color: var(--ghost);
+  }
+
+  /* The pulsing signal LED beside the wordmark. */
+  .statusdot {
+    flex: none;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--signal);
+    box-shadow: var(--bloom);
+    animation: orb-pulse 2.4s var(--ease-in-out) infinite;
+  }
+
+  /* ══ Buttons ════════════════════════════════════════════════════════════
+     `.btn` base + modifiers, used through the `Button` primitive. One primary
+     per view; everything else is the default or `--ghost`. */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--flow-item);
+    font-family: var(--font-display);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    font-size: var(--text-meta);
+    color: var(--ghost);
+    background: var(--panel-2);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 12px 20px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: border-color var(--dur-base) var(--ease-standard),
+      color var(--dur-base) var(--ease-standard),
+      box-shadow var(--dur-base) var(--ease-standard),
+      background var(--dur-base) var(--ease-standard),
+      transform var(--dur-fast) var(--ease-standard);
+  }
+  .btn:hover {
+    border-color: var(--line-strong);
+    color: var(--signal);
+    box-shadow: var(--bloom-soft);
+  }
+  .btn:active {
+    transform: translateY(1px);
+  }
+  .btn[disabled],
+  .btn[aria-disabled='true'] {
+    opacity: 0.35;
+    cursor: not-allowed;
+    box-shadow: none;
+  }
+  .btn[disabled]:hover,
+  .btn[aria-disabled='true']:hover {
+    border-color: var(--line);
+    color: var(--ghost);
+  }
+  .btn--primary {
+    background: var(--ghost);
+    color: var(--void);
+    border-color: var(--signal);
+    box-shadow: var(--bloom-primary);
+  }
+  .btn--primary:hover {
+    color: var(--void);
+    background: var(--signal);
+    box-shadow: var(--bloom-primary-hover);
+  }
+  .btn--ghost {
+    background: transparent;
+  }
+
+  /* A control that is only a glyph. Always carries an `aria-label`, and a
+     `data-tip` for the sighted hint (never a `title` attribute). */
+  .icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    width: var(--hit);
+    height: var(--hit);
+    color: var(--steel);
+    background: transparent;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    cursor: pointer;
+    transition: color var(--dur-fast) var(--ease-standard),
+      border-color var(--dur-fast) var(--ease-standard),
+      transform var(--dur-fast) var(--ease-standard);
+  }
+  .icon-btn:hover {
+    color: var(--signal);
+    border-color: var(--line-strong);
+  }
+  .icon-btn:active {
+    transform: translateY(1px);
+  }
+
+  /* ══ Loading ════════════════════════════════════════════════════════════ */
+  .loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--flow-group);
+  }
+  .loading--page {
+    min-height: 40dvh;
+  }
+  .loading__track {
+    stroke: var(--line);
+  }
+  .loading__arc {
+    stroke: var(--signal);
+    filter: var(--bloom-filter);
+  }
+
+  /* ══ Shell ══════════════════════════════════════════════════════════════
+     Top bar, navigation rail, content column. The rail is separated from the
+     content by one hairline: a separator between two siblings, not a frame.
+     The page itself scrolls (the document, not an inner pane), so anchors,
+     find-in-page and scroll restoration all behave natively. */
+  .shell {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+  }
+  .shell-bar {
+    position: sticky;
+    top: 0;
+    z-index: var(--z-bar);
+    height: var(--shell-bar);
+    background: var(--void);
+    border-bottom: 1px solid var(--line);
+  }
+  .shell-bar__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--flow-group);
+    height: 100%;
+    max-width: var(--shell-max);
+    margin-inline: auto;
+    padding-inline: var(--shell-gutter);
+  }
+  .shell-bar__readout {
+    display: none;
+    font-family: var(--font-mono);
+    font-size: var(--text-micro);
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+  .shell-body {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    flex: 1;
+    width: 100%;
+    max-width: var(--shell-max);
+    margin-inline: auto;
+  }
+  .shell-rail {
+    display: none;
+  }
+  /* The content column is a size container: everything inside it that splits
+     into columns does so on ITS width, never the viewport's. The rail takes a
+     fixed slice of the window, so one screen width is several content widths. */
+  .shell-main {
+    container: main / inline-size;
+    min-width: 0;
+    padding: var(--flow-region) var(--shell-gutter) var(--flow-chapter);
+  }
+  .shell-main:focus {
+    outline: none;
+  }
+
+  /* The page's last line and the bar's counterpart: one hairline across the
+     window, then ground again. Not a surface: no fill, no radius. `.shell-body`
+     grows to fill the window, so on a short page the footer still sits at the
+     bottom edge. Narrow, the label stacks on the words; wide, see below. */
+  .shell-foot {
+    border-top: 1px solid var(--line);
+  }
+  .shell-foot__inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: baseline;
+    row-gap: var(--flow-item);
+    width: 100%;
+    max-width: var(--shell-max);
+    margin-inline: auto;
+    padding: var(--flow-region) var(--shell-gutter);
+  }
+  .shell-foot__text {
+    font-size: var(--text-ui);
+    line-height: 1.6;
+    text-wrap: pretty;
+  }
+
+  .skip-link {
+    position: absolute;
+    left: var(--flow-group);
+    top: var(--flow-item);
+    z-index: calc(var(--z-bar) + 1);
+    transform: translateY(-200%);
+  }
+  .skip-link:focus {
+    transform: none;
+  }
+
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--flow-group);
+    min-width: 0;
+    color: var(--signal);
+    white-space: nowrap;
+  }
+  .brand__name {
+    font-size: var(--text-ui);
+    font-weight: 700;
+    letter-spacing: 0.42em;
+    text-transform: uppercase;
+  }
+  .brand__sub {
+    display: none;
+    font-family: var(--font-mono);
+    font-size: var(--text-micro);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--steel);
+  }
+
+  /* ══ Navigation ═════════════════════════════════════════════════════════
+     Section labels with their pages hanging from a guide line. The current
+     page is signal-white with a keyline on the guide: colour and a mark, and
+     no weight change, so nothing reflows when the selection moves. */
+  .nav-tree {
+    display: flex;
+    flex-direction: column;
+    gap: var(--flow-group);
+  }
+  .nav-tree__section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--flow-item);
+  }
+  .nav-tree__label {
+    font-size: var(--text-meta);
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--steel);
+    transition: color var(--dur-fast) var(--ease-standard);
+  }
+  .nav-tree__label:hover {
+    color: var(--ghost);
+  }
+  /* `active` is set by the router's <A> for the whole section, not one page. */
+  .nav-tree__label.active {
+    color: var(--signal);
+  }
+
+  /* A list hanging from a hairline guide. Shared by the navigation tree and
+     the on-this-page list, which are the same object at two scales. */
+  .guide-list {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-left: 1px solid var(--line);
+  }
+  .guide-link {
+    display: block;
+    margin-left: -1px;
+    padding: var(--flow-pair) 0 var(--flow-pair) var(--flow-group);
+    border-left: 1px solid transparent;
+    font-size: var(--text-ui);
+    line-height: 1.45;
+    color: var(--steel);
+    transition: color var(--dur-fast) var(--ease-standard),
+      border-color var(--dur-fast) var(--ease-standard);
+  }
+  .guide-link:hover {
+    color: var(--ghost);
+  }
+  .guide-link[aria-current] {
+    color: var(--signal);
+    border-left-color: var(--signal);
+  }
+  .guide-link--sub {
+    padding-left: var(--flow-region);
+  }
+  .guide-list--toc .guide-link {
+    font-size: var(--text-detail);
+  }
+
+  /* ══ Document page ══════════════════════════════════════════════════════ */
+  .page {
+    max-width: var(--page-max);
+  }
+  .doc {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    column-gap: var(--flow-chapter);
+  }
+  .doc__article {
+    min-width: 0;
+    max-width: var(--article-max);
+  }
+  .doc__toc {
+    display: none;
+  }
+  .pager {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--flow-group);
+    color: var(--steel);
+    transition: color var(--dur-fast) var(--ease-standard);
+  }
+  .pager:hover,
+  .pager:hover .eyebrow {
+    color: var(--signal);
+  }
+
+  /* ══ Search ═════════════════════════════════════════════════════════════
+     A field in the top bar and a panel of results under it. The field takes
+     the hairline edge of the bar's other controls, because a place to type has
+     to be findable; the panel is a floating surface, anchored to the bar, and
+     slides down out of it. A result is a ledger row: where it is, what it is,
+     and the words around the match. The marked row is one state, whether the
+     pointer or the arrow keys put it there. */
+  .shell-bar__tools {
+    flex-wrap: nowrap;
+    min-width: 0;
+  }
+  .search {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+  .search__field {
+    display: none;
+    align-items: center;
+    gap: var(--flow-item);
+    width: var(--search-field);
+    height: var(--hit);
+    padding-inline: var(--flow-item);
+    color: var(--steel);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    transition: color var(--dur-fast) var(--ease-standard),
+      border-color var(--dur-fast) var(--ease-standard);
+  }
+  .search__field:hover {
+    border-color: var(--line-strong);
+  }
+  /* The ring goes round the field, not round the bare input inside it. */
+  .search__field:focus-within {
+    color: var(--signal);
+    border-color: var(--line-strong);
+    outline: 1px solid var(--focus-line);
+    outline-offset: 2px;
+  }
+  .search__glyph {
+    display: inline-flex;
+    flex: none;
+  }
+  .search__input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    padding: 0;
+    font-family: var(--font-display);
+    font-size: var(--text-ui);
+    color: var(--signal);
+    background: transparent;
+    border: 0;
+  }
+  .search__input,
+  .search__input:focus-visible {
+    outline: none;
+  }
+  .search__input::placeholder {
+    color: var(--steel);
+    opacity: 1;
+  }
+  /* The key that reaches the field from anywhere. A hint, not a control. */
+  .search__key {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    width: calc(var(--flow-group) + var(--flow-pair));
+    height: calc(var(--flow-group) + var(--flow-pair));
+    font-family: var(--font-mono);
+    font-size: var(--text-micro);
+    color: var(--steel);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+  }
+  .search__clear {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    width: calc(var(--flow-group) + var(--flow-item));
+    height: calc(var(--flow-group) + var(--flow-item));
+    color: var(--steel);
+    background: transparent;
+    border: 0;
+    border-radius: var(--radius);
+    cursor: pointer;
+    transition: color var(--dur-fast) var(--ease-standard), transform var(--dur-fast) var(--ease-standard);
+  }
+  .search__clear:hover {
+    color: var(--signal);
+  }
+  .search__clear:active {
+    transform: translateY(1px);
+  }
+
+  .search__panel {
+    position: absolute;
+    /* Below the BAR, not below the field: the field is centred in the bar, so
+       the rest of the bar's height comes first, then one item of air. */
+    top: calc(100% + (var(--shell-bar) - var(--hit)) / 2 + var(--flow-item));
+    right: 0;
+    z-index: 1;
+    width: min(var(--search-panel), calc(100vw - var(--shell-gutter) * 2));
+    max-height: min(var(--search-panel), calc(100dvh - var(--shell-bar) - var(--flow-region)));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    background: var(--panel-0);
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-float);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(calc(var(--flow-item) * -1));
+    transition: opacity var(--dur-fast) var(--ease-in), transform var(--dur-popup) var(--ease-in),
+      visibility 0s linear var(--dur-popup);
+  }
+  .search__panel[data-open] {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    transition: opacity var(--dur-fast) var(--ease-out), transform var(--dur-popup) var(--ease-out),
+      visibility 0s;
+  }
+  .search__count,
+  .search__where {
+    font-size: var(--text-micro);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--steel);
+  }
+  .search__count {
+    padding: var(--flow-item) var(--flow-group);
+    border-bottom: 1px solid var(--line);
+  }
+  .search__state {
+    padding: var(--flow-group);
+    font-size: var(--text-ui);
+  }
+  .search__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .search__result {
+    display: flex;
+    flex-direction: column;
+    gap: var(--flow-pair);
+    padding: var(--flow-item) var(--flow-group);
+  }
+  .search__list > li[data-active] {
+    background: var(--tint-lift);
+  }
+  .search__title {
+    font-size: var(--text-ui);
+    font-weight: 600;
+    color: var(--ghost);
+    transition: color var(--dur-fast) var(--ease-standard);
+  }
+  .search__list > li[data-active] .search__title {
+    color: var(--signal);
+  }
+  .search__snippet {
+    font-size: var(--text-detail);
+    line-height: 1.5;
+    color: var(--steel);
+    overflow-wrap: anywhere;
+  }
+  /* The matched words are lit, not painted: brightness is the only emphasis. */
+  .search__snippet mark {
+    color: var(--signal);
+    background: none;
+  }
+  /* The panel's last option: the way to every result. A row like the others,
+     set as an action: one line, a chevron at its end. */
+  .search__all {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--flow-group);
+    padding: var(--flow-item) var(--flow-group);
+    font-size: var(--text-ui);
+    font-weight: 600;
+    color: var(--ghost);
+    transition: color var(--dur-fast) var(--ease-standard);
+  }
+  .search__list > li[data-active] .search__all {
+    color: var(--signal);
+  }
+
+  /* ══ Search results page ════════════════════════════════════════════════
+     Every result of a query, gathered by page and best first. A ledger like
+     the index: hairlines between pages (`.flow-divide`), each page's matched
+     headings under its title, set in by one group of space rather than boxed.
+     The field takes the same hairline edge as the one in the bar. */
+  .find-field {
+    display: flex;
+    align-items: center;
+    gap: var(--flow-item);
+    max-width: var(--measure);
+    height: var(--hit);
+    padding-inline: var(--flow-item);
+    color: var(--steel);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    transition: color var(--dur-fast) var(--ease-standard),
+      border-color var(--dur-fast) var(--ease-standard);
+  }
+  .find-field:hover {
+    border-color: var(--line-strong);
+  }
+  .find-field:focus-within {
+    color: var(--signal);
+    border-color: var(--line-strong);
+    outline: 1px solid var(--focus-line);
+    outline-offset: 2px;
+  }
+  .find-list,
+  .find-places {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .find-page {
+    display: flex;
+    flex-direction: column;
+    gap: var(--flow-item);
+    padding-block: var(--flow-group);
+  }
+  .find-page__head,
+  .find-place {
+    display: flex;
+    flex-direction: column;
+    gap: var(--flow-pair);
+    max-width: var(--measure);
+  }
+  .find-page__title {
+    font-size: var(--text-body);
+    font-weight: 600;
+    color: var(--ghost);
+    transition: color var(--dur-fast) var(--ease-standard);
+  }
+  .find-places {
+    display: flex;
+    flex-direction: column;
+    gap: var(--flow-item);
+    padding-left: var(--flow-group);
+  }
+  .find-place .search__title {
+    font-weight: 500;
+  }
+  .find-page__head:hover .find-page__title,
+  .find-page__head:focus-visible .find-page__title,
+  .find-place:hover .search__title,
+  .find-place:focus-visible .search__title {
+    color: var(--signal);
+  }
+  .find-more {
+    margin-top: 0;
+    padding-left: var(--flow-group);
+    font-size: var(--text-ui);
+  }
+
+  /* ══ Floating surfaces ══════════════════════════════════════════════════
+     The only things that take a surface: they have left the page, so they
+     have to show where they end. Nothing that scrolls with the content does. */
+  .tooltip {
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: var(--z-tooltip);
+    pointer-events: none;
+    padding: var(--flow-pair) var(--flow-item);
+    background: var(--panel-2);
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    font-family: var(--font-mono);
+    font-size: var(--text-micro);
+    letter-spacing: 0.08em;
+    color: var(--ghost);
+    white-space: nowrap;
+    opacity: 0;
+    transition: opacity var(--dur-fast) var(--ease-standard);
+  }
+  .tooltip.is-open {
+    opacity: 1;
+  }
+
+  /* The navigation drawer (narrow screens). Slides in from the edge it is
+     anchored to, and stays mounted so the slide back out can play. */
+  .drawer-scrim {
+    position: fixed;
+    inset: 0;
+    z-index: var(--z-drawer);
+    background: var(--scrim);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity var(--dur-base) var(--ease-standard),
+      visibility 0s linear var(--dur-base);
+  }
+  .drawer-scrim[data-open] {
+    opacity: 1;
+    visibility: visible;
+    transition-delay: 0s;
+  }
+  .drawer {
+    position: fixed;
+    inset-block: 0;
+    left: 0;
+    z-index: calc(var(--z-drawer) + 1);
+    display: flex;
+    flex-direction: column;
+    width: min(320px, 86vw);
+    background: var(--panel-0);
+    border-right: 1px solid var(--line-strong);
+    box-shadow: var(--shadow-float);
+    transform: translateX(-100%);
+    visibility: hidden;
+    transition: transform var(--dur-popup) var(--ease-in),
+      visibility 0s linear var(--dur-popup);
+  }
+  .drawer[data-open] {
+    transform: none;
+    visibility: visible;
+    transition: transform var(--dur-popup) var(--ease-out), visibility 0s;
+  }
+  .drawer__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--flow-group);
+    flex: none;
+    height: var(--shell-bar);
+    padding-inline: var(--flow-group);
+    border-bottom: 1px solid var(--line);
+  }
+  .drawer__body {
+    flex: 1;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: var(--flow-region) var(--flow-group);
+  }
+
+  /* ── Shell, wider ────────────────────────────────────────────────────────
+     These are VIEWPORT queries on purpose: the shell is the one thing that
+     answers to the window. Everything inside `.shell-main` uses a container
+     query instead (see below). Keep 1024px in step with RAIL_QUERY in
+     src/shell/shellState.js. */
+  @media (min-width: 480px) {
+    .brand__sub {
+      display: inline;
+    }
+  }
+  /* From here the bar has room for the search field itself; below, a glyph
+     button lays the field over the bar when pressed (see Search). */
+  @media (min-width: 768px) {
+    .search__reach {
+      display: none;
+    }
+    .search__field {
+      display: flex;
+    }
+  }
+  @media (max-width: 767px) {
+    .search[data-expanded] .search__field {
+      display: flex;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 2;
+      width: auto;
+      height: var(--shell-bar);
+      padding-inline: var(--shell-gutter);
+      background: var(--void);
+      border: 0;
+      border-bottom: 1px solid var(--line);
+      border-radius: 0;
+      outline: none;
+    }
+    .search__panel {
+      position: fixed;
+      top: calc(var(--shell-bar) + var(--flow-item));
+      left: var(--flow-item);
+      right: var(--flow-item);
+      width: auto;
+    }
+  }
+  @media (min-width: 1024px) {
+    .shell-bar__readout {
+      display: flex;
+    }
+    .shell-bar__menu,
+    .drawer,
+    .drawer-scrim {
+      display: none;
+    }
+    .shell-body {
+      position: relative;
+      grid-template-columns: var(--shell-rail) minmax(0, 1fr);
+    }
+    /* The rail is taken OUT of the grid's flow and laid over its first column,
+       top to bottom. So its hairline runs the whole body, and the navigation's
+       length never sets the page's height: a short page stays one window tall
+       with the footer on its bottom edge, however long the list of sections
+       grows. */
+    .shell-rail {
+      display: block;
+      position: absolute;
+      inset-block: 0;
+      left: 0;
+      width: var(--shell-rail);
+      border-right: 1px solid var(--line);
+    }
+    /* The part that stays in view. It is never taller than the window below
+       the bar, nor than the rail it lives in (so on a short page it stops at
+       the footer and scrolls inside itself, instead of running over it). */
+    .shell-rail__stick {
+      position: sticky;
+      top: var(--shell-bar);
+      max-height: min(100%, calc(100dvh - var(--shell-bar)));
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      padding: var(--flow-region) var(--flow-group) var(--flow-chapter) var(--shell-gutter);
+    }
+    .shell-main {
+      grid-column: 2;
+      padding: var(--flow-region) var(--shell-gutter) var(--flow-chapter) var(--flow-chapter);
+    }
+    /* The footer takes the body's two columns: its label starts where the
+       rail's words start, and its text where the article's do (the rail's
+       width, then the content column's own left padding). */
+    .shell-foot__inner {
+      grid-template-columns: calc(var(--shell-rail) - var(--shell-gutter)) minmax(0, 1fr);
+      column-gap: var(--flow-chapter);
+    }
+  }
+
+  /* A row's trailing fact is the first thing to go when the column is narrow:
+     the title and its description are the row, the fact is a courtesy. */
+  @container main (max-width: 479px) {
+    .ledger-row__fact {
+      display: none;
+    }
+  }
+
+  /* The on-this-page list appears when the CONTENT COLUMN has room for it
+     beside a full-width article, whatever the window is doing. */
+  @container main (min-width: 960px) {
+    .doc {
+      grid-template-columns: minmax(0, 1fr) var(--shell-toc);
+    }
+    .doc__toc {
+      display: block;
+      position: sticky;
+      top: calc(var(--shell-bar) + var(--flow-region));
+      align-self: start;
+      max-height: calc(100dvh - var(--shell-bar) - var(--flow-chapter));
+      overflow-y: auto;
+    }
+  }
+
+  /* No hover to spend, and a finger is not a cursor. */
+  @media (pointer: coarse) {
+    :root {
+      --hit: 44px;
+    }
+    .guide-link {
+      padding-block: var(--flow-item);
+    }
+  }
+}
+
+/* ============================================================================
+   Prose: the rendered body of a Markdown page.
+
+   Plain CSS, deliberately NOT in a Tailwind layer. These selectors match HTML
+   the build generates (plugins/wiki-content.js); no .jsx file names most of
+   them, and a layer would be purged down to nothing.
+
+   This is static HTML, not Solid output, so sibling margins are correct here
+   (the gap-not-margin rule exists because of <Show> comment markers, and
+   there are none). The spacing still comes from the flow scale by meaning.
+   ========================================================================= */
+.prose {
+  min-width: 0;
+  font-size: var(--text-body);
+  line-height: 1.7;
+  color: var(--ghost);
+  overflow-wrap: break-word;
+}
+.prose > * {
+  margin-block: 0;
+}
+.prose > * + * {
+  margin-top: var(--flow-group);
+}
+.prose > :is(p, ul, ol, blockquote) {
+  max-width: var(--measure);
+}
+
+/* A level-2 heading opens a region, so it is drawn like one: its name, then a
+   hairline carrying the eye across. Not a box, and not an underline. */
+.prose h2 {
+  display: flex;
+  align-items: center;
+  gap: var(--flow-group);
+  margin-top: var(--flow-chapter);
+  font-size: var(--text-title);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--signal);
+}
+.prose h2::after {
+  content: '';
+  order: 1;
+  flex: 1 1 var(--flow-region);
+  min-width: var(--flow-region);
+  height: 1px;
+  background: var(--line);
+}
+.prose > h2:first-child {
+  margin-top: 0;
+}
+.prose h3 {
+  margin-top: var(--flow-heading-above);
+  font-size: var(--text-lede);
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--signal);
+}
+.prose h4 {
+  margin-top: var(--flow-heading-above);
+  font-size: var(--text-meta);
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ghost);
+}
+/* A sub-heading binds tightly to what it introduces. */
+.prose :is(h3, h4) + * {
+  margin-top: var(--flow-item);
+}
+
+/* The anchor stands in the gutter to the LEFT of its heading, out of the flow,
+   so it takes nothing from the heading's own line (an h2's rule runs to the
+   column edge). It resolves on approach, like a row action: opacity only,
+   reachable by keyboard, and always shown where there is no hover to spend.
+   Its box is the full gutter width so it is a fair target for a finger. */
+.prose :is(h2, h3, h4) {
+  position: relative;
+}
+.heading-anchor {
+  position: absolute;
+  inset-block: 0;
+  right: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--shell-gutter);
+  font-family: var(--font-mono);
+  font-size: var(--text-ui);
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--steel);
+  opacity: 0;
+  transition: opacity var(--dur-fast) var(--ease-standard),
+    color var(--dur-fast) var(--ease-standard);
+}
+.prose :is(h2, h3, h4):hover .heading-anchor,
+.heading-anchor:focus-visible {
+  opacity: 1;
+}
+.heading-anchor:hover {
+  color: var(--signal);
+}
+@media (hover: none) {
+  .heading-anchor {
+    opacity: 1;
+  }
+}
+
+.prose strong {
+  font-weight: 600;
+  color: var(--signal);
+}
+.prose a:not(.heading-anchor) {
+  color: var(--signal);
+  text-decoration: underline;
+  text-decoration-color: var(--line-strong);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: text-decoration-color var(--dur-fast) var(--ease-standard);
+}
+.prose a:not(.heading-anchor):hover {
+  text-decoration-color: var(--signal);
+}
+/* An arrow on links that leave the site, supplied by CSS so no page types one. */
+.prose a.link-external::after {
+  content: '\2197';
+  content: '\2197' / '';
+  /* inline-block, so the link's underline does not run on under the arrow */
+  display: inline-block;
+  margin-inline-start: 2px;
+  font-family: var(--font-mono);
+  font-size: 0.75em;
+  color: var(--steel);
+}
+
+.prose :is(ul, ol) {
+  padding-left: 20px;
+}
+.prose ul {
+  list-style: square;
+}
+.prose ol {
+  list-style: decimal;
+}
+.prose li::marker {
+  color: var(--steel);
+}
+.prose ol > li::marker {
+  font-family: var(--font-mono);
+  font-size: 0.8em;
+}
+.prose li + li,
+.prose li > :is(ul, ol) {
+  margin-top: var(--flow-pair);
+}
+.prose li > p {
+  margin: 0;
+}
+
+/* Mono marks provenance: a name, a path or a value the game or a tool emits. */
+.prose :not(pre) > code {
+  padding: 1px var(--flow-pair);
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  color: var(--signal);
+  background: var(--tint-code);
+  border-radius: 2px;
+  overflow-wrap: anywhere;
+}
+
+/* A code block is a WELL, the one inset plane in a page: it scrolls sideways,
+   so it genuinely has an edge to show. */
+.prose .code,
+.prose > pre {
+  margin-inline: 0;
+  background: var(--panel-1);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.prose .code {
+  overflow: hidden;
+}
+.prose pre {
+  margin: 0;
+  padding: var(--flow-group);
+  overflow-x: auto;
+  font-family: var(--font-mono);
+  font-size: var(--text-detail);
+  line-height: 1.6;
+  color: var(--ghost);
+  tab-size: 2;
+}
+.prose pre:focus-visible {
+  outline-offset: -1px;
+}
+.code__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--flow-group);
+  padding: var(--flow-pair) var(--flow-pair) var(--flow-pair) var(--flow-group);
+  border-bottom: 1px solid var(--line);
+}
+.code__lang,
+.code__copy {
+  font-family: var(--font-mono);
+  font-size: var(--text-micro);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--steel);
+}
+.code__copy {
+  padding: var(--flow-pair) var(--flow-item);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: color var(--dur-fast) var(--ease-standard),
+    background-color var(--dur-fast) var(--ease-standard);
+}
+.code__copy:hover {
+  color: var(--signal);
+  background: var(--tint-lift);
+}
+.code__copy:active {
+  background: var(--tint-band);
+}
+.code__copy[data-done] {
+  color: var(--signal);
+}
+
+/* A table is a ledger: a labelled head, hairlines between rows, no frame. */
+.table-scroll {
+  overflow-x: auto;
+}
+.table-scroll:focus-visible {
+  outline-offset: -1px;
+}
+/* A table's own scrollbar. A scrolling box keeps its scrollbar at its bottom
+   edge, which for a long table is off screen nearly all the time. This bar
+   follows the table instead: `sticky` holds it on the bottom edge of the
+   window while the table is on screen, lets it come to rest under the table's
+   last row, and keeps it inside its table's wrapper, so it never rides over
+   the next table. It only exists while the table is wider than its column
+   (src/shared/tableBars.js sets `hidden`, and the thumb's size and place).
+   A hairline track and a thumb in the dim ink, lit while it is held. */
+.table-wrap[data-wired] > .table-scroll {
+  scrollbar-width: none;
+}
+.table-wrap[data-wired] > .table-scroll::-webkit-scrollbar {
+  display: none;
+}
+.table-bar {
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+  height: var(--table-bar);
+  background: var(--void);
+  cursor: pointer;
+  touch-action: none;
+}
+.table-bar[hidden] {
+  display: none;
+}
+.table-bar::before {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  top: calc(50% - 0.5px);
+  height: 1px;
+  background: var(--line);
+}
+.table-bar__thumb {
+  position: absolute;
+  left: 0;
+  top: calc(50% - var(--flow-pair) / 2);
+  width: var(--thumb-size, 0px);
+  height: var(--flow-pair);
+  background: var(--steel);
+  border-radius: var(--radius);
+  transform: translateX(var(--thumb-at, 0px));
+  transition: background var(--dur-fast) var(--ease-standard);
+}
+.table-bar:hover > .table-bar__thumb,
+.table-bar[data-dragging] > .table-bar__thumb {
+  background: var(--signal);
+}
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-ui);
+  line-height: 1.5;
+}
+.prose :is(th, td) {
+  padding: var(--flow-item) var(--flow-group) var(--flow-item) 0;
+  text-align: left;
+  vertical-align: top;
+}
+.prose :is(th, td):last-child {
+  padding-right: 0;
+}
+.prose th {
+  font-size: var(--text-micro);
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--steel);
+  white-space: nowrap;
+  border-bottom: 1px solid var(--line-strong);
+}
+.prose tbody tr + tr > td {
+  border-top: 1px solid var(--line);
+}
+/* A name in a table cell is never broken mid-word. When the names do not fit,
+   the table scrolls sideways in its wrapper; a split identifier reads as two. */
+.prose :is(th, td) > code {
+  overflow-wrap: normal;
+  white-space: nowrap;
+}
+
+/* ── Config tables ──────────────────────────────────────────────────────────
+   Drawn by plugins/config-tables.js from the census of the game's config
+   files (a fenced `config` block in a page). Two objects:
+
+     file   what one config file is: its path, its size, what it inherits
+            from and who refers to it. Lines on the ground, not a card.
+     keys   the reference table: key, type, values, uses, notes. It is a
+            prose table set one step smaller, because it is looked things up
+            in, not read; nesting is shown by indenting the key.
+
+   In these tables mono is the whole content, so a name does not also take
+   the tinted chip it has in running text: forty chips in a cell is noise.
+   A value the game never uses is set dim; that is the only emphasis. */
+.cfg-file {
+  display: flex;
+  flex-direction: column;
+  gap: var(--flow-pair);
+}
+.prose .cfg-file > :is(p, dl) {
+  margin: 0;
+}
+.cfg-file__path {
+  font-family: var(--font-mono);
+  font-size: var(--text-ui);
+  color: var(--signal);
+  overflow-wrap: anywhere;
+}
+.cfg-file__facts {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: var(--flow-item);
+  font-family: var(--font-mono);
+  font-size: var(--text-meta);
+  color: var(--steel);
+}
+.cfg-file__facts > span:not(:last-child)::after {
+  content: '·';
+  content: '·' / '';
+  margin-inline-start: var(--flow-item);
+}
+.cfg-file__blurb {
+  max-width: var(--measure);
+}
+.cfg-file__links {
+  display: grid;
+  gap: var(--flow-pair);
+  padding-top: var(--flow-pair);
+  font-size: var(--text-ui);
+  line-height: 1.5;
+  color: var(--steel);
+}
+.cfg-file__links > div {
+  display: grid;
+  grid-template-columns: var(--cfg-term) minmax(0, 1fr);
+  column-gap: var(--flow-group);
+  align-items: baseline;
+}
+.cfg-file__links dt {
+  font-size: var(--text-micro);
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+.cfg-file__links dd {
+  margin: 0;
+}
+@container main (max-width: 479px) {
+  .cfg-file__links > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.prose .cfg-keys {
+  min-width: var(--cfg-table-min);
+  font-size: var(--text-detail);
+}
+.prose :is(.cfg-keys, .cfg-file, .cfg-members) code {
+  padding: 0;
+  font-size: 0.94em;
+  color: var(--ghost);
+  background: none;
+}
+.prose .cfg-keys .cfg-key code,
+.prose .cfg-file dd code {
+  color: var(--signal);
+}
+.prose .cfg-keys tr:is(.cfg-d1, .cfg-d2, .cfg-d3, .cfg-d4, .cfg-d5) > .cfg-key code {
+  color: var(--ghost);
+}
+.prose :is(.cfg-keys, .cfg-members) code.cfg-unused,
+.cfg-unused,
+.cfg-where,
+.cfg-remark {
+  color: var(--steel);
+}
+.cfg-keys :is(.cfg-values, .cfg-note) {
+  min-width: var(--cfg-col);
+}
+/* A key's type, on the line under its name. */
+.cfg-keys .cfg-type {
+  display: block;
+  white-space: nowrap;
+  color: var(--steel);
+}
+.prose .cfg-keys .cfg-num {
+  text-align: right;
+  white-space: nowrap;
+}
+.prose .cfg-keys td.cfg-num {
+  font-family: var(--font-mono);
+  font-size: var(--text-meta);
+  color: var(--steel);
+}
+/* Nesting: a key inside a struct steps in by one group per level. */
+.prose .cfg-keys .cfg-d1 > .cfg-key {
+  padding-left: var(--flow-group);
+}
+.prose .cfg-keys .cfg-d2 > .cfg-key {
+  padding-left: calc(var(--flow-group) * 2);
+}
+.prose .cfg-keys .cfg-d3 > .cfg-key {
+  padding-left: calc(var(--flow-group) * 3);
+}
+.prose .cfg-keys .cfg-d4 > .cfg-key {
+  padding-left: calc(var(--flow-group) * 4);
+}
+.prose .cfg-keys .cfg-d5 > .cfg-key {
+  padding-left: calc(var(--flow-group) * 5);
+}
+.cfg-keys :is(.cfg-remark, .cfg-where) {
+  display: block;
+}
+.cfg-compare :is(th, td) {
+  white-space: nowrap;
+}
+.cfg-aside,
+.cfg-members {
+  font-size: var(--text-ui);
+  line-height: 1.6;
+  color: var(--steel);
+}
+
+/* ── Weapon tables ──────────────────────────────────────────────────────────
+   Drawn by plugins/weapon-tables.js from data/weapon-data/ (a fenced `weapons`
+   block in a page). A weapon's sheet is its `cfg-file` lines and then a run of
+   key tables, each named by its caption; they are the same ledger as a config
+   key table, so they take its classes and add only what is theirs:
+
+     caption      the name of one table of a sheet, set like a level-4 heading
+     wpn-group    a row that names the group of keys under it
+     wpn-changes  what a variant ends up with that its base does not, a list
+     wpn-path     an asset path: the one name in a cell that may break
+     wpn-sid      a column headed by a game name, which keeps its own case */
+.prose .wpn-table > caption {
+  caption-side: top;
+  padding-bottom: var(--flow-item);
+  text-align: left;
+  font-size: var(--text-meta);
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ghost);
+}
+/* A sheet's tables belong to the lines above them: one group, then air before
+   the next weapon's heading does its own work. */
+.prose .wpn-head + .table-wrap {
+  margin-top: var(--flow-region);
+}
+.prose .table-wrap:has(> .table-scroll > .wpn-table > caption) + .table-wrap:has(> .table-scroll > .wpn-table > caption) {
+  margin-top: var(--flow-region);
+}
+.prose .wpn-group > th {
+  padding-top: var(--flow-group);
+  color: var(--ghost);
+}
+.prose tbody tr.wpn-group:first-child > th {
+  padding-top: var(--flow-item);
+}
+.prose tbody tr.wpn-group + tr > td {
+  border-top: 0;
+}
+.wpn-group__note {
+  margin-inline-start: var(--flow-item);
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+  white-space: normal;
+}
+.prose .wpn-changes {
+  display: grid;
+  gap: var(--flow-pair);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.prose .wpn-changes > li {
+  margin: 0;
+}
+/* A game name is never broken, linked or not: the table scrolls instead. */
+.prose .wpn-table :is(th, td) code {
+  overflow-wrap: normal;
+  white-space: nowrap;
+}
+/* The two exceptions: an asset path breaks after a slash (the renderer puts
+   the break points in), and a list of changes wraps like the sentence it is. */
+.prose .wpn-table :is(th, td) code.wpn-path {
+  overflow-wrap: break-word;
+  white-space: normal;
+}
+.prose .wpn-table .wpn-changes code:not(.wpn-path) {
+  white-space: normal;
+}
+/* The English name of a thing, on the line above the game's name for it. */
+.wpn-name {
+  display: block;
+  color: var(--ghost);
+}
+.wpn-gloss {
+  white-space: nowrap;
+}
+/* The folder an asset is in, on the line under its name (art tables). */
+.art-folder {
+  display: block;
+}
+/* In a config key table a number column is a count beside the content. Here
+   the numbers ARE the content, so they take the reading ink. */
+.prose .wpn-table td.cfg-num {
+  color: var(--ghost);
+}
+.prose th.wpn-sid {
+  font-family: var(--font-mono);
+  font-size: var(--text-meta);
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--signal);
+}
+/* A game name inside a heading cell or a caption keeps its own spelling too. */
+.prose .wpn-table > caption code {
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--signal);
+}
+.prose .wpn-table th code {
+  font-size: var(--text-meta);
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--signal);
+}
+.prose .wpn-table th.cfg-num.wpn-sid {
+  color: var(--steel);
+}
+.wpn-table.cfg-compare td.cfg-key {
+  white-space: normal;
+}
+
+/* A plain quotation: someone else's words, set back. */
+.prose blockquote:not(.callout) {
+  margin-inline: 0;
+  padding-left: var(--flow-group);
+  border-left: 1px solid var(--line-strong);
+  color: var(--steel);
+}
+.prose blockquote > * {
+  margin-block: 0;
+}
+.prose blockquote > * + * {
+  margin-top: var(--flow-item);
+}
+
+/* A callout is a BAND: a tint shift, square and full width. Give it a radius
+   and an inset and it is a card wearing a lighter coat. The kind is said by
+   the word and by the mark's fill (ring = to know, disc = to act on). */
+.prose .callout {
+  max-width: none;
+  margin-inline: 0;
+  padding: var(--flow-group);
+  background: var(--tint-band);
+}
+/* A mark and a word naming what follows: a callout's kind, a pending figure. */
+.callout__label,
+.figure__pending-label {
+  display: flex;
+  align-items: center;
+  gap: var(--flow-item);
+  font-size: var(--text-micro);
+  font-weight: 600;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--steel);
+}
+.callout:is([data-kind='important'], [data-kind='warning'], [data-kind='caution']) .callout__label {
+  color: var(--signal);
+}
+.callout > :not(.callout__label) {
+  max-width: var(--measure);
+}
+
+.prose hr {
+  height: 0;
+  margin-block: var(--flow-region);
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+.prose img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+/* ── Figures ────────────────────────────────────────────────────────────────
+   A picture on a line of its own (plugins/wiki-content.js). Three kinds:
+
+     picture   a screenshot. It is an image of another window, so it keeps the
+               hairline edge `.prose img` gives it.
+     diagram   an inlined .svg drawn with the dg-* classes below. It sits on
+               the ground with no frame, like a table, and like a table it
+               scrolls sideways in its wrapper when the column is too narrow
+               for its lettering to stay readable.
+     pending   the file is not in public/media/ yet. A dashed outline of the
+               picture to come: dashed, so it cannot be read as a finished one.
+
+   Figures number themselves; a page never types "Fig. 3". */
+.prose {
+  counter-reset: figure;
+}
+.prose .figure {
+  margin-inline: 0;
+  counter-increment: figure;
+}
+/* A diagram's lettering is sized for the width it was drawn at. In a column
+   wider than that it stays that size; it is not blown up to fill. */
+.prose .figure--diagram {
+  max-width: var(--figure-max);
+}
+.prose li > .figure {
+  margin-block: var(--flow-item) var(--flow-group);
+}
+.figure__scroll {
+  overflow-x: auto;
+}
+.figure__scroll:focus-visible {
+  outline-offset: -1px;
+}
+.figure__caption {
+  max-width: var(--measure);
+  margin-top: var(--flow-item);
+  font-size: var(--text-detail);
+  line-height: 1.5;
+  color: var(--steel);
+}
+.figure__caption::before {
+  content: 'Fig. ' counter(figure);
+  margin-inline-end: var(--flow-item);
+  font-family: var(--font-mono);
+  font-size: var(--text-micro);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ghost);
+}
+.figure__pending {
+  display: flex;
+  flex-direction: column;
+  gap: var(--flow-pair);
+  padding: var(--flow-group);
+  border: 1px dashed var(--line-strong);
+  border-radius: var(--radius);
+}
+.figure__pending > p {
+  margin: 0;
+}
+.figure__pending-text {
+  max-width: var(--measure);
+  font-size: var(--text-ui);
+  line-height: 1.5;
+  color: var(--ghost);
+}
+.figure__pending-file {
+  font-family: var(--font-mono);
+  font-size: var(--text-meta);
+  color: var(--steel);
+  overflow-wrap: anywhere;
+}
+
+/* ── Diagrams ───────────────────────────────────────────────────────────────
+   The drawing kit for the .svg files in public/media/. A diagram file carries
+   geometry and words only: every stroke, fill and letter size comes from one
+   of these classes, so a diagram is monochrome and on the type scale by
+   construction, and re-tuning a token re-tunes every diagram.
+
+   Sizes are in the drawing's own units (its viewBox), which equal CSS pixels
+   when the figure is at the article's full width. */
+.diagram {
+  display: block;
+  width: 100%;
+  min-width: var(--diagram-min);
+  height: auto;
+  font-family: var(--font-display);
+}
+/* strokes */
+.dg-line {
+  fill: none;
+  stroke: var(--line-strong);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+.dg-line--faint {
+  stroke: var(--line);
+}
+.dg-line--bright {
+  stroke: var(--ghost);
+}
+.dg-line--dash {
+  stroke-dasharray: 4 4;
+}
+/* fills */
+.dg-plate {
+  fill: var(--panel-1);
+}
+.dg-arrow {
+  fill: var(--steel);
+}
+.dg-glyph {
+  fill: var(--ghost);
+}
+/* A station on a line. The ring is the ground showing through, which also
+   hides the line passing behind it; the disc is the one live point. */
+.dg-ring {
+  fill: var(--void);
+  stroke: var(--ghost);
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}
+.dg-disc {
+  fill: var(--signal);
+  filter: var(--bloom-filter);
+}
+/* A numbered callout, matched by a numbered list under the figure. */
+.dg-badge {
+  fill: var(--void);
+  stroke: var(--signal);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+.dg-badge-text {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  fill: var(--signal);
+}
+/* lettering */
+.dg-title {
+  font-size: 15px;
+  font-weight: 600;
+  fill: var(--signal);
+}
+.dg-body {
+  font-size: 13px;
+  fill: var(--steel);
+}
+.dg-small {
+  font-size: 11px;
+  fill: var(--steel);
+}
+.dg-small--bright {
+  fill: var(--ghost);
+}
+.dg-menu {
+  word-spacing: 12px;
+}
+.dg-eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  fill: var(--steel);
+}
+.dg-mono {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  fill: var(--steel);
+}
+.dg-path {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  fill: var(--steel);
+}
+.dg-path--bright {
+  fill: var(--signal);
+}
+
+@tailwind utilities;
+
+/* ------------------------------------------------------------ keyframes -- */
+@keyframes orb-pulse {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+/* Reduced motion is honoured in full: nothing here moves to carry meaning
+   that is not also carried by a static state. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* ── A long list in a table cell ─────────────────────────────────────────────
+   The first items stand in the cell; the rest are behind a disclosure that
+   opens in place, so a table states everything without one cell burying the
+   rows around it. The summary is dim text, lit on hover and focus, and says
+   how many it holds both ways. (moreList in plugins/table-kit.js.) */
+.more {
+  margin-top: var(--flow-pair);
+}
+.more > summary {
+  display: inline-block;
+  list-style: none;
+  cursor: pointer;
+  color: var(--steel);
+  border-radius: var(--radius);
+  transition: color var(--dur-fast) var(--ease-standard);
+}
+.more > summary::-webkit-details-marker {
+  display: none;
+}
+.more > summary:hover,
+.more > summary:focus-visible {
+  color: var(--signal);
+}
+.more > summary:active {
+  color: var(--ghost);
+}
+.more:not([open]) .more__open,
+.more[open] .more__closed {
+  display: none;
+}
+.more__rest {
+  display: block;
+  margin-top: var(--flow-pair);
+}
+/* A complete listing under a curated table (weapon, part and round sheets):
+   closed, it is one line that says what it holds and how many rows; open, it
+   is a table like the others. The line is set like a table caption. */
+.prose .wpn-every > summary {
+  display: inline-block;
+  list-style: none;
+  cursor: pointer;
+  font-size: var(--text-meta);
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ghost);
+  border-radius: var(--radius);
+  transition: color var(--dur-fast) var(--ease-standard);
+}
+.prose .wpn-every > summary::-webkit-details-marker {
+  display: none;
+}
+.prose .wpn-every > summary .cfg-unused {
+  font-weight: 400;
+  letter-spacing: 0.1em;
+}
+.prose .wpn-every > summary:hover,
+.prose .wpn-every > summary:focus-visible {
+  color: var(--signal);
+}
+.prose .wpn-every > summary:active {
+  color: var(--steel);
+}
+.prose .wpn-every[open] > summary {
+  margin-bottom: var(--flow-item);
+}
+.prose .wpn-every:not([open]) .more__open,
+.prose .wpn-every[open] .more__closed {
+  display: none;
+}
+.prose .table-wrap + .wpn-every,
+.prose .wpn-every + .wpn-every {
+  margin-top: var(--flow-group);
+}
+
+/* A heading may be a long folder path with no spaces (the Blueprint pages): let
+   it break anywhere rather than widen the page. */
+.prose h1,
+.prose h2,
+.prose h3,
+.prose h4 {
+  overflow-wrap: anywhere;
+}
+
+/* ── Console tables: the name and its facts on the left, the help text on the right.
+   Names stay whole (the table scrolls instead); a long value under a name may wrap,
+   or one long config value would push the help text out of sight. ── */
+.prose .con-fact {
+  display: inline-block;
+  margin-top: 0.15rem;
+  font-size: var(--text-ui);
+  line-height: 1.5;
+  color: var(--steel);
+}
+.prose .con-table .con-fact code {
+  color: var(--ghost);
+  white-space: normal;
+  overflow-wrap: anywhere;
+}/* Two columns only: fit the column, and let the help text wrap. */
+.prose .con-table {
+  min-width: 0;
+  width: 100%;
+}
+.prose .con-table td:last-child {
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,203 @@
+{
+ "out": "public/media/world/bp-doors-gate-move.svg",
+ "nodes": [
+  {
+   "id": "p1",
+   "kind": "call",
+   "title": "Post Event At Location",
+   "subtitle": "end of the opening path",
+   "x": 0,
+   "y": 0,
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "kind": "call",
+   "title": "Post Event At Location",
+   "subtitle": "end of the closing path",
+   "x": 0,
+   "y": 100,
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    }
+   ]
+  },
+  {
+   "id": "panel",
+   "kind": "get",
+   "title": "Panel",
+   "x": 0,
+   "y": 210,
+   "out": [
+    {
+     "id": "rv",
+     "type": "Static Mesh Component"
+    }
+   ],
+   "width": 250
+  },
+  {
+   "id": "isopen",
+   "kind": "get",
+   "title": "IsOpen",
+   "x": 0,
+   "y": 400,
+   "out": [
+    {
+     "id": "rv",
+     "type": "bool"
+    }
+   ]
+  },
+  {
+   "id": "sel",
+   "kind": "pure",
+   "title": "Select Vector",
+   "x": 190,
+   "y": 280,
+   "in": [
+    {
+     "id": "a",
+     "name": "A",
+     "type": "Vector",
+     "value": "-297.2, 0.8, 0   "
+    },
+    {
+     "id": "b",
+     "name": "B",
+     "type": "Vector",
+     "value": "-97.2, 0.8, 0   "
+    },
+    {
+     "id": "pick",
+     "name": "Pick A",
+     "type": "bool"
+    }
+   ],
+   "out": [
+    {
+     "id": "rv",
+     "name": "Return Value"
+    }
+   ]
+  },
+  {
+   "id": "move",
+   "kind": "latent",
+   "title": "Move Component To",
+   "x": 535,
+   "y": 0,
+   "in": [
+    {
+     "id": "m",
+     "name": "Move",
+     "exec": true
+    },
+    {
+     "id": "s",
+     "name": "Stop",
+     "exec": true
+    },
+    {
+     "id": "r",
+     "name": "Return",
+     "exec": true
+    },
+    {
+     "id": "c",
+     "name": "Component",
+     "type": "Scene Component"
+    },
+    {
+     "id": "loc",
+     "name": "Target Relative Location",
+     "type": "Vector"
+    },
+    {
+     "id": "rot",
+     "name": "Target Relative Rotation",
+     "type": "Rotator"
+    },
+    {
+     "id": "eo",
+     "name": "Ease Out",
+     "type": "bool",
+     "value": "true"
+    },
+    {
+     "id": "ei",
+     "name": "Ease In",
+     "type": "bool",
+     "value": "true"
+    },
+    {
+     "id": "t",
+     "name": "Over Time",
+     "type": "float",
+     "value": "1.6"
+    },
+    {
+     "id": "f",
+     "name": "Force Shortest Rotation Path",
+     "type": "bool"
+    }
+   ],
+   "out": [
+    {
+     "id": "done",
+     "name": "Completed",
+     "exec": true
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "p1.then",
+   "move.m"
+  ],
+  [
+   "p2.then",
+   "move.m"
+  ],
+  [
+   "panel.rv",
+   "move.c"
+  ],
+  [
+   "sel.rv",
+   "move.loc"
+  ],
+  [
+   "isopen.rv",
+   "sel.pick"
+  ]
+ ],
+ "badges": [
+  {
+   "n": 1,
+   "at": "move.m",
+   "dx": -4
+  },
+  {
+   "n": 2,
+   "at": "sel.a"
+  },
+  {
+   "n": 3,
+   "at": "isopen"
+  },
+  {
+   "n": 4,
+   "at": "move.t",
+   "dx": 204
+  }
+ ]
+}

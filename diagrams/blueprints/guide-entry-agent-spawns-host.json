@@ -1,0 +1,63 @@
+{
+  "out": "public/media/blueprints/bp-guide-entry-agent-spawns-host.svg",
+  "nodes": [
+    { "id": "ev", "kind": "event", "title": "Event Construct", "x": 0, "y": 0,
+      "out": [{ "id": "then", "exec": true }] },
+    { "id": "ga", "kind": "call", "title": "Get All Actors of Class", "subtitle": "Gameplay Statics", "x": 172, "y": 0,
+      "in": [
+        { "id": "in", "exec": true },
+        { "id": "cls", "name": "Actor Class", "type": "class", "value": "BP_MyMod_Host" }
+      ],
+      "out": [
+        { "id": "then", "exec": true },
+        { "id": "arr", "name": "Out Actors", "type": "BP_MyMod_Host", "array": true }
+      ] },
+    { "id": "len", "kind": "pure", "title": "LENGTH", "compact": true, "x": 172, "y": 158,
+      "in": [{ "id": "arr" }],
+      "out": [{ "id": "rv", "type": "int" }] },
+    { "id": "eq", "kind": "pure", "title": "Equal (Integer)", "x": 334, "y": 140,
+      "in": [
+        { "id": "a", "name": "A", "type": "int" },
+        { "id": "b", "name": "B", "type": "int", "value": "0" }
+      ],
+      "out": [{ "id": "rv", "name": "Return Value", "type": "bool" }] },
+    { "id": "br", "kind": "call", "title": "Branch", "x": 578, "y": 140,
+      "in": [
+        { "id": "in", "exec": true },
+        { "id": "c", "name": "Condition", "type": "bool" }
+      ],
+      "out": [
+        { "id": "t", "name": "True", "exec": true },
+        { "id": "f", "name": "False", "exec": true }
+      ] },
+    { "id": "mt", "kind": "pure", "title": "Make Transform", "x": 0, "y": 330,
+      "in": [
+        { "id": "loc", "name": "Location", "type": "Vector" },
+        { "id": "rot", "name": "Rotation", "type": "Rotator" },
+        { "id": "sc", "name": "Scale", "type": "Vector" }
+      ],
+      "out": [{ "id": "rv", "name": "Return Value", "type": "Transform" }] },
+    { "id": "sp", "kind": "call", "title": "SpawnActor BP My Mod Host", "x": 346, "y": 290,
+      "in": [
+        { "id": "in", "exec": true },
+        { "id": "cls", "name": "Class", "type": "class", "value": "BP_MyMod_Host" },
+        { "id": "tr", "name": "Spawn Transform", "type": "Transform" },
+        { "id": "col", "name": "Collision Handling Override", "type": "ESpawnActorCollisionHandlingMethod", "value": "Always Spawn, Ignore Collisions" }
+      ],
+      "out": [
+        { "id": "then", "exec": true },
+        { "id": "rv", "name": "Return Value", "type": "BP_MyMod_Host" }
+      ] }
+  ],
+  "links": [
+    ["ev.then", "ga.in"], ["ga.then", "br.in"], ["ga.arr", "len.arr"], ["len.rv", "eq.a"], ["eq.rv", "br.c"],
+    ["br.t", "sp.in"], ["mt.rv", "sp.tr"]
+  ],
+  "badges": [
+    { "n": 1, "at": "ev" },
+    { "n": 2, "at": "ga.cls" },
+    { "n": 3, "at": "eq.b" },
+    { "n": 4, "at": "sp.cls" },
+    { "n": 5, "at": "sp.col" }
+  ]
+}

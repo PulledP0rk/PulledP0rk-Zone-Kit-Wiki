@@ -1,0 +1,60 @@
+<svg viewBox="0 0 800 292" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line dg-line--bright" d="M222 72 C426.5 72 426.5 112 631 112"/>
+  <path class="dg-line" d="M222 96 C261 96 208 256 247 256"/>
+  <path class="dg-line" d="M423 256 C462 256 412 260 451 260"/>
+  <path class="dg-line" d="M423 150.5 C462 150.5 412 236 451 236"/>
+  <path class="dg-line" d="M615 260 C654 260 592 136 631 136"/>
+  <path class="dg-line" d="M615 236 C654 236 592 160 631 160"/>
+  <rect class="dg-plate" x="12" y="12" width="209" height="100" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="209" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="32">Function input</text>
+  <text class="dg-title" x="22" y="48">Find Barrel Offset</text>
+  <path class="dg-line dg-line--faint" d="M12 58 H221"/>
+  <path class="dg-glyph" d="M210 67 H216 L221 72 L216 77 H210 Z"/>
+  <circle class="dg-glyph" cx="215" cy="96" r="4"/>
+  <text class="dg-small dg-small--bright" x="205" y="100" text-anchor="end">Part</text>
+  <text class="dg-mono" x="169" y="100" text-anchor="end">Static Mesh Component</text>
+  <rect class="dg-plate" x="248" y="196" width="174" height="76" rx="4"/>
+  <rect class="dg-line" x="248" y="196" width="174" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="258" y="216">Get</text>
+  <text class="dg-title" x="258" y="232">Static Mesh</text>
+  <path class="dg-line dg-line--faint" d="M248 242 H422"/>
+  <circle class="dg-glyph" cx="254" cy="256" r="4"/>
+  <text class="dg-small dg-small--bright" x="264" y="260">Target</text>
+  <circle class="dg-glyph" cx="416" cy="256" r="4"/>
+  <text class="dg-small dg-small--bright" x="406" y="260" text-anchor="end">Static Mesh</text>
+  <rect class="dg-plate" x="232" y="132" width="190" height="37" rx="4"/>
+  <rect class="dg-line" x="232" y="132" width="190" height="37" rx="4"/>
+  <text class="dg-title" x="242" y="155.5">Barrel Muzzle Offsets</text>
+  <circle class="dg-glyph" cx="416" cy="150.5" r="4"/>
+  <rect class="dg-plate" x="452" y="162" width="162" height="114" rx="4"/>
+  <rect class="dg-line" x="452" y="162" width="162" height="114" rx="4"/>
+  <text class="dg-eyebrow" x="462" y="182">Pure</text>
+  <text class="dg-title" x="462" y="198">FIND</text>
+  <text class="dg-small" x="462" y="212">Find (map)</text>
+  <path class="dg-line dg-line--faint" d="M452 222 H614"/>
+  <circle class="dg-glyph" cx="458" cy="236" r="4"/>
+  <text class="dg-small dg-small--bright" x="468" y="240">Target Map</text>
+  <circle class="dg-glyph" cx="458" cy="260" r="4"/>
+  <text class="dg-small dg-small--bright" x="468" y="264">Key</text>
+  <circle class="dg-glyph" cx="608" cy="236" r="4"/>
+  <text class="dg-small dg-small--bright" x="598" y="240" text-anchor="end">Value</text>
+  <circle class="dg-glyph" cx="608" cy="260" r="4"/>
+  <text class="dg-small dg-small--bright" x="598" y="264" text-anchor="end">Return Value</text>
+  <rect class="dg-plate" x="632" y="52" width="140" height="124" rx="4"/>
+  <rect class="dg-line" x="632" y="52" width="140" height="124" rx="4"/>
+  <text class="dg-eyebrow" x="642" y="72">Return</text>
+  <text class="dg-title" x="642" y="88">Return Node</text>
+  <path class="dg-line dg-line--faint" d="M632 98 H772"/>
+  <path class="dg-glyph" d="M633 107 H639 L644 112 L639 117 H633 Z"/>
+  <circle class="dg-glyph" cx="638" cy="136" r="4"/>
+  <text class="dg-small dg-small--bright" x="648" y="140">Found</text>
+  <circle class="dg-glyph" cx="638" cy="160" r="4"/>
+  <text class="dg-small dg-small--bright" x="648" y="164">Offset</text>
+  <circle class="dg-badge" cx="418" cy="130" r="9"/>
+  <text class="dg-badge-text" x="418" y="134" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="610" cy="160" r="9"/>
+  <text class="dg-badge-text" x="610" y="164" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="768" cy="50" r="9"/>
+  <text class="dg-badge-text" x="768" y="54" text-anchor="middle">3</text>
+</svg>

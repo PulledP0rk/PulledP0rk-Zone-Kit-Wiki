@@ -1,0 +1,89 @@
+<svg viewBox="0 0 800 339" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line dg-line--bright" d="M161 72 C201 72 201 59 241 59"/>
+  <path class="dg-line" d="M214 180.5 C253 180.5 202 83 241 83"/>
+  <path class="dg-line" d="M161 96 C201 96 201 107 241 107"/>
+  <path class="dg-line dg-line--bright" d="M389 59 C428 59 412 59 451 59"/>
+  <path class="dg-line dg-line--bright" d="M627 59 C818 59 50 272 241 272"/>
+  <path class="dg-line dg-line--bright" d="M418 272 C457 272 432 259 471 259"/>
+  <rect class="dg-plate" x="12" y="12" width="148" height="100" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="148" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="32">Custom event</text>
+  <text class="dg-title" x="22" y="48">ShowMessage</text>
+  <path class="dg-line dg-line--faint" d="M12 58 H160"/>
+  <path class="dg-glyph" d="M149 67 H155 L160 72 L155 77 H149 Z"/>
+  <circle class="dg-glyph" cx="154" cy="96" r="4"/>
+  <text class="dg-small dg-small--bright" x="144" y="100" text-anchor="end">Message</text>
+  <text class="dg-mono" x="89" y="100" text-anchor="end">text</text>
+  <rect class="dg-plate" x="12" y="162" width="201" height="37" rx="4"/>
+  <rect class="dg-line" x="12" y="162" width="201" height="37" rx="4"/>
+  <text class="dg-title" x="22" y="185.5">Message Text</text>
+  <text class="dg-mono" x="138" y="185.5">Text Block</text>
+  <circle class="dg-glyph" cx="207" cy="180.5" r="4"/>
+  <rect class="dg-plate" x="242" y="12" width="146" height="111" rx="4"/>
+  <rect class="dg-line" x="242" y="12" width="146" height="111" rx="4"/>
+  <text class="dg-title" x="252" y="35">SetText (Text)</text>
+  <path class="dg-line dg-line--faint" d="M242 45 H388"/>
+  <path class="dg-glyph" d="M243 54 H249 L254 59 L249 64 H243 Z"/>
+  <circle class="dg-glyph" cx="248" cy="83" r="4"/>
+  <text class="dg-small dg-small--bright" x="258" y="87">Target</text>
+  <text class="dg-mono" x="306" y="87">Text Block</text>
+  <circle class="dg-glyph" cx="248" cy="107" r="4"/>
+  <text class="dg-small dg-small--bright" x="258" y="111">In Text</text>
+  <text class="dg-mono" x="312" y="111">text</text>
+  <path class="dg-glyph" d="M377 54 H383 L388 59 L383 64 H377 Z"/>
+  <rect class="dg-plate" x="452" y="12" width="174" height="111" rx="4"/>
+  <rect class="dg-line" x="452" y="12" width="174" height="111" rx="4"/>
+  <text class="dg-title" x="462" y="35">Set Render Opacity</text>
+  <path class="dg-line dg-line--faint" d="M452 45 H626"/>
+  <path class="dg-glyph" d="M453 54 H459 L464 59 L459 64 H453 Z"/>
+  <circle class="dg-ring" cx="458" cy="83" r="4"/>
+  <text class="dg-small dg-small--bright" x="468" y="87">Target</text>
+  <text class="dg-mono" x="516" y="87">Widget</text>
+  <rect class="dg-line dg-line--faint" x="564" y="74" width="38" height="18" rx="2"/>
+  <text class="dg-mono" x="570" y="87">self</text>
+  <circle class="dg-ring" cx="458" cy="107" r="4"/>
+  <text class="dg-small dg-small--bright" x="468" y="111">In Opacity</text>
+  <text class="dg-mono" x="538" y="111">float</text>
+  <rect class="dg-line dg-line--faint" x="579" y="98" width="31" height="18" rx="2"/>
+  <text class="dg-mono" x="585" y="111">1.0</text>
+  <path class="dg-glyph" d="M615 54 H621 L626 59 L621 64 H615 Z"/>
+  <rect class="dg-plate" x="242" y="212" width="175" height="100" rx="4"/>
+  <rect class="dg-line" x="242" y="212" width="175" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="252" y="232">Latent</text>
+  <text class="dg-title" x="252" y="248">Retriggerable Delay</text>
+  <path class="dg-line dg-line--faint" d="M242 258 H417"/>
+  <path class="dg-glyph" d="M243 267 H249 L254 272 L249 277 H243 Z"/>
+  <circle class="dg-ring" cx="248" cy="296" r="4"/>
+  <text class="dg-small dg-small--bright" x="258" y="300">Duration</text>
+  <text class="dg-mono" x="316" y="300">float</text>
+  <rect class="dg-line dg-line--faint" x="357" y="287" width="31" height="18" rx="2"/>
+  <text class="dg-mono" x="363" y="300">4.0</text>
+  <path class="dg-glyph" d="M406 267 H412 L417 272 L412 277 H406 Z"/>
+  <text class="dg-small dg-small--bright" x="401" y="276" text-anchor="end">Completed</text>
+  <rect class="dg-plate" x="472" y="212" width="174" height="111" rx="4"/>
+  <rect class="dg-line" x="472" y="212" width="174" height="111" rx="4"/>
+  <text class="dg-title" x="482" y="235">Set Render Opacity</text>
+  <path class="dg-line dg-line--faint" d="M472 245 H646"/>
+  <path class="dg-glyph" d="M473 254 H479 L484 259 L479 264 H473 Z"/>
+  <circle class="dg-ring" cx="478" cy="283" r="4"/>
+  <text class="dg-small dg-small--bright" x="488" y="287">Target</text>
+  <text class="dg-mono" x="536" y="287">Widget</text>
+  <rect class="dg-line dg-line--faint" x="584" y="274" width="38" height="18" rx="2"/>
+  <text class="dg-mono" x="590" y="287">self</text>
+  <circle class="dg-ring" cx="478" cy="307" r="4"/>
+  <text class="dg-small dg-small--bright" x="488" y="311">In Opacity</text>
+  <text class="dg-mono" x="558" y="311">float</text>
+  <rect class="dg-line dg-line--faint" x="599" y="298" width="31" height="18" rx="2"/>
+  <text class="dg-mono" x="605" y="311">0.0</text>
+  <path class="dg-line dg-line--bright" d="M635 254 H641 L646 259 L641 264 H635 Z"/>
+  <circle class="dg-badge" cx="156" cy="10" r="9"/>
+  <text class="dg-badge-text" x="156" y="14" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="224" cy="83" r="9"/>
+  <text class="dg-badge-text" x="224" y="87" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="434" cy="107" r="9"/>
+  <text class="dg-badge-text" x="434" y="111" text-anchor="middle">3</text>
+  <circle class="dg-badge" cx="224" cy="296" r="9"/>
+  <text class="dg-badge-text" x="224" y="300" text-anchor="middle">4</text>
+  <circle class="dg-badge" cx="454" cy="307" r="9"/>
+  <text class="dg-badge-text" x="454" y="311" text-anchor="middle">5</text>
+</svg>

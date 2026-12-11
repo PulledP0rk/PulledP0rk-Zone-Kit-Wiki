@@ -1,0 +1,54 @@
+<svg viewBox="0 0 800 258" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line dg-line--bright" d="M183 72 C367 72 367 59 551 59"/>
+  <path class="dg-line" d="M183 96 C367 96 367 83 551 83"/>
+  <path class="dg-line" d="M183 120 C222 120 212 202 251 202"/>
+  <path class="dg-line" d="M183 144 C222 144 212 226 251 226"/>
+  <path class="dg-line" d="M537 202 C576 202 512 107 551 107"/>
+  <rect class="dg-plate" x="12" y="12" width="170" height="148" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="170" height="148" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="32">Function input</text>
+  <text class="dg-title" x="22" y="48">Place Layer</text>
+  <path class="dg-line dg-line--faint" d="M12 58 H182"/>
+  <path class="dg-glyph" d="M171 67 H177 L182 72 L177 77 H171 Z"/>
+  <circle class="dg-glyph" cx="176" cy="96" r="4"/>
+  <text class="dg-small dg-small--bright" x="166" y="100" text-anchor="end">Layer</text>
+  <text class="dg-mono" x="124" y="100" text-anchor="end">Image Widget</text>
+  <circle class="dg-glyph" cx="176" cy="120" r="4"/>
+  <text class="dg-small dg-small--bright" x="166" y="124" text-anchor="end">Offset</text>
+  <text class="dg-mono" x="118" y="124" text-anchor="end">Vector2D</text>
+  <circle class="dg-glyph" cx="176" cy="144" r="4"/>
+  <text class="dg-small dg-small--bright" x="166" y="148" text-anchor="end">Scale</text>
+  <text class="dg-mono" x="126" y="148" text-anchor="end">float</text>
+  <rect class="dg-plate" x="252" y="142" width="284" height="100" rx="4"/>
+  <rect class="dg-line" x="252" y="142" width="284" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="262" y="162">Pure</text>
+  <text class="dg-title" x="262" y="178">Multiply</text>
+  <path class="dg-line dg-line--faint" d="M252 188 H536"/>
+  <circle class="dg-glyph" cx="258" cy="202" r="4"/>
+  <text class="dg-small dg-small--bright" x="268" y="206">A</text>
+  <text class="dg-mono" x="286" y="206">Vector2D</text>
+  <circle class="dg-glyph" cx="258" cy="226" r="4"/>
+  <text class="dg-small dg-small--bright" x="268" y="230">B</text>
+  <text class="dg-mono" x="286" y="230">float</text>
+  <circle class="dg-glyph" cx="530" cy="202" r="4"/>
+  <text class="dg-small dg-small--bright" x="520" y="206" text-anchor="end">Return Value</text>
+  <text class="dg-mono" x="438" y="206" text-anchor="end">Vector2D</text>
+  <rect class="dg-plate" x="552" y="12" width="203" height="111" rx="4"/>
+  <rect class="dg-line" x="552" y="12" width="203" height="111" rx="4"/>
+  <text class="dg-title" x="562" y="35">Set Render Translation</text>
+  <path class="dg-line dg-line--faint" d="M552 45 H755"/>
+  <path class="dg-glyph" d="M553 54 H559 L564 59 L559 64 H553 Z"/>
+  <circle class="dg-glyph" cx="558" cy="83" r="4"/>
+  <text class="dg-small dg-small--bright" x="568" y="87">Target</text>
+  <text class="dg-mono" x="616" y="87">Widget</text>
+  <circle class="dg-glyph" cx="558" cy="107" r="4"/>
+  <text class="dg-small dg-small--bright" x="568" y="111">Translation</text>
+  <text class="dg-mono" x="642" y="111">Vector2D</text>
+  <path class="dg-line dg-line--bright" d="M744 54 H750 L755 59 L750 64 H744 Z"/>
+  <circle class="dg-badge" cx="200" cy="120" r="9"/>
+  <text class="dg-badge-text" x="200" y="124" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="200" cy="144" r="9"/>
+  <text class="dg-badge-text" x="200" y="148" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="751" cy="10" r="9"/>
+  <text class="dg-badge-text" x="751" y="14" text-anchor="middle">3</text>
+</svg>

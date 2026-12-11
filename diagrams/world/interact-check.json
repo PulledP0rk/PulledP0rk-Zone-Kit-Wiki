@@ -1,0 +1,45 @@
+{
+  "out": "public/media/world/bp-interact-check.svg",
+  "nodes": [
+    { "id": "pc", "kind": "pure", "title": "Get Player Controller", "x": 95, "y": 0,
+      "in": [{ "id": "idx", "name": "Player Index", "type": "int", "value": "0" }],
+      "out": [{ "id": "rv", "name": "Return Value" }] },
+    { "id": "just", "kind": "pure", "title": "Was Input Key Just Pressed", "x": 380, "y": 0, "width": 238,
+      "in": [
+        { "id": "target", "name": "Target" },
+        { "id": "key", "name": "Key", "type": "Key" }
+      ],
+      "out": [{ "id": "rv", "name": "Return Value", "type": "bool" }] },
+    { "id": "tick", "kind": "event", "title": "Event Tick", "x": 0, "y": 150, "width": 150,
+      "out": [{ "id": "then", "exec": true }, { "id": "dt", "name": "Delta Seconds", "type": "float" }] },
+    { "id": "keys", "kind": "get", "title": "Keys", "x": 0, "y": 272,
+      "out": [{ "id": "rv", "type": "Key", "array": true }] },
+    { "id": "loop", "kind": "macro", "title": "For Each Loop", "x": 162, "y": 150, "width": 206,
+      "in": [{ "id": "in", "name": "Exec", "exec": true }, { "id": "arr", "name": "Array" }],
+      "out": [
+        { "id": "body", "name": "Loop Body", "exec": true },
+        { "id": "el", "name": "Array Element", "type": "Key" },
+        { "id": "i", "name": "Array Index", "type": "int" },
+        { "id": "done", "name": "Completed", "exec": true }
+      ] },
+    { "id": "br", "kind": "call", "title": "Branch", "x": 628, "y": 150, "width": 148,
+      "in": [{ "id": "in", "exec": true }, { "id": "cond", "name": "Condition" }],
+      "out": [{ "id": "t", "name": "True", "exec": true }, { "id": "f", "name": "False", "exec": true }] }
+  ],
+  "links": [
+    ["pc.rv", "just.target"],
+    ["loop.el", "just.key"],
+    ["just.rv", "br.cond"],
+    ["tick.then", "loop.in"],
+    ["keys.rv", "loop.arr"],
+    ["loop.body", "br.in"]
+  ],
+  "badges": [
+    { "n": 1, "at": "keys" },
+    { "n": 2, "at": "just.key" },
+    { "n": 3, "at": "br.t" }
+  ],
+  "labels": [
+    { "x": 628, "y": 262, "text": "True: call OnUsed" }
+  ]
+}

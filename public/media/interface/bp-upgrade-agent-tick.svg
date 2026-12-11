@@ -1,0 +1,78 @@
+<svg viewBox="0 0 800 469" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line dg-line--bright" d="M181 72 C366 72 366 59 551 59"/>
+  <path class="dg-line" d="M153 230.5 C192 230.5 132 252 171 252"/>
+  <path class="dg-line" d="M353 252 C392 252 322 252 361 252"/>
+  <path class="dg-line" d="M543 252 C582 252 512 83 551 83"/>
+  <path class="dg-line dg-line--bright" d="M776 59 C936.5 59 290.5 389 451 389"/>
+  <path class="dg-line" d="M776 107 C936.5 107 290.5 413 451 413"/>
+  <rect class="dg-plate" x="12" y="12" width="168" height="124" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="168" height="124" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="32">Event</text>
+  <text class="dg-title" x="22" y="48">Event Tick</text>
+  <path class="dg-line dg-line--faint" d="M12 58 H180"/>
+  <path class="dg-glyph" d="M169 67 H175 L180 72 L175 77 H169 Z"/>
+  <circle class="dg-ring" cx="174" cy="96" r="4"/>
+  <text class="dg-small dg-small--bright" x="164" y="100" text-anchor="end">My Geometry</text>
+  <text class="dg-mono" x="86" y="100" text-anchor="end">Geometry</text>
+  <circle class="dg-ring" cx="174" cy="120" r="4"/>
+  <text class="dg-small dg-small--bright" x="164" y="124" text-anchor="end">In Delta Time</text>
+  <text class="dg-mono" x="79" y="124" text-anchor="end">float</text>
+  <rect class="dg-plate" x="12" y="212" width="140" height="37" rx="4"/>
+  <rect class="dg-line" x="12" y="212" width="140" height="37" rx="4"/>
+  <text class="dg-title" x="22" y="235.5">Self</text>
+  <circle class="dg-glyph" cx="146" cy="230.5" r="4"/>
+  <rect class="dg-plate" x="172" y="192" width="180" height="76" rx="4"/>
+  <rect class="dg-line" x="172" y="192" width="180" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="182" y="212">Pure</text>
+  <text class="dg-title" x="182" y="228">Get Outer Object</text>
+  <path class="dg-line dg-line--faint" d="M172 238 H352"/>
+  <circle class="dg-glyph" cx="178" cy="252" r="4"/>
+  <text class="dg-small dg-small--bright" x="188" y="256">Object</text>
+  <circle class="dg-glyph" cx="346" cy="252" r="4"/>
+  <text class="dg-small dg-small--bright" x="336" y="256" text-anchor="end">Return Value</text>
+  <rect class="dg-plate" x="362" y="192" width="180" height="76" rx="4"/>
+  <rect class="dg-line" x="362" y="192" width="180" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="372" y="212">Pure</text>
+  <text class="dg-title" x="372" y="228">Get Outer Object</text>
+  <path class="dg-line dg-line--faint" d="M362 238 H542"/>
+  <circle class="dg-glyph" cx="368" cy="252" r="4"/>
+  <text class="dg-small dg-small--bright" x="378" y="256">Object</text>
+  <circle class="dg-glyph" cx="536" cy="252" r="4"/>
+  <text class="dg-small dg-small--bright" x="526" y="256" text-anchor="end">Return Value</text>
+  <rect class="dg-plate" x="552" y="12" width="223" height="111" rx="4"/>
+  <rect class="dg-line" x="552" y="12" width="223" height="111" rx="4"/>
+  <text class="dg-title" x="562" y="35">Cast To Widget</text>
+  <path class="dg-line dg-line--faint" d="M552 45 H775"/>
+  <path class="dg-glyph" d="M553 54 H559 L564 59 L559 64 H553 Z"/>
+  <circle class="dg-glyph" cx="558" cy="83" r="4"/>
+  <text class="dg-small dg-small--bright" x="568" y="87">Object</text>
+  <text class="dg-mono" x="616" y="87">Object</text>
+  <path class="dg-glyph" d="M764 54 H770 L775 59 L770 64 H764 Z"/>
+  <path class="dg-line dg-line--bright" d="M764 78 H770 L775 83 L770 88 H764 Z"/>
+  <text class="dg-small dg-small--bright" x="759" y="87" text-anchor="end">Cast Failed</text>
+  <circle class="dg-glyph" cx="769" cy="107" r="4"/>
+  <text class="dg-small dg-small--bright" x="759" y="111" text-anchor="end">As Widget</text>
+  <text class="dg-mono" x="696" y="111" text-anchor="end">Widget</text>
+  <rect class="dg-plate" x="452" y="342" width="336" height="111" rx="4"/>
+  <rect class="dg-line" x="452" y="342" width="336" height="111" rx="4"/>
+  <text class="dg-title" x="462" y="365">Set Visibility</text>
+  <path class="dg-line dg-line--faint" d="M452 375 H788"/>
+  <path class="dg-glyph" d="M453 384 H459 L464 389 L459 394 H453 Z"/>
+  <circle class="dg-glyph" cx="458" cy="413" r="4"/>
+  <text class="dg-small dg-small--bright" x="468" y="417">Target</text>
+  <text class="dg-mono" x="516" y="417">Widget</text>
+  <circle class="dg-ring" cx="458" cy="437" r="4"/>
+  <text class="dg-small dg-small--bright" x="468" y="441">In Visibility</text>
+  <text class="dg-mono" x="545" y="441">enum</text>
+  <rect class="dg-line dg-line--faint" x="582" y="428" width="190" height="18" rx="2"/>
+  <text class="dg-mono" x="588" y="441">Not Hit-Testable (Self Only)</text>
+  <path class="dg-line dg-line--bright" d="M777 384 H783 L788 389 L783 394 H777 Z"/>
+  <circle class="dg-badge" cx="348" cy="190" r="9"/>
+  <text class="dg-badge-text" x="348" y="194" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="538" cy="190" r="9"/>
+  <text class="dg-badge-text" x="538" y="194" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="771" cy="10" r="9"/>
+  <text class="dg-badge-text" x="771" y="14" text-anchor="middle">3</text>
+  <circle class="dg-badge" cx="434" cy="437" r="9"/>
+  <text class="dg-badge-text" x="434" y="441" text-anchor="middle">4</text>
+</svg>

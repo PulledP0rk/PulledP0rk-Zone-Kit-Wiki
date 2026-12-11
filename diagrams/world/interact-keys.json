@@ -1,0 +1,144 @@
+{
+ "out": "public/media/world/bp-interact-keys.svg",
+ "nodes": [
+  {
+   "id": "pc",
+   "kind": "pure",
+   "title": "Get Player Controller",
+   "x": 0,
+   "y": 0,
+   "in": [
+    {
+     "id": "idx",
+     "name": "Player Index",
+     "type": "int",
+     "value": "0"
+    }
+   ],
+   "out": [
+    {
+     "id": "rv",
+     "name": "Return Value"
+    }
+   ]
+  },
+  {
+   "id": "sub",
+   "kind": "pure",
+   "title": "Get EnhancedInputLocalPlayerSubsystem",
+   "x": 290,
+   "y": 0,
+   "in": [
+    {
+     "id": "pc",
+     "name": "Player Controller",
+     "type": "Player Controller"
+    }
+   ],
+   "out": [
+    {
+     "id": "rv",
+     "name": "Return Value"
+    }
+   ]
+  },
+  {
+   "id": "query",
+   "kind": "pure",
+   "title": "Query Keys Mapped To Action",
+   "x": 370,
+   "y": 150,
+   "in": [
+    {
+     "id": "target",
+     "name": "Target"
+    },
+    {
+     "id": "action",
+     "name": "Action",
+     "type": "Input Action",
+     "value": "IA_Interact"
+    }
+   ],
+   "out": [
+    {
+     "id": "rv",
+     "name": "Return Value",
+     "type": "Key",
+     "array": true
+    }
+   ]
+  },
+  {
+   "id": "begin",
+   "kind": "event",
+   "title": "Event BeginPlay",
+   "x": 0,
+   "y": 300,
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    }
+   ]
+  },
+  {
+   "id": "setk",
+   "kind": "set",
+   "title": "Keys",
+   "x": 636,
+   "y": 300,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    },
+    {
+     "id": "keys",
+     "name": "Keys",
+     "type": "Key",
+     "array": true
+    }
+   ],
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    }
+   ],
+   "width": 132
+  }
+ ],
+ "links": [
+  [
+   "pc.rv",
+   "sub.pc"
+  ],
+  [
+   "sub.rv",
+   "query.target"
+  ],
+  [
+   "query.rv",
+   "setk.keys"
+  ],
+  [
+   "begin.then",
+   "setk.in"
+  ]
+ ],
+ "badges": [
+  {
+   "n": 1,
+   "at": "sub"
+  },
+  {
+   "n": 2,
+   "at": "query.action"
+  },
+  {
+   "n": 3,
+   "at": "setk.keys"
+  }
+ ]
+}

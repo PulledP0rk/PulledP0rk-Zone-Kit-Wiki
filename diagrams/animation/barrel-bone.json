@@ -1,0 +1,157 @@
+{
+ "out": "public/media/animation/bp-barrel-bone.svg",
+ "nodes": [
+  {
+   "id": "ltc",
+   "kind": "call",
+   "title": "Local To Component",
+   "x": 0,
+   "y": 20,
+   "in": [
+    {
+     "id": "i"
+    }
+   ],
+   "out": [
+    {
+     "id": "o",
+     "type": "component pose"
+    }
+   ]
+  },
+  {
+   "id": "off",
+   "kind": "get",
+   "title": "Muzzle Offset",
+   "width": 136,
+   "x": 40,
+   "y": 150,
+   "out": [
+    {
+     "id": "v"
+    }
+   ]
+  },
+  {
+   "id": "tmb",
+   "kind": "call",
+   "title": "Transform (Modify) Bone",
+   "subtitle": "jnt_mymod_muzzle",
+   "x": 196,
+   "y": 0,
+   "in": [
+    {
+     "id": "cp",
+     "name": "Component Pose"
+    },
+    {
+     "id": "t",
+     "name": "Translation",
+     "type": "Vector"
+    },
+    {
+     "id": "r",
+     "name": "Rotation",
+     "type": "Rotator",
+     "value": "0, 0, 0"
+    },
+    {
+     "id": "s",
+     "name": "Scale",
+     "type": "Vector",
+     "value": "1, 1, 1"
+    },
+    {
+     "id": "a",
+     "name": "Alpha",
+     "type": "float",
+     "value": "1.0"
+    }
+   ],
+   "out": [
+    {
+     "id": "o"
+    }
+   ]
+  },
+  {
+   "id": "ctl",
+   "kind": "call",
+   "title": "Component To Local",
+   "x": 428,
+   "y": 20,
+   "in": [
+    {
+     "id": "i"
+    }
+   ],
+   "out": [
+    {
+     "id": "o",
+     "type": "local pose"
+    }
+   ]
+  },
+  {
+   "id": "out",
+   "kind": "call",
+   "title": "Output Pose",
+   "x": 618,
+   "y": 20,
+   "in": [
+    {
+     "id": "r",
+     "name": "Result"
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "ltc.o",
+   "tmb.cp"
+  ],
+  [
+   "off.v",
+   "tmb.t"
+  ],
+  [
+   "tmb.o",
+   "ctl.i"
+  ],
+  [
+   "ctl.o",
+   "out.r"
+  ]
+ ],
+ "badges": [
+  {
+   "n": 1,
+   "at": "ltc"
+  },
+  {
+   "n": 2,
+   "at": "tmb"
+  },
+  {
+   "n": 3,
+   "at": "off"
+  },
+  {
+   "n": 4,
+   "at": "out"
+  }
+ ],
+ "labels": [
+  {
+   "x": 196,
+   "y": 196,
+   "text": "In the node's Details: Translation Mode Add to Existing,"
+  },
+  {
+   "x": 196,
+   "y": 212,
+   "text": "Translation Space Parent Bone Space, Rotation and Scale Mode Ignore."
+  }
+ ]
+}

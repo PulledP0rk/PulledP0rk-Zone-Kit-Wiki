@@ -1,0 +1,21 @@
+{
+  "out": "public/media/animation/bp-fp-anim-sync.svg",
+  "nodes": [
+    { "id": "wa", "kind": "get", "title": "Weapon Anim", "width": 130, "x": 0, "y": 40, "out": [{ "id": "v" }] },
+    { "id": "wm", "kind": "get", "title": "Weapon Montage", "width": 150, "x": 0, "y": 90, "out": [{ "id": "v" }] },
+    { "id": "aa", "kind": "get", "title": "Arms Anim", "width": 120, "x": 0, "y": 140, "out": [{ "id": "v" }] },
+    { "id": "am", "kind": "get", "title": "Arms Montage", "width": 136, "x": 0, "y": 190, "out": [{ "id": "v" }] },
+    { "id": "sync", "kind": "call", "title": "Montage Sync Follow", "subtitle": "Anim Instance", "x": 200, "y": 0,
+      "in": [{ "id": "in", "exec": true }, { "id": "t", "name": "Target" }, { "id": "f", "name": "Montage Follower" },
+             { "id": "o", "name": "Other Anim Instance" }, { "id": "l", "name": "Montage Leader" }],
+      "out": [{ "id": "then", "exec": true }] },
+    { "id": "set", "kind": "set", "title": "Playing", "width": 150, "x": 420, "y": 0,
+      "in": [{ "id": "in", "exec": true }, { "id": "v", "name": "Playing", "value": "true" }],
+      "out": [{ "id": "then", "exec": true }] }
+  ],
+  "links": [
+    ["wa.v", "sync.t"], ["wm.v", "sync.f"], ["aa.v", "sync.o"], ["am.v", "sync.l"], ["sync.then", "set.in"]
+  ],
+  "badges": [{ "n": 1, "at": "sync" }, { "n": 2, "at": "set" }],
+  "labels": [{ "x": 200, "y": 190, "text": "Exec comes from the second Montage Play." }]
+}

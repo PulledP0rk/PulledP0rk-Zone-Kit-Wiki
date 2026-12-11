@@ -1,0 +1,33 @@
+<svg viewBox="0 0 800 176" xmlns="http://www.w3.org/2000/svg">
+  <text class="dg-eyebrow" x="10" y="20">From a Blueprint to the thing it changes</text>
+
+  <path class="dg-line" d="M100 60 H700"/>
+  <path class="dg-line dg-line--bright" d="M197 55 l5 5 -5 5"/>
+  <path class="dg-line dg-line--bright" d="M397 55 l5 5 -5 5"/>
+  <path class="dg-line dg-line--bright" d="M597 55 l5 5 -5 5"/>
+
+  <circle class="dg-ring" cx="100" cy="60" r="5.5"/>
+  <circle class="dg-ring" cx="300" cy="60" r="5.5"/>
+  <circle class="dg-ring" cx="500" cy="60" r="5.5"/>
+  <circle class="dg-disc" cx="700" cy="60" r="5.5"/>
+
+  <text class="dg-mono" x="100" y="88" text-anchor="middle">01</text>
+  <text class="dg-title" x="100" y="110" text-anchor="middle">Your Blueprint</text>
+  <text class="dg-body" x="100" y="130" text-anchor="middle">runs one console line</text>
+  <text class="dg-mono" x="100" y="148" text-anchor="middle">XStartQuestNodeBySID</text>
+
+  <text class="dg-mono" x="300" y="88" text-anchor="middle">02</text>
+  <text class="dg-title" x="300" y="110" text-anchor="middle">The game</text>
+  <text class="dg-body" x="300" y="130" text-anchor="middle">looks the node up</text>
+  <text class="dg-body" x="300" y="148" text-anchor="middle">by its SID</text>
+
+  <text class="dg-mono" x="500" y="88" text-anchor="middle">03</text>
+  <text class="dg-title" x="500" y="110" text-anchor="middle">Your quest node</text>
+  <text class="dg-body" x="500" y="130" text-anchor="middle">config data in your mod</text>
+  <text class="dg-mono" x="500" y="148" text-anchor="middle">NodeType = ItemAdd</text>
+
+  <text class="dg-mono" x="700" y="88" text-anchor="middle">04</text>
+  <text class="dg-title" x="700" y="110" text-anchor="middle">Its target</text>
+  <text class="dg-body" x="700" y="130" text-anchor="middle">named by TargetQuestGuid:</text>
+  <text class="dg-body" x="700" y="148" text-anchor="middle">a container, or the player</text>
+</svg>

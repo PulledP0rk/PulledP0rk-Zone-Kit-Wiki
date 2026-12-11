@@ -1,0 +1,20 @@
+{
+  "out": "public/media/packaging/bp-guide-log-build-stamp.svg",
+  "nodes": [
+    { "id": "ev", "kind": "event", "title": "Event Construct", "x": 0, "y": 0,
+      "out": [{ "id": "then", "exec": true }] },
+    { "id": "ps", "kind": "call", "title": "Print String", "subtitle": "Kismet System Library", "x": 240, "y": 0,
+      "in": [
+        { "id": "in", "exec": true },
+        { "id": "s", "name": "In String", "type": "string", "value": "[MyMod] agent up (build 7)" },
+        { "id": "scr", "name": "Print to Screen", "type": "bool", "value": "false" },
+        { "id": "log", "name": "Print to Log", "type": "bool", "value": "true" },
+        { "id": "col", "name": "Text Color", "type": "Linear Color" },
+        { "id": "dur", "name": "Duration", "type": "float", "value": "2.0" },
+        { "id": "key", "name": "Key", "type": "name", "value": "None" }
+      ],
+      "out": [{ "id": "then", "exec": true }] }
+  ],
+  "links": [["ev.then", "ps.in"]],
+  "badges": [{ "n": 1, "at": "ps.s" }, { "n": 2, "at": "ps.scr" }, { "n": 3, "at": "ps.log" }]
+}

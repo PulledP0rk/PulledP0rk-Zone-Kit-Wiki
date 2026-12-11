@@ -1,0 +1,48 @@
+<svg viewBox="0 0 800 352" xmlns="http://www.w3.org/2000/svg">
+  <!-- 1: the host -->
+  <rect class="dg-line dg-plate" x="220.5" y="20.5" width="360" height="124" rx="4"/>
+  <text class="dg-eyebrow" x="234" y="45">The host actor</text>
+  <text class="dg-mono" x="234" y="69">BP_MyMod_Host</text>
+  <text class="dg-small" x="234" y="93">spawned once per world; its event graph keeps the order:</text>
+  <text class="dg-small" x="234" y="109">BeginPlay, Tick, input events, then each feature's turn</text>
+  <rect class="dg-line dg-line--dash" x="234.5" y="118.5" width="332" height="18" rx="2"/>
+  <text class="dg-small dg-small--bright" x="244" y="131">shared state: Pawn, Held Item, Aiming</text>
+  <circle class="dg-badge" cx="576.5" cy="18.5" r="9"/>
+  <text class="dg-badge-text" x="576.5" y="22.5" text-anchor="middle">1</text>
+
+  <!-- the host calls each component's functions -->
+  <path class="dg-line dg-line--bright" d="M400.5 144.5 V172.5 M120.5 172.5 H680.5 M120.5 172.5 V194 M400.5 172.5 V194 M680.5 172.5 V194"/>
+  <path class="dg-arrow" d="M120.5 201 l-4 -7 h8 z"/>
+  <path class="dg-arrow" d="M400.5 201 l-4 -7 h8 z"/>
+  <path class="dg-arrow" d="M680.5 201 l-4 -7 h8 z"/>
+  <text class="dg-small" x="412" y="164">calls their functions</text>
+
+  <!-- 2: the components -->
+  <rect class="dg-line dg-plate" x="1.5" y="202.5" width="238" height="96" rx="4"/>
+  <text class="dg-eyebrow" x="14" y="227">Component</text>
+  <text class="dg-mono" x="14" y="251">BPC_MyMod_Scan</text>
+  <text class="dg-small" x="14" y="275">finds what the player holds,</text>
+  <text class="dg-small" x="14" y="291">writes it to the host</text>
+  <circle class="dg-badge" cx="235.5" cy="200.5" r="9"/>
+  <text class="dg-badge-text" x="235.5" y="204.5" text-anchor="middle">2</text>
+
+  <rect class="dg-line dg-plate" x="281.5" y="202.5" width="238" height="96" rx="4"/>
+  <text class="dg-eyebrow" x="294" y="227">Component</text>
+  <text class="dg-mono" x="294" y="251">BPC_MyMod_Inspect</text>
+  <text class="dg-small" x="294" y="275">plays the inspect animation,</text>
+  <text class="dg-small" x="294" y="291">reads the host's state</text>
+
+  <rect class="dg-line dg-plate" x="561.5" y="202.5" width="237" height="96" rx="4"/>
+  <text class="dg-eyebrow" x="574" y="227">Component</text>
+  <text class="dg-mono" x="574" y="251">BPC_MyMod_Zoom</text>
+  <text class="dg-small" x="574" y="275">changes the zoom,</text>
+  <text class="dg-small" x="574" y="291">reads the host's state</text>
+
+  <!-- 3: no calls between components -->
+  <path class="dg-line dg-line--dash" d="M243 250.5 H278 M523 250.5 H558"/>
+  <path class="dg-line dg-line--bright" d="M255.5 245 l11 11 M266.5 245 l-11 11 M535.5 245 l11 11 M546.5 245 l-11 11"/>
+  <text class="dg-small" x="400.5" y="326" text-anchor="middle">Components never call each other: each one reads and writes the host's shared state</text>
+  <text class="dg-small" x="400.5" y="342" text-anchor="middle">through a Host variable, and the host decides when each one runs.</text>
+  <circle class="dg-badge" cx="261" cy="226.5" r="9"/>
+  <text class="dg-badge-text" x="261" y="230.5" text-anchor="middle">3</text>
+</svg>

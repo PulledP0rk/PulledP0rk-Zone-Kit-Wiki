@@ -1,0 +1,87 @@
+<svg viewBox="0 0 800 324" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line dg-line--bright" d="M190 72 C305.5 72 305.5 72 421 72"/>
+  <path class="dg-line" d="M77 148.5 C116 148.5 44 172 83 172"/>
+  <path class="dg-line" d="M225 172 C264 172 194 172 233 172"/>
+  <path class="dg-line" d="M415 172 C454 172 382 96 421 96"/>
+  <path class="dg-line dg-line--bright" d="M563 72 C602 72 578 72 617 72"/>
+  <path class="dg-line" d="M77 268.5 C116 268.5 44 292 83 292"/>
+  <path class="dg-line" d="M417 292 C456 292 384 292 423 292"/>
+  <path class="dg-line" d="M605 292 C644 292 578 96 617 96"/>
+  <rect class="dg-plate" x="12" y="12" width="177" height="76" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="177" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="32">Function input</text>
+  <text class="dg-title" x="22" y="48">Find Anim Instances</text>
+  <path class="dg-line dg-line--faint" d="M12 58 H189"/>
+  <path class="dg-glyph" d="M178 67 H184 L189 72 L184 77 H178 Z"/>
+  <rect class="dg-plate" x="12" y="130" width="64" height="37" rx="4"/>
+  <rect class="dg-line" x="12" y="130" width="64" height="37" rx="4"/>
+  <text class="dg-title" x="22" y="153.5">Pawn</text>
+  <circle class="dg-glyph" cx="70" cy="148.5" r="4"/>
+  <rect class="dg-plate" x="84" y="112" width="140" height="76" rx="4"/>
+  <rect class="dg-line" x="84" y="112" width="140" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="94" y="132">Get</text>
+  <text class="dg-title" x="94" y="148">Mesh</text>
+  <path class="dg-line dg-line--faint" d="M84 158 H224"/>
+  <circle class="dg-glyph" cx="90" cy="172" r="4"/>
+  <text class="dg-small dg-small--bright" x="100" y="176">Target</text>
+  <circle class="dg-glyph" cx="218" cy="172" r="4"/>
+  <text class="dg-small dg-small--bright" x="208" y="176" text-anchor="end">Mesh</text>
+  <rect class="dg-plate" x="234" y="112" width="180" height="76" rx="4"/>
+  <rect class="dg-line" x="234" y="112" width="180" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="244" y="132">Pure</text>
+  <text class="dg-title" x="244" y="148">Get Anim Instance</text>
+  <path class="dg-line dg-line--faint" d="M234 158 H414"/>
+  <circle class="dg-glyph" cx="240" cy="172" r="4"/>
+  <text class="dg-small dg-small--bright" x="250" y="176">Target</text>
+  <circle class="dg-glyph" cx="408" cy="172" r="4"/>
+  <text class="dg-small dg-small--bright" x="398" y="176" text-anchor="end">Return Value</text>
+  <rect class="dg-plate" x="422" y="12" width="140" height="100" rx="4"/>
+  <rect class="dg-line" x="422" y="12" width="140" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="432" y="32">Set</text>
+  <text class="dg-title" x="432" y="48">Arms Anim</text>
+  <path class="dg-line dg-line--faint" d="M422 58 H562"/>
+  <path class="dg-glyph" d="M423 67 H429 L434 72 L429 77 H423 Z"/>
+  <circle class="dg-glyph" cx="428" cy="96" r="4"/>
+  <text class="dg-small dg-small--bright" x="438" y="100">Arms Anim</text>
+  <path class="dg-glyph" d="M551 67 H557 L562 72 L557 77 H551 Z"/>
+  <rect class="dg-plate" x="12" y="250" width="64" height="37" rx="4"/>
+  <rect class="dg-line" x="12" y="250" width="64" height="37" rx="4"/>
+  <text class="dg-title" x="22" y="273.5">Pawn</text>
+  <circle class="dg-glyph" cx="70" cy="268.5" r="4"/>
+  <rect class="dg-plate" x="84" y="232" width="332" height="76" rx="4"/>
+  <rect class="dg-line" x="84" y="232" width="332" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="94" y="252">Pure</text>
+  <text class="dg-title" x="94" y="268">Get Weapon In Hands Mesh Component</text>
+  <path class="dg-line dg-line--faint" d="M84 278 H416"/>
+  <circle class="dg-glyph" cx="90" cy="292" r="4"/>
+  <text class="dg-small dg-small--bright" x="100" y="296">Target</text>
+  <circle class="dg-glyph" cx="410" cy="292" r="4"/>
+  <text class="dg-small dg-small--bright" x="400" y="296" text-anchor="end">Return Value</text>
+  <text class="dg-mono" x="318" y="296" text-anchor="end">Skeletal Mesh Component</text>
+  <rect class="dg-plate" x="424" y="232" width="180" height="76" rx="4"/>
+  <rect class="dg-line" x="424" y="232" width="180" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="434" y="252">Pure</text>
+  <text class="dg-title" x="434" y="268">Get Anim Instance</text>
+  <path class="dg-line dg-line--faint" d="M424 278 H604"/>
+  <circle class="dg-glyph" cx="430" cy="292" r="4"/>
+  <text class="dg-small dg-small--bright" x="440" y="296">Target</text>
+  <circle class="dg-glyph" cx="598" cy="292" r="4"/>
+  <text class="dg-small dg-small--bright" x="588" y="296" text-anchor="end">Return Value</text>
+  <rect class="dg-plate" x="618" y="12" width="140" height="100" rx="4"/>
+  <rect class="dg-line" x="618" y="12" width="140" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="628" y="32">Set</text>
+  <text class="dg-title" x="628" y="48">Weapon Anim</text>
+  <path class="dg-line dg-line--faint" d="M618 58 H758"/>
+  <path class="dg-glyph" d="M619 67 H625 L630 72 L625 77 H619 Z"/>
+  <circle class="dg-glyph" cx="624" cy="96" r="4"/>
+  <text class="dg-small dg-small--bright" x="634" y="100">Weapon Anim</text>
+  <path class="dg-line dg-line--bright" d="M747 67 H753 L758 72 L753 77 H747 Z"/>
+  <circle class="dg-badge" cx="220" cy="110" r="9"/>
+  <text class="dg-badge-text" x="220" y="114" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="558" cy="10" r="9"/>
+  <text class="dg-badge-text" x="558" y="14" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="412" cy="230" r="9"/>
+  <text class="dg-badge-text" x="412" y="234" text-anchor="middle">3</text>
+  <circle class="dg-badge" cx="754" cy="10" r="9"/>
+  <text class="dg-badge-text" x="754" y="14" text-anchor="middle">4</text>
+</svg>

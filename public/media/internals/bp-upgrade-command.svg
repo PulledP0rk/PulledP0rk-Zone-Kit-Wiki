@@ -1,0 +1,43 @@
+<svg viewBox="0 0 800 238" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line dg-line--bright" d="M161 72 C286 72 286 73 411 73"/>
+  <path class="dg-line" d="M401 206 C440 206 372 145 411 145"/>
+  <rect class="dg-plate" x="12" y="12" width="148" height="76" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="148" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="32">Custom event</text>
+  <text class="dg-title" x="22" y="48">FitLongBarrel</text>
+  <path class="dg-line dg-line--faint" d="M12 58 H160"/>
+  <path class="dg-glyph" d="M149 67 H155 L160 72 L155 77 H149 Z"/>
+  <rect class="dg-plate" x="12" y="132" width="388" height="90" rx="4"/>
+  <rect class="dg-line" x="12" y="132" width="388" height="90" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="152">Pure</text>
+  <text class="dg-title" x="22" y="168">Get Player Controller</text>
+  <text class="dg-small" x="22" y="182">Gameplay Statics</text>
+  <path class="dg-line dg-line--faint" d="M12 192 H400"/>
+  <circle class="dg-ring" cx="18" cy="206" r="4"/>
+  <text class="dg-small dg-small--bright" x="28" y="210">Player Index</text>
+  <text class="dg-mono" x="110" y="210">int</text>
+  <rect class="dg-line dg-line--faint" x="137" y="197" width="20" height="18" rx="2"/>
+  <text class="dg-mono" x="143" y="210">0</text>
+  <circle class="dg-glyph" cx="394" cy="206" r="4"/>
+  <text class="dg-small dg-small--bright" x="384" y="210" text-anchor="end">Return Value</text>
+  <text class="dg-mono" x="302" y="210" text-anchor="end">Player Controller</text>
+  <rect class="dg-plate" x="412" y="12" width="343" height="149" rx="4"/>
+  <rect class="dg-line" x="412" y="12" width="343" height="149" rx="4"/>
+  <text class="dg-title" x="422" y="35">Execute Console Command</text>
+  <text class="dg-small" x="422" y="49">Kismet System Library</text>
+  <path class="dg-line dg-line--faint" d="M412 59 H755"/>
+  <path class="dg-glyph" d="M413 68 H419 L424 73 L419 78 H413 Z"/>
+  <circle class="dg-ring" cx="418" cy="97" r="4"/>
+  <text class="dg-small dg-small--bright" x="428" y="101">Command</text>
+  <text class="dg-mono" x="483" y="101">string</text>
+  <rect class="dg-line dg-line--faint" x="428" y="112" width="311" height="18" rx="2"/>
+  <text class="dg-mono" x="434" y="125">XApplyUpgradeBySID GunMyRifle_ST MyRifle_Long</text>
+  <circle class="dg-glyph" cx="418" cy="145" r="4"/>
+  <text class="dg-small dg-small--bright" x="428" y="149">Specific Player</text>
+  <text class="dg-mono" x="523" y="149">Player Controller</text>
+  <path class="dg-line dg-line--bright" d="M744 68 H750 L755 73 L750 78 H744 Z"/>
+  <circle class="dg-badge" cx="394" cy="97" r="9"/>
+  <text class="dg-badge-text" x="394" y="101" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="394" cy="145" r="9"/>
+  <text class="dg-badge-text" x="394" y="149" text-anchor="middle">2</text>
+</svg>

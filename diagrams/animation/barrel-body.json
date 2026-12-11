@@ -1,0 +1,162 @@
+{
+ "out": "public/media/animation/bp-barrel-body.svg",
+ "nodes": [
+  {
+   "id": "cast",
+   "kind": "call",
+   "title": "Cast To StaticMeshComponent",
+   "x": 0,
+   "y": 0,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    },
+    {
+     "id": "obj",
+     "name": "Object"
+    }
+   ],
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    },
+    {
+     "id": "fail",
+     "exec": true,
+     "name": "Cast Failed"
+    },
+    {
+     "id": "as",
+     "name": "As Static Mesh Component"
+    }
+   ]
+  },
+  {
+   "id": "fn",
+   "kind": "pure",
+   "title": "Find Barrel Offset",
+   "x": 270,
+   "y": 120,
+   "in": [
+    {
+     "id": "p",
+     "name": "Part"
+    }
+   ],
+   "out": [
+    {
+     "id": "found",
+     "name": "Found",
+     "type": "bool"
+    },
+    {
+     "id": "off",
+     "name": "Offset",
+     "type": "Vector"
+    }
+   ]
+  },
+  {
+   "id": "br",
+   "kind": "call",
+   "title": "Branch",
+   "x": 470,
+   "y": 0,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    },
+    {
+     "id": "c",
+     "name": "Condition"
+    }
+   ],
+   "out": [
+    {
+     "id": "t",
+     "exec": true,
+     "name": "True"
+    },
+    {
+     "id": "f",
+     "exec": true,
+     "name": "False"
+    }
+   ]
+  },
+  {
+   "id": "set",
+   "kind": "set",
+   "title": "Muzzle Offset",
+   "x": 630,
+   "y": 0,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    },
+    {
+     "id": "v",
+     "name": "Muzzle Offset"
+    }
+   ],
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "cast.then",
+   "br.in"
+  ],
+  [
+   "cast.as",
+   "fn.p"
+  ],
+  [
+   "fn.found",
+   "br.c"
+  ],
+  [
+   "br.t",
+   "set.in"
+  ],
+  [
+   "fn.off",
+   "set.v"
+  ]
+ ],
+ "badges": [
+  {
+   "n": 1,
+   "at": "cast"
+  },
+  {
+   "n": 2,
+   "at": "fn"
+  },
+  {
+   "n": 3,
+   "at": "set"
+  }
+ ],
+ "labels": [
+  {
+   "x": 0,
+   "y": 136,
+   "text": "Exec from Loop Body,"
+  },
+  {
+   "x": 0,
+   "y": 152,
+   "text": "Object from Array Element."
+  }
+ ]
+}

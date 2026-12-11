@@ -1,0 +1,66 @@
+<svg viewBox="0 0 800 278" xmlns="http://www.w3.org/2000/svg">
+  <!-- 1: the game's HUD -->
+  <rect class="dg-line dg-plate" x="1.5" y="24.5" width="168" height="120" rx="4"/>
+  <text class="dg-eyebrow" x="13" y="49">The game</text>
+  <text class="dg-mono" x="13" y="73">W_GameHUD</text>
+  <text class="dg-small" x="13" y="97">built for every game,</text>
+  <text class="dg-small" x="13" y="113">holds the HUD's widgets</text>
+  <circle class="dg-badge" cx="165.5" cy="22.5" r="9"/>
+  <text class="dg-badge-text" x="165.5" y="26.5" text-anchor="middle">1</text>
+
+  <!-- 2: your copy of a HUD widget -->
+  <rect class="dg-line dg-plate" x="211.5" y="24.5" width="168" height="120" rx="4"/>
+  <text class="dg-eyebrow" x="223" y="49">Your copy</text>
+  <text class="dg-mono" x="223" y="73">W_SystemNotification</text>
+  <text class="dg-small" x="223" y="97">same path, in your mod;</text>
+  <text class="dg-small" x="223" y="113">its property list</text>
+  <text class="dg-small" x="223" y="129">unchanged</text>
+  <circle class="dg-badge" cx="375.5" cy="22.5" r="9"/>
+  <text class="dg-badge-text" x="375.5" y="26.5" text-anchor="middle">2</text>
+
+  <!-- 3: your agent widget inside the copy -->
+  <rect class="dg-line dg-plate" x="421.5" y="24.5" width="168" height="120" rx="4"/>
+  <text class="dg-eyebrow" x="433" y="49">Your widget</text>
+  <text class="dg-mono" x="433" y="73">W_MyMod_Agent</text>
+  <text class="dg-small" x="433" y="97">inside the copy,</text>
+  <text class="dg-small" x="433" y="113">not a variable;</text>
+  <text class="dg-small" x="433" y="129">spawns the host once</text>
+  <circle class="dg-badge" cx="585.5" cy="22.5" r="9"/>
+  <text class="dg-badge-text" x="585.5" y="26.5" text-anchor="middle">3</text>
+
+  <!-- 4: your host actor -->
+  <rect class="dg-line dg-plate" x="631.5" y="24.5" width="167" height="120" rx="4"/>
+  <text class="dg-eyebrow" x="643" y="49">Your actor</text>
+  <text class="dg-mono" x="643" y="73">BP_MyMod_Host</text>
+  <text class="dg-small" x="643" y="97">one per world:</text>
+  <text class="dg-small" x="643" y="113">input, timers and</text>
+  <text class="dg-small" x="643" y="129">shared state</text>
+  <circle class="dg-badge" cx="785.5" cy="22.5" r="9"/>
+  <text class="dg-badge-text" x="785.5" y="26.5" text-anchor="middle">4</text>
+
+  <!-- the links between them -->
+  <path class="dg-line dg-line--bright" d="M173 84.5 H202"/>
+  <path class="dg-arrow" d="M209 84.5 l-7 -4 v8 z"/>
+  <text class="dg-small" x="190.5" y="104" text-anchor="middle">holds</text>
+  <path class="dg-line dg-line--bright" d="M383 84.5 H412"/>
+  <path class="dg-arrow" d="M419 84.5 l-7 -4 v8 z"/>
+  <text class="dg-small" x="400.5" y="104" text-anchor="middle">holds</text>
+  <path class="dg-line dg-line--bright" d="M593 84.5 H622"/>
+  <path class="dg-arrow" d="M629 84.5 l-7 -4 v8 z"/>
+  <text class="dg-small" x="610.5" y="104" text-anchor="middle">spawns</text>
+
+  <!-- the host's components -->
+  <path class="dg-line" d="M645.5 144.5 V230.5 M645.5 183.5 H655 M645.5 230.5 H655"/>
+  <rect class="dg-line" x="655.5" y="168.5" width="143" height="30" rx="4"/>
+  <text class="dg-mono" x="665" y="188">BPC_MyMod_Inspect</text>
+  <rect class="dg-line" x="655.5" y="215.5" width="143" height="30" rx="4"/>
+  <text class="dg-mono" x="665" y="235">BPC_MyMod_Scan</text>
+  <text class="dg-small" x="727" y="266" text-anchor="middle">one component per feature</text>
+
+  <!-- the one rule for the copy -->
+  <path class="dg-line dg-line--faint" d="M211.5 162 v6.5 H589.5 v-6.5"/>
+  <text class="dg-eyebrow" x="400.5" y="192" text-anchor="middle">Rule for the copy</text>
+  <text class="dg-small" x="400.5" y="212" text-anchor="middle">no new variables, no event graph where the game had none,</text>
+  <text class="dg-small" x="400.5" y="228" text-anchor="middle">and the agent widget not "Is Variable". The packaged game</text>
+  <text class="dg-small" x="400.5" y="244" text-anchor="middle">reads the copy by position: change its list and it crashes.</text>
+</svg>

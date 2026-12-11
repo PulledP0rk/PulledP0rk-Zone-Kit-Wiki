@@ -1,0 +1,76 @@
+<svg viewBox="0 0 800 262" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line dg-line--bright" d="M166 72 C205 72 142 59 181 59"/>
+  <path class="dg-line" d="M153 140.5 C192 140.5 142 83 181 83"/>
+  <path class="dg-line dg-line--bright" d="M334 59 C405.5 59 405.5 59 477 59"/>
+  <path class="dg-line" d="M303 160.5 C342 160.5 290 206 329 206"/>
+  <path class="dg-line" d="M319 210.5 C358 210.5 290 230 329 230"/>
+  <path class="dg-line" d="M511 206 C550 206 438 83 477 83"/>
+  <path class="dg-line dg-line--bright" d="M630 83 C669 83 602 99 641 99"/>
+  <rect class="dg-plate" x="12" y="12" width="153" height="100" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="153" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="32">Event</text>
+  <text class="dg-title" x="22" y="48">Event Tick</text>
+  <path class="dg-line dg-line--faint" d="M12 58 H165"/>
+  <path class="dg-glyph" d="M154 67 H160 L165 72 L160 77 H154 Z"/>
+  <circle class="dg-ring" cx="159" cy="96" r="4"/>
+  <text class="dg-small dg-small--bright" x="149" y="100" text-anchor="end">Delta Seconds</text>
+  <text class="dg-mono" x="61" y="100" text-anchor="end">float</text>
+  <rect class="dg-plate" x="52" y="122" width="100" height="37" rx="4"/>
+  <rect class="dg-line" x="52" y="122" width="100" height="37" rx="4"/>
+  <text class="dg-title" x="62" y="145.5">Playing</text>
+  <circle class="dg-glyph" cx="146" cy="140.5" r="4"/>
+  <rect class="dg-plate" x="182" y="12" width="151" height="87" rx="4"/>
+  <rect class="dg-line" x="182" y="12" width="151" height="87" rx="4"/>
+  <text class="dg-title" x="192" y="35">Branch</text>
+  <path class="dg-line dg-line--faint" d="M182 45 H333"/>
+  <path class="dg-glyph" d="M183 54 H189 L194 59 L189 64 H183 Z"/>
+  <circle class="dg-glyph" cx="188" cy="83" r="4"/>
+  <text class="dg-small dg-small--bright" x="198" y="87">Condition</text>
+  <path class="dg-glyph" d="M322 54 H328 L333 59 L328 64 H322 Z"/>
+  <text class="dg-small dg-small--bright" x="317" y="63" text-anchor="end">True</text>
+  <path class="dg-line dg-line--bright" d="M322 78 H328 L333 83 L328 88 H322 Z"/>
+  <text class="dg-small dg-small--bright" x="317" y="87" text-anchor="end">False</text>
+  <rect class="dg-plate" x="182" y="142" width="120" height="37" rx="4"/>
+  <rect class="dg-line" x="182" y="142" width="120" height="37" rx="4"/>
+  <text class="dg-title" x="192" y="165.5">Arms Anim</text>
+  <circle class="dg-glyph" cx="296" cy="160.5" r="4"/>
+  <rect class="dg-plate" x="182" y="192" width="136" height="37" rx="4"/>
+  <rect class="dg-line" x="182" y="192" width="136" height="37" rx="4"/>
+  <text class="dg-title" x="192" y="215.5">Arms Montage</text>
+  <circle class="dg-glyph" cx="312" cy="210.5" r="4"/>
+  <rect class="dg-plate" x="330" y="132" width="180" height="114" rx="4"/>
+  <rect class="dg-line" x="330" y="132" width="180" height="114" rx="4"/>
+  <text class="dg-eyebrow" x="340" y="152">Pure</text>
+  <text class="dg-title" x="340" y="168">Montage Is Playing</text>
+  <text class="dg-small" x="340" y="182">Anim Instance</text>
+  <path class="dg-line dg-line--faint" d="M330 192 H510"/>
+  <circle class="dg-glyph" cx="336" cy="206" r="4"/>
+  <text class="dg-small dg-small--bright" x="346" y="210">Target</text>
+  <circle class="dg-glyph" cx="336" cy="230" r="4"/>
+  <text class="dg-small dg-small--bright" x="346" y="234">Montage</text>
+  <circle class="dg-glyph" cx="504" cy="206" r="4"/>
+  <text class="dg-small dg-small--bright" x="494" y="210" text-anchor="end">Return Value</text>
+  <rect class="dg-plate" x="478" y="12" width="151" height="87" rx="4"/>
+  <rect class="dg-line" x="478" y="12" width="151" height="87" rx="4"/>
+  <text class="dg-title" x="488" y="35">Branch</text>
+  <path class="dg-line dg-line--faint" d="M478 45 H629"/>
+  <path class="dg-glyph" d="M479 54 H485 L490 59 L485 64 H479 Z"/>
+  <circle class="dg-glyph" cx="484" cy="83" r="4"/>
+  <text class="dg-small dg-small--bright" x="494" y="87">Condition</text>
+  <path class="dg-line dg-line--bright" d="M618 54 H624 L629 59 L624 64 H618 Z"/>
+  <text class="dg-small dg-small--bright" x="613" y="63" text-anchor="end">True</text>
+  <path class="dg-glyph" d="M618 78 H624 L629 83 L624 88 H618 Z"/>
+  <text class="dg-small dg-small--bright" x="613" y="87" text-anchor="end">False</text>
+  <rect class="dg-plate" x="642" y="52" width="140" height="63" rx="4"/>
+  <rect class="dg-line" x="642" y="52" width="140" height="63" rx="4"/>
+  <text class="dg-title" x="652" y="75">Stop Pair</text>
+  <path class="dg-line dg-line--faint" d="M642 85 H782"/>
+  <path class="dg-glyph" d="M643 94 H649 L654 99 L649 104 H643 Z"/>
+  <path class="dg-line dg-line--bright" d="M771 94 H777 L782 99 L777 104 H771 Z"/>
+  <circle class="dg-badge" cx="329" cy="10" r="9"/>
+  <text class="dg-badge-text" x="329" y="14" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="506" cy="130" r="9"/>
+  <text class="dg-badge-text" x="506" y="134" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="778" cy="50" r="9"/>
+  <text class="dg-badge-text" x="778" y="54" text-anchor="middle">3</text>
+</svg>

@@ -1,0 +1,95 @@
+<svg viewBox="0 0 800 504" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line dg-line--bright" d="M183 72 C222 72 158 73 197 73"/>
+  <path class="dg-line dg-line--bright" d="M686 73 C991.5 73 -234.5 272 71 272"/>
+  <path class="dg-line" d="M686 97 C991.5 97 -234.5 296 71 296"/>
+  <path class="dg-line dg-line--bright" d="M342 272 C381 272 322 279 361 279"/>
+  <path class="dg-line" d="M342 296 C485.5 296 -92.5 472 51 472"/>
+  <path class="dg-line" d="M351 472 C390 472 322 303 361 303"/>
+  <path class="dg-line dg-line--bright" d="M549 279 C588 279 562 369 601 369"/>
+  <path class="dg-line" d="M342 296 C471.5 296 471.5 393 601 393"/>
+  <rect class="dg-plate" x="12" y="12" width="170" height="76" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="170" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="32">Function input</text>
+  <text class="dg-title" x="22" y="48">Scan</text>
+  <path class="dg-line dg-line--faint" d="M12 58 H182"/>
+  <path class="dg-glyph" d="M171 67 H177 L182 72 L177 77 H171 Z"/>
+  <rect class="dg-plate" x="198" y="12" width="487" height="125" rx="4"/>
+  <rect class="dg-line" x="198" y="12" width="487" height="125" rx="4"/>
+  <text class="dg-title" x="208" y="35">Get All Widgets Of Class</text>
+  <text class="dg-small" x="208" y="49">Widget Blueprint Library</text>
+  <path class="dg-line dg-line--faint" d="M198 59 H685"/>
+  <path class="dg-glyph" d="M199 68 H205 L210 73 L205 78 H199 Z"/>
+  <circle class="dg-ring" cx="204" cy="97" r="4"/>
+  <text class="dg-small dg-small--bright" x="214" y="101">Widget Class</text>
+  <text class="dg-mono" x="293" y="101">class</text>
+  <rect class="dg-line dg-line--faint" x="334" y="88" width="92" height="18" rx="2"/>
+  <text class="dg-mono" x="340" y="101">Image Widget</text>
+  <circle class="dg-ring" cx="204" cy="121" r="4"/>
+  <text class="dg-small dg-small--bright" x="214" y="125">Top Level Only</text>
+  <text class="dg-mono" x="305" y="125">bool</text>
+  <rect class="dg-line dg-line--faint" x="339" y="112" width="45" height="18" rx="2"/>
+  <text class="dg-mono" x="345" y="125">false</text>
+  <path class="dg-glyph" d="M674 68 H680 L685 73 L680 78 H674 Z"/>
+  <circle class="dg-glyph" cx="679" cy="97" r="4"/>
+  <text class="dg-small dg-small--bright" x="669" y="101" text-anchor="end">Found Widgets</text>
+  <text class="dg-mono" x="581" y="101" text-anchor="end">Image Widget array</text>
+  <rect class="dg-plate" x="72" y="212" width="269" height="148" rx="4"/>
+  <rect class="dg-line" x="72" y="212" width="269" height="148" rx="4"/>
+  <text class="dg-eyebrow" x="82" y="232">Macro</text>
+  <text class="dg-title" x="82" y="248">For Each Loop</text>
+  <path class="dg-line dg-line--faint" d="M72 258 H341"/>
+  <path class="dg-glyph" d="M73 267 H79 L84 272 L79 277 H73 Z"/>
+  <text class="dg-small dg-small--bright" x="88" y="276">Exec</text>
+  <circle class="dg-glyph" cx="78" cy="296" r="4"/>
+  <text class="dg-small dg-small--bright" x="88" y="300">Array</text>
+  <path class="dg-glyph" d="M330 267 H336 L341 272 L336 277 H330 Z"/>
+  <text class="dg-small dg-small--bright" x="325" y="276" text-anchor="end">Loop Body</text>
+  <circle class="dg-glyph" cx="335" cy="296" r="4"/>
+  <text class="dg-small dg-small--bright" x="325" y="300" text-anchor="end">Array Element</text>
+  <text class="dg-mono" x="237" y="300" text-anchor="end">Image Widget</text>
+  <circle class="dg-ring" cx="335" cy="320" r="4"/>
+  <text class="dg-small dg-small--bright" x="325" y="324" text-anchor="end">Array Index</text>
+  <text class="dg-mono" x="247" y="324" text-anchor="end">int</text>
+  <path class="dg-line dg-line--bright" d="M330 339 H336 L341 344 L336 349 H330 Z"/>
+  <text class="dg-small dg-small--bright" x="325" y="348" text-anchor="end">Completed</text>
+  <rect class="dg-plate" x="52" y="412" width="298" height="76" rx="4"/>
+  <rect class="dg-line" x="52" y="412" width="298" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="62" y="432">Pure</text>
+  <text class="dg-title" x="62" y="448">Is Picture Layer</text>
+  <path class="dg-line dg-line--faint" d="M52 458 H350"/>
+  <circle class="dg-glyph" cx="58" cy="472" r="4"/>
+  <text class="dg-small dg-small--bright" x="68" y="476">Layer</text>
+  <text class="dg-mono" x="110" y="476">Image Widget</text>
+  <circle class="dg-glyph" cx="344" cy="472" r="4"/>
+  <text class="dg-small dg-small--bright" x="334" y="476" text-anchor="end">Return Value</text>
+  <text class="dg-mono" x="252" y="476" text-anchor="end">bool</text>
+  <rect class="dg-plate" x="362" y="232" width="186" height="87" rx="4"/>
+  <rect class="dg-line" x="362" y="232" width="186" height="87" rx="4"/>
+  <text class="dg-title" x="372" y="255">Branch</text>
+  <path class="dg-line dg-line--faint" d="M362 265 H548"/>
+  <path class="dg-glyph" d="M363 274 H369 L374 279 L369 284 H363 Z"/>
+  <circle class="dg-glyph" cx="368" cy="303" r="4"/>
+  <text class="dg-small dg-small--bright" x="378" y="307">Condition</text>
+  <text class="dg-mono" x="439" y="307">bool</text>
+  <path class="dg-glyph" d="M537 274 H543 L548 279 L543 284 H537 Z"/>
+  <text class="dg-small dg-small--bright" x="532" y="283" text-anchor="end">True</text>
+  <path class="dg-line dg-line--bright" d="M537 298 H543 L548 303 L543 308 H537 Z"/>
+  <text class="dg-small dg-small--bright" x="532" y="307" text-anchor="end">False</text>
+  <rect class="dg-plate" x="602" y="322" width="154" height="87" rx="4"/>
+  <rect class="dg-line" x="602" y="322" width="154" height="87" rx="4"/>
+  <text class="dg-title" x="612" y="345">Update Layer</text>
+  <path class="dg-line dg-line--faint" d="M602 355 H756"/>
+  <path class="dg-glyph" d="M603 364 H609 L614 369 L609 374 H603 Z"/>
+  <circle class="dg-glyph" cx="608" cy="393" r="4"/>
+  <text class="dg-small dg-small--bright" x="618" y="397">Layer</text>
+  <text class="dg-mono" x="660" y="397">Image Widget</text>
+  <path class="dg-line dg-line--bright" d="M745 364 H751 L756 369 L751 374 H745 Z"/>
+  <circle class="dg-badge" cx="180" cy="97" r="9"/>
+  <text class="dg-badge-text" x="180" y="101" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="180" cy="121" r="9"/>
+  <text class="dg-badge-text" x="180" y="125" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="346" cy="410" r="9"/>
+  <text class="dg-badge-text" x="346" y="414" text-anchor="middle">3</text>
+  <circle class="dg-badge" cx="752" cy="320" r="9"/>
+  <text class="dg-badge-text" x="752" y="324" text-anchor="middle">4</text>
+</svg>

@@ -1,0 +1,43 @@
+{
+  "out": "public/media/world/bp-items-stash-watch.svg",
+  "nodes": [
+    { "id": "begin", "kind": "event", "title": "Event BeginPlay", "x": 0, "y": 0,
+      "out": [{ "id": "then", "exec": true }] },
+    { "id": "stash", "kind": "get", "title": "Stash", "x": 0, "y": 150,
+      "out": [{ "id": "rv", "type": "Actor" }] },
+    { "id": "gc", "kind": "pure", "title": "Get Component By Class", "x": 150, "y": 120,
+      "in": [
+        { "id": "t", "name": "Target" },
+        { "id": "cls", "name": "Component Class", "value": "InteractionComponent" }
+      ],
+      "out": [{ "id": "rv", "name": "Return Value" }] },
+    { "id": "bind", "kind": "call", "title": "Bind Event to On Interacted Event", "x": 490, "y": 0, "width": 286,
+      "in": [
+        { "id": "in", "exec": true },
+        { "id": "t", "name": "Target", "type": "Interaction Component" },
+        { "id": "e", "name": "Event", "type": "delegate" }
+      ],
+      "out": [{ "id": "then", "exec": true }] },
+    { "id": "open", "kind": "custom", "title": "OnStashOpen", "x": 230, "y": 290,
+      "out": [{ "id": "del", "name": "", "type": "delegate" }, { "id": "then", "exec": true }] },
+    { "id": "print", "kind": "call", "title": "Print String", "subtitle": "Kismet System Library", "x": 490, "y": 290, "width": 286,
+      "in": [
+        { "id": "in", "exec": true },
+        { "id": "s", "name": "In String", "type": "string", "value": "A stash was opened" }
+      ],
+      "out": [{ "id": "then", "exec": true }] }
+  ],
+  "links": [
+    ["begin.then", "bind.in"],
+    ["stash.rv", "gc.t"],
+    ["gc.rv", "bind.t"],
+    ["open.del", "bind.e"],
+    ["open.then", "print.in"]
+  ],
+  "badges": [
+    { "n": 1, "at": "stash" },
+    { "n": 2, "at": "gc.cls" },
+    { "n": 3, "at": "bind.e" },
+    { "n": 4, "at": "print.s" }
+  ]
+}

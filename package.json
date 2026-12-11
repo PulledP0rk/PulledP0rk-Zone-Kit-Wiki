@@ -1,0 +1,33 @@
+{
+  "name": "pulledp0rk-zone-kit-wiki",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Documentation workspace for the S.T.A.L.K.E.R. 2 Zone Kit.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "config:census": "node tools/config-data/census.mjs",
+    "config:show": "node tools/config-data/show.mjs",
+    "config:check": "node tools/config-data/check-page.mjs",
+    "weapons:show": "node tools/weapon-data/show.mjs",
+    "animation:show": "node tools/animation-data/show.mjs",
+    "kit:api-page": "node tools/kit-data/api-page.mjs",
+    "diagrams:bp": "node tools/diagrams/bpgraph.mjs",
+    "console:pages": "node tools/console-data/pages.mjs",
+    "kit:pages": "node tools/kit-data/pages.mjs"
+  },
+  "dependencies": {
+    "@solidjs/router": "^0.16.1",
+    "solid-js": "^1.9.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "markdown-it": "^14.1.0",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "vite": "^6.0.0",
+    "vite-plugin-solid": "^2.10.0"
+  }
+}

@@ -1,0 +1,21 @@
+<svg viewBox="0 0 800 150" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line" d="M160 44 H640"/>
+  <path class="dg-line dg-line--bright" d="M277 39 l5 5 -5 5"/>
+  <path class="dg-line dg-line--bright" d="M517 39 l5 5 -5 5"/>
+
+  <circle class="dg-ring" cx="160" cy="44" r="5.5"/>
+  <circle class="dg-ring" cx="400" cy="44" r="5.5"/>
+  <circle class="dg-disc" cx="640" cy="44" r="5.5"/>
+
+  <text class="dg-mono" x="160" y="74" text-anchor="middle">01</text>
+  <text class="dg-title" x="160" y="96" text-anchor="middle">A step</text>
+  <text class="dg-body" x="160" y="116" text-anchor="middle">A ring on the line</text>
+
+  <text class="dg-mono" x="400" y="74" text-anchor="middle">02</text>
+  <text class="dg-title" x="400" y="96" text-anchor="middle">Another step</text>
+  <text class="dg-body" x="400" y="116" text-anchor="middle">Its name, then a line about it</text>
+
+  <text class="dg-mono" x="640" y="74" text-anchor="middle">03</text>
+  <text class="dg-title" x="640" y="96" text-anchor="middle">The live one</text>
+  <text class="dg-body" x="640" y="116" text-anchor="middle">A lit disc, used once</text>
+</svg>

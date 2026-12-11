@@ -1,0 +1,32 @@
+{
+  "out": "public/media/blueprints/bp-guide-entry-host-beginplay.svg",
+  "nodes": [
+    { "id": "ev", "kind": "event", "title": "Event BeginPlay", "x": 0, "y": 0,
+      "out": [{ "id": "then", "exec": true }] },
+    { "id": "pc", "kind": "pure", "title": "Get Player Controller", "x": 0, "y": 120,
+      "in": [{ "id": "idx", "name": "Player Index", "type": "int", "value": "0" }],
+      "out": [{ "id": "rv", "name": "Return Value", "type": "Player Controller" }] },
+    { "id": "ei", "kind": "call", "title": "Enable Input", "subtitle": "Actor", "x": 412, "y": 0,
+      "in": [
+        { "id": "in", "exec": true },
+        { "id": "tg", "name": "Target", "type": "Actor", "value": "self" },
+        { "id": "pl", "name": "Player Controller", "type": "Player Controller" }
+      ],
+      "out": [{ "id": "then", "exec": true }] },
+    { "id": "ti", "kind": "call", "title": "Set Actor Tick Interval", "subtitle": "Actor", "x": 412, "y": 160,
+      "in": [
+        { "id": "in", "exec": true },
+        { "id": "tg", "name": "Target", "type": "Actor", "value": "self" },
+        { "id": "iv", "name": "Tick Interval", "type": "float", "value": "0.5" }
+      ],
+      "out": [{ "id": "then", "exec": true }] },
+    { "id": "ps", "kind": "call", "title": "Print String", "subtitle": "Kismet System Library", "x": 412, "y": 320,
+      "in": [
+        { "id": "in", "exec": true },
+        { "id": "s", "name": "In String", "type": "string", "value": "[MyMod.Host] up (build 7)" }
+      ],
+      "out": [{ "id": "then", "exec": true }] }
+  ],
+  "links": [["ev.then", "ei.in"], ["pc.rv", "ei.pl"], ["ei.then", "ti.in"], ["ti.then", "ps.in"]],
+  "badges": [{ "n": 1, "at": "ei" }, { "n": 2, "at": "ti.iv" }, { "n": 3, "at": "ps.s" }]
+}

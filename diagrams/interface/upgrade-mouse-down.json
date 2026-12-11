@@ -1,0 +1,205 @@
+{
+ "out": "public/media/interface/bp-upgrade-mouse-down.svg",
+ "nodes": [
+  {
+   "id": "fe",
+   "kind": "input",
+   "title": "On Mouse Button Down",
+   "x": 0,
+   "y": 0,
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    },
+    {
+     "id": "g",
+     "name": "My Geometry",
+     "type": "Geometry"
+    },
+    {
+     "id": "me",
+     "name": "Mouse Event",
+     "type": "Pointer Event"
+    }
+   ]
+  },
+  {
+   "id": "eb",
+   "kind": "pure",
+   "title": "Get Effecting Button",
+   "x": 8,
+   "y": 170,
+   "in": [
+    {
+     "id": "i",
+     "name": "Input",
+     "type": "Pointer Event"
+    }
+   ],
+   "out": [
+    {
+     "id": "rv",
+     "name": "Return Value",
+     "type": "Key"
+    }
+   ]
+  },
+  {
+   "id": "eq",
+   "kind": "pure",
+   "title": "Equal (Key)",
+   "x": 320,
+   "y": 170,
+   "in": [
+    {
+     "id": "a",
+     "name": "A",
+     "type": "Key"
+    },
+    {
+     "id": "b",
+     "name": "B",
+     "type": "Key",
+     "value": "Left Mouse Button"
+    }
+   ],
+   "out": [
+    {
+     "id": "rv",
+     "name": "Return Value",
+     "type": "bool"
+    }
+   ]
+  },
+  {
+   "id": "br",
+   "kind": "call",
+   "title": "Branch",
+   "x": 560,
+   "y": 0,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    },
+    {
+     "id": "c",
+     "name": "Condition",
+     "type": "bool"
+    }
+   ],
+   "out": [
+    {
+     "id": "t",
+     "name": "True",
+     "exec": true
+    },
+    {
+     "id": "f",
+     "name": "False",
+     "exec": true
+    }
+   ]
+  },
+  {
+   "id": "h1",
+   "kind": "pure",
+   "title": "Handled",
+   "x": 0,
+   "y": 330,
+   "out": [
+    {
+     "id": "rv",
+     "name": "Return Value",
+     "type": "Event Reply"
+    }
+   ]
+  },
+  {
+   "id": "cm",
+   "kind": "pure",
+   "title": "Capture Mouse",
+   "x": 200,
+   "y": 330,
+   "in": [
+    {
+     "id": "r",
+     "name": "Reply",
+     "type": "Event Reply"
+    },
+    {
+     "id": "w",
+     "name": "Capturing Widget",
+     "type": "Widget",
+     "value": "self"
+    }
+   ],
+   "out": [
+    {
+     "id": "rv",
+     "name": "Return Value",
+     "type": "Event Reply"
+    }
+   ]
+  },
+  {
+   "id": "r1",
+   "kind": "return",
+   "title": "Return Node",
+   "x": 589,
+   "y": 330,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    },
+    {
+     "id": "rv",
+     "name": "Return Value",
+     "type": "Event Reply"
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "fe.then",
+   "br.in"
+  ],
+  [
+   "fe.me",
+   "eb.i"
+  ],
+  [
+   "eb.rv",
+   "eq.a"
+  ],
+  [
+   "eq.rv",
+   "br.c"
+  ],
+  [
+   "br.t",
+   "r1.in"
+  ],
+  [
+   "h1.rv",
+   "cm.r"
+  ],
+  [
+   "cm.rv",
+   "r1.rv"
+  ]
+ ],
+ "badges": [
+  {
+   "n": 1,
+   "at": "eq.b"
+  },
+  {
+   "n": 2,
+   "at": "cm"
+  }
+ ]
+}

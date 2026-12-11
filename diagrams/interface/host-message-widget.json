@@ -1,0 +1,252 @@
+{
+  "out": "public/media/interface/bp-host-message-widget.svg",
+  "nodes": [
+    {
+      "id": "ce",
+      "kind": "custom",
+      "title": "CreateMessageWidget",
+      "x": 0,
+      "y": 0,
+      "out": [
+        {
+          "id": "then",
+          "exec": true
+        }
+      ]
+    },
+    {
+      "id": "pc",
+      "kind": "pure",
+      "title": "Get Player Controller",
+      "x": 0,
+      "y": 120,
+      "in": [
+        {
+          "id": "i",
+          "name": "Player Index",
+          "type": "int",
+          "value": "0"
+        }
+      ],
+      "out": [
+        {
+          "id": "rv",
+          "name": "Return Value",
+          "type": "Player Controller"
+        }
+      ]
+    },
+    {
+      "id": "cw",
+      "kind": "call",
+      "title": "Create Widget",
+      "x": 400,
+      "y": 0,
+      "in": [
+        {
+          "id": "in",
+          "exec": true
+        },
+        {
+          "id": "cls",
+          "name": "Class",
+          "type": "class",
+          "value": "W_MyMod_Message"
+        },
+        {
+          "id": "op",
+          "name": "Owning Player",
+          "type": "Player Controller"
+        }
+      ],
+      "out": [
+        {
+          "id": "then",
+          "exec": true
+        },
+        {
+          "id": "rv",
+          "name": "Return Value"
+        }
+      ]
+    },
+    {
+      "id": "sv",
+      "kind": "set",
+      "title": "Message Widget",
+      "x": 300,
+      "y": 250,
+      "in": [
+        {
+          "id": "in",
+          "exec": true
+        },
+        {
+          "id": "v",
+          "name": "Message Widget",
+          "type": "W_MyMod_Message"
+        }
+      ],
+      "out": [
+        {
+          "id": "then",
+          "exec": true
+        },
+        {
+          "id": "o"
+        }
+      ]
+    },
+    {
+      "id": "av",
+      "kind": "call",
+      "title": "Add to Viewport",
+      "x": 600,
+      "y": 250,
+      "in": [
+        {
+          "id": "in",
+          "exec": true
+        },
+        {
+          "id": "t",
+          "name": "Target",
+          "type": "User Widget"
+        },
+        {
+          "id": "z",
+          "name": "ZOrder",
+          "type": "int",
+          "value": "30"
+        }
+      ],
+      "out": [
+        {
+          "id": "then",
+          "exec": true
+        }
+      ]
+    },
+    {
+      "id": "ce2",
+      "kind": "custom",
+      "title": "Notify",
+      "x": 0,
+      "y": 420,
+      "out": [
+        {
+          "id": "then",
+          "exec": true
+        },
+        {
+          "id": "msg",
+          "name": "Message",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "gv",
+      "kind": "get",
+      "title": "Message Widget",
+      "x": 0,
+      "y": 560,
+      "out": [
+        {
+          "id": "v",
+          "type": "W_MyMod_Message"
+        }
+      ]
+    },
+    {
+      "id": "sm",
+      "kind": "call",
+      "title": "Show Message",
+      "subtitle": "Target is W My Mod Message",
+      "x": 330,
+      "y": 430,
+      "in": [
+        {
+          "id": "in",
+          "exec": true
+        },
+        {
+          "id": "t",
+          "name": "Target",
+          "type": "W_MyMod_Message"
+        },
+        {
+          "id": "m",
+          "name": "Message",
+          "type": "text"
+        }
+      ],
+      "out": [
+        {
+          "id": "then",
+          "exec": true
+        }
+      ]
+    }
+  ],
+  "links": [
+    [
+      "ce.then",
+      "cw.in"
+    ],
+    [
+      "pc.rv",
+      "cw.op"
+    ],
+    [
+      "cw.then",
+      "sv.in"
+    ],
+    [
+      "cw.rv",
+      "sv.v"
+    ],
+    [
+      "sv.then",
+      "av.in"
+    ],
+    [
+      "sv.o",
+      "av.t"
+    ],
+    [
+      "ce2.then",
+      "sm.in"
+    ],
+    [
+      "gv.v",
+      "sm.t"
+    ],
+    [
+      "ce2.msg",
+      "sm.m"
+    ]
+  ],
+  "badges": [
+    {
+      "n": 1,
+      "at": "cw.cls"
+    },
+    {
+      "n": 2,
+      "at": "cw.op"
+    },
+    {
+      "n": 3,
+      "at": "sv"
+    },
+    {
+      "n": 4,
+      "at": "av"
+    },
+    {
+      "n": 5,
+      "at": "sm"
+    }
+  ]
+}

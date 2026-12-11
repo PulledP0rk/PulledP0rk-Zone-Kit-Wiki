@@ -1,0 +1,66 @@
+<svg viewBox="0 0 800 254" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line" d="M183 96 C267 96 -73 222 11 222"/>
+  <path class="dg-line" d="M294 222 C333 222 282 132 321 132"/>
+  <path class="dg-line" d="M183 72 C252 72 252 180 321 180"/>
+  <path class="dg-line" d="M571 132 C610 132 582 132 621 132"/>
+  <rect class="dg-plate" x="12" y="12" width="170" height="100" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="170" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="32">Function input</text>
+  <text class="dg-title" x="22" y="48">Layer Image Path</text>
+  <path class="dg-line dg-line--faint" d="M12 58 H182"/>
+  <circle class="dg-glyph" cx="176" cy="72" r="4"/>
+  <text class="dg-small dg-small--bright" x="166" y="76" text-anchor="end">Tree Name</text>
+  <text class="dg-mono" x="100" y="76" text-anchor="end">string</text>
+  <circle class="dg-glyph" cx="176" cy="96" r="4"/>
+  <text class="dg-small dg-small--bright" x="166" y="100" text-anchor="end">Layer</text>
+  <text class="dg-mono" x="124" y="100" text-anchor="end">Image Widget</text>
+  <rect class="dg-plate" x="12" y="162" width="281" height="76" rx="4"/>
+  <rect class="dg-line" x="12" y="162" width="281" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="182">Pure</text>
+  <text class="dg-title" x="22" y="198">Get Path Name</text>
+  <path class="dg-line dg-line--faint" d="M12 208 H293"/>
+  <circle class="dg-glyph" cx="18" cy="222" r="4"/>
+  <text class="dg-small dg-small--bright" x="28" y="226">Object</text>
+  <text class="dg-mono" x="76" y="226">Object</text>
+  <circle class="dg-glyph" cx="287" cy="222" r="4"/>
+  <text class="dg-small dg-small--bright" x="277" y="226" text-anchor="end">Return Value</text>
+  <text class="dg-mono" x="195" y="226" text-anchor="end">string</text>
+  <rect class="dg-plate" x="322" y="72" width="248" height="148" rx="4"/>
+  <rect class="dg-line" x="322" y="72" width="248" height="148" rx="4"/>
+  <text class="dg-eyebrow" x="332" y="92">Pure</text>
+  <text class="dg-title" x="332" y="108">Append</text>
+  <path class="dg-line dg-line--faint" d="M322 118 H570"/>
+  <circle class="dg-glyph" cx="328" cy="132" r="4"/>
+  <text class="dg-small dg-small--bright" x="338" y="136">A</text>
+  <text class="dg-mono" x="356" y="136">string</text>
+  <circle class="dg-ring" cx="328" cy="156" r="4"/>
+  <text class="dg-small dg-small--bright" x="338" y="160">B</text>
+  <text class="dg-mono" x="356" y="160">string</text>
+  <rect class="dg-line dg-line--faint" x="404" y="147" width="16" height="18" rx="2"/>
+  <text class="dg-mono" x="410" y="160">.</text>
+  <circle class="dg-glyph" cx="328" cy="180" r="4"/>
+  <text class="dg-small dg-small--bright" x="338" y="184">C</text>
+  <text class="dg-mono" x="356" y="184">string</text>
+  <circle class="dg-ring" cx="328" cy="204" r="4"/>
+  <text class="dg-small dg-small--bright" x="338" y="208">D</text>
+  <text class="dg-mono" x="356" y="208">string</text>
+  <rect class="dg-line dg-line--faint" x="404" y="195" width="73" height="18" rx="2"/>
+  <text class="dg-mono" x="410" y="208">.ImageObj</text>
+  <circle class="dg-glyph" cx="564" cy="132" r="4"/>
+  <text class="dg-small dg-small--bright" x="554" y="136" text-anchor="end">Return Value</text>
+  <text class="dg-mono" x="472" y="136" text-anchor="end">string</text>
+  <rect class="dg-plate" x="622" y="72" width="144" height="76" rx="4"/>
+  <rect class="dg-line" x="622" y="72" width="144" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="632" y="92">Return</text>
+  <text class="dg-title" x="632" y="108">Return Node</text>
+  <path class="dg-line dg-line--faint" d="M622 118 H766"/>
+  <circle class="dg-glyph" cx="628" cy="132" r="4"/>
+  <text class="dg-small dg-small--bright" x="638" y="136">Image Path</text>
+  <text class="dg-mono" x="710" y="136">string</text>
+  <circle class="dg-badge" cx="304" cy="132" r="9"/>
+  <text class="dg-badge-text" x="304" y="136" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="304" cy="180" r="9"/>
+  <text class="dg-badge-text" x="304" y="184" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="304" cy="204" r="9"/>
+  <text class="dg-badge-text" x="304" y="208" text-anchor="middle">3</text>
+</svg>

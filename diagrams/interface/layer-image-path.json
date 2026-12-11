@@ -1,0 +1,29 @@
+{
+  "out": "public/media/interface/bp-layer-image-path.svg",
+  "nodes": [
+    { "id": "fe", "kind": "input", "title": "Layer Image Path", "x": 0, "y": 0,
+      "out": [
+        { "id": "tn", "name": "Tree Name", "type": "string" },
+        { "id": "l", "name": "Layer", "type": "Image Widget" }
+      ] },
+    { "id": "pn", "kind": "pure", "title": "Get Path Name", "x": 0, "y": 150,
+      "in": [{ "id": "o", "name": "Object", "type": "Object" }],
+      "out": [{ "id": "rv", "name": "Return Value", "type": "string" }] },
+    { "id": "ap", "kind": "pure", "title": "Append", "x": 310, "y": 60,
+      "in": [
+        { "id": "a", "name": "A", "type": "string" },
+        { "id": "b", "name": "B", "type": "string", "value": "." },
+        { "id": "c", "name": "C", "type": "string" },
+        { "id": "d", "name": "D", "type": "string", "value": ".ImageObj" }
+      ],
+      "out": [{ "id": "rv", "name": "Return Value", "type": "string" }] },
+    { "id": "rt", "kind": "return", "title": "Return Node", "x": 610, "y": 60,
+      "in": [{ "id": "p", "name": "Image Path", "type": "string" }] }
+  ],
+  "links": [["fe.l", "pn.o"], ["pn.rv", "ap.a"], ["fe.tn", "ap.c"], ["ap.rv", "rt.p"]],
+  "badges": [
+    { "n": 1, "at": "ap.a" },
+    { "n": 2, "at": "ap.c" },
+    { "n": 3, "at": "ap.d" }
+  ]
+}

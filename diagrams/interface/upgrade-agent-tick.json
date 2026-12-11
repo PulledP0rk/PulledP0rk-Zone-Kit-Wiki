@@ -1,0 +1,186 @@
+{
+ "out": "public/media/interface/bp-upgrade-agent-tick.svg",
+ "nodes": [
+  {
+   "id": "ev",
+   "kind": "event",
+   "title": "Event Tick",
+   "x": 0,
+   "y": 0,
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    },
+    {
+     "id": "g",
+     "name": "My Geometry",
+     "type": "Geometry"
+    },
+    {
+     "id": "dt",
+     "name": "In Delta Time",
+     "type": "float"
+    }
+   ]
+  },
+  {
+   "id": "sf",
+   "kind": "get",
+   "title": "Self",
+   "x": 0,
+   "y": 200,
+   "out": [
+    {
+     "id": "v"
+    }
+   ]
+  },
+  {
+   "id": "o1",
+   "kind": "pure",
+   "title": "Get Outer Object",
+   "x": 160,
+   "y": 180,
+   "in": [
+    {
+     "id": "o",
+     "name": "Object"
+    }
+   ],
+   "out": [
+    {
+     "id": "rv",
+     "name": "Return Value"
+    }
+   ]
+  },
+  {
+   "id": "o2",
+   "kind": "pure",
+   "title": "Get Outer Object",
+   "x": 350,
+   "y": 180,
+   "in": [
+    {
+     "id": "o",
+     "name": "Object"
+    }
+   ],
+   "out": [
+    {
+     "id": "rv",
+     "name": "Return Value"
+    }
+   ]
+  },
+  {
+   "id": "cw",
+   "kind": "call",
+   "title": "Cast To Widget",
+   "x": 540,
+   "y": 0,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    },
+    {
+     "id": "o",
+     "name": "Object",
+     "type": "Object"
+    }
+   ],
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    },
+    {
+     "id": "fail",
+     "name": "Cast Failed",
+     "exec": true
+    },
+    {
+     "id": "as",
+     "name": "As Widget",
+     "type": "Widget"
+    }
+   ]
+  },
+  {
+   "id": "sv",
+   "kind": "call",
+   "title": "Set Visibility",
+   "x": 440,
+   "y": 330,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    },
+    {
+     "id": "t",
+     "name": "Target",
+     "type": "Widget"
+    },
+    {
+     "id": "v",
+     "name": "In Visibility",
+     "type": "enum",
+     "value": "Not Hit-Testable (Self Only)"
+    }
+   ],
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "ev.then",
+   "cw.in"
+  ],
+  [
+   "sf.v",
+   "o1.o"
+  ],
+  [
+   "o1.rv",
+   "o2.o"
+  ],
+  [
+   "o2.rv",
+   "cw.o"
+  ],
+  [
+   "cw.then",
+   "sv.in"
+  ],
+  [
+   "cw.as",
+   "sv.t"
+  ]
+ ],
+ "badges": [
+  {
+   "n": 1,
+   "at": "o1"
+  },
+  {
+   "n": 2,
+   "at": "o2"
+  },
+  {
+   "n": 3,
+   "at": "cw"
+  },
+  {
+   "n": 4,
+   "at": "sv.v"
+  }
+ ]
+}

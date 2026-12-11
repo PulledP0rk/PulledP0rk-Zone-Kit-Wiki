@@ -1,0 +1,58 @@
+<svg viewBox="0 0 800 218" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line dg-line--bright" d="M160 72 C250.5 72 250.5 59 341 59"/>
+  <path class="dg-line" d="M321 186 C360 186 302 83 341 83"/>
+  <path class="dg-line dg-line--bright" d="M566 59 C605 59 562 72 601 72"/>
+  <path class="dg-line" d="M566 107 C605 107 562 96 601 96"/>
+  <rect class="dg-plate" x="12" y="12" width="147" height="76" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="147" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="32">Event</text>
+  <text class="dg-title" x="22" y="48">Event BeginPlay</text>
+  <path class="dg-line dg-line--faint" d="M12 58 H159"/>
+  <path class="dg-glyph" d="M148 67 H154 L159 72 L154 77 H148 Z"/>
+  <rect class="dg-plate" x="12" y="112" width="308" height="90" rx="4"/>
+  <rect class="dg-line" x="12" y="112" width="308" height="90" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="132">Pure</text>
+  <text class="dg-title" x="22" y="148">Get Player Pawn</text>
+  <text class="dg-small" x="22" y="162">Gameplay Statics</text>
+  <path class="dg-line dg-line--faint" d="M12 172 H320"/>
+  <circle class="dg-ring" cx="18" cy="186" r="4"/>
+  <text class="dg-small dg-small--bright" x="28" y="190">Player Index</text>
+  <text class="dg-mono" x="110" y="190">int</text>
+  <rect class="dg-line dg-line--faint" x="137" y="177" width="20" height="18" rx="2"/>
+  <text class="dg-mono" x="143" y="190">0</text>
+  <circle class="dg-glyph" cx="314" cy="186" r="4"/>
+  <text class="dg-small dg-small--bright" x="304" y="190" text-anchor="end">Return Value</text>
+  <text class="dg-mono" x="222" y="190" text-anchor="end">Pawn</text>
+  <rect class="dg-plate" x="342" y="12" width="223" height="111" rx="4"/>
+  <rect class="dg-line" x="342" y="12" width="223" height="111" rx="4"/>
+  <text class="dg-title" x="352" y="35">Cast To Obj</text>
+  <path class="dg-line dg-line--faint" d="M342 45 H565"/>
+  <path class="dg-glyph" d="M343 54 H349 L354 59 L349 64 H343 Z"/>
+  <circle class="dg-glyph" cx="348" cy="83" r="4"/>
+  <text class="dg-small dg-small--bright" x="358" y="87">Object</text>
+  <text class="dg-mono" x="406" y="87">Object</text>
+  <path class="dg-glyph" d="M554 54 H560 L565 59 L560 64 H554 Z"/>
+  <path class="dg-line dg-line--bright" d="M554 78 H560 L565 83 L560 88 H554 Z"/>
+  <text class="dg-small dg-small--bright" x="549" y="87" text-anchor="end">Cast Failed</text>
+  <circle class="dg-glyph" cx="559" cy="107" r="4"/>
+  <text class="dg-small dg-small--bright" x="549" y="111" text-anchor="end">As Obj</text>
+  <text class="dg-mono" x="501" y="111" text-anchor="end">Obj</text>
+  <rect class="dg-plate" x="602" y="12" width="157" height="100" rx="4"/>
+  <rect class="dg-line" x="602" y="12" width="157" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="612" y="32">Set</text>
+  <text class="dg-title" x="612" y="48">Pawn</text>
+  <path class="dg-line dg-line--faint" d="M602 58 H759"/>
+  <path class="dg-glyph" d="M603 67 H609 L614 72 L609 77 H603 Z"/>
+  <circle class="dg-glyph" cx="608" cy="96" r="4"/>
+  <text class="dg-small dg-small--bright" x="618" y="100">Pawn</text>
+  <text class="dg-mono" x="654" y="100">Obj</text>
+  <path class="dg-line dg-line--bright" d="M748 67 H754 L759 72 L754 77 H748 Z"/>
+  <circle class="dg-ring" cx="753" cy="96" r="4"/>
+  <text class="dg-mono" x="743" y="100" text-anchor="end">Obj</text>
+  <circle class="dg-badge" cx="316" cy="110" r="9"/>
+  <text class="dg-badge-text" x="316" y="114" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="561" cy="10" r="9"/>
+  <text class="dg-badge-text" x="561" y="14" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="755" cy="10" r="9"/>
+  <text class="dg-badge-text" x="755" y="14" text-anchor="middle">3</text>
+</svg>

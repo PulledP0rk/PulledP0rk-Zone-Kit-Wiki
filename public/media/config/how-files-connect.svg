@@ -1,0 +1,74 @@
+<svg viewBox="0 0 800 384" xmlns="http://www.w3.org/2000/svg">
+  <!-- ROW A: who carries what -->
+  <text class="dg-eyebrow" x="10" y="16">Who carries what</text>
+
+  <!-- character to item generator to item to effect -->
+  <path class="dg-line" d="M90 72 H690"/>
+  <path class="dg-line dg-line--bright" d="M185 67 l5 5 -5 5"/>
+  <path class="dg-line dg-line--bright" d="M385 67 l5 5 -5 5"/>
+  <path class="dg-line dg-line--bright" d="M585 67 l5 5 -5 5"/>
+
+  <!-- character to trader, trader to item generator -->
+  <path class="dg-line" d="M90 72 V172 H290 V72"/>
+  <path class="dg-line dg-line--bright" d="M85 117 l5 5 5 -5"/>
+  <path class="dg-line dg-line--bright" d="M185 167 l5 5 -5 5"/>
+  <path class="dg-line dg-line--bright" d="M285 127 l5 -5 5 5"/>
+
+  <!-- item to mesh -->
+  <path class="dg-line" d="M490 72 V172"/>
+  <path class="dg-line dg-line--bright" d="M485 117 l5 5 5 -5"/>
+
+  <circle class="dg-ring" cx="90" cy="72" r="5.5"/>
+  <circle class="dg-ring" cx="290" cy="72" r="5.5"/>
+  <circle class="dg-ring" cx="490" cy="72" r="5.5"/>
+  <circle class="dg-ring" cx="690" cy="72" r="5.5"/>
+  <circle class="dg-ring" cx="90" cy="172" r="5.5"/>
+  <circle class="dg-ring" cx="490" cy="172" r="5.5"/>
+
+  <text class="dg-title" x="90" y="40" text-anchor="middle">Character</text>
+  <text class="dg-mono" x="90" y="55" text-anchor="middle">ObjPrototypes</text>
+  <text class="dg-title" x="290" y="40" text-anchor="middle">Item generator</text>
+  <text class="dg-mono" x="290" y="55" text-anchor="middle">ItemGeneratorPrototypes</text>
+  <text class="dg-title" x="490" y="40" text-anchor="middle">Item</text>
+  <text class="dg-mono" x="490" y="55" text-anchor="middle">ItemPrototypes</text>
+  <text class="dg-title" x="690" y="40" text-anchor="middle">Effect</text>
+  <text class="dg-mono" x="690" y="55" text-anchor="middle">EffectPrototypes</text>
+
+  <text class="dg-title" x="90" y="198" text-anchor="middle">Trader</text>
+  <text class="dg-mono" x="90" y="213" text-anchor="middle">TradePrototypes</text>
+  <text class="dg-title" x="490" y="198" text-anchor="middle">Mesh</text>
+  <text class="dg-mono" x="490" y="213" text-anchor="middle">MeshPrototypes</text>
+
+  <!-- ROW C: what a weapon is made of -->
+  <text class="dg-eyebrow" x="10" y="244">What a weapon is made of</text>
+
+  <!-- weapon item to weapon behaviour -->
+  <path class="dg-line" d="M90 304 H290"/>
+  <path class="dg-line dg-line--bright" d="M185 299 l5 5 -5 5"/>
+
+  <!-- behaviour forks to attachment and upgrade -->
+  <path class="dg-line" d="M290 304 H400 M400 274 V334 M400 274 H490 M400 334 H490"/>
+  <path class="dg-line dg-line--bright" d="M440 269 l5 5 -5 5"/>
+  <path class="dg-line dg-line--bright" d="M440 329 l5 5 -5 5"/>
+
+  <!-- attachment and upgrade join into effect -->
+  <path class="dg-line" d="M490 274 H590 M490 334 H590 M590 274 V334 M590 304 H690"/>
+  <path class="dg-line dg-line--bright" d="M635 299 l5 5 -5 5"/>
+
+  <circle class="dg-ring" cx="90" cy="304" r="5.5"/>
+  <circle class="dg-ring" cx="290" cy="304" r="5.5"/>
+  <circle class="dg-ring" cx="490" cy="274" r="5.5"/>
+  <circle class="dg-ring" cx="490" cy="334" r="5.5"/>
+  <circle class="dg-ring" cx="690" cy="304" r="5.5"/>
+
+  <text class="dg-title" x="90" y="272" text-anchor="middle">Weapon item</text>
+  <text class="dg-mono" x="90" y="287" text-anchor="middle">WeaponPrototypes</text>
+  <text class="dg-title" x="290" y="272" text-anchor="middle">Weapon behaviour</text>
+  <text class="dg-mono" x="290" y="287" text-anchor="middle">WeaponGeneralSetupPrototypes</text>
+  <text class="dg-title" x="490" y="244" text-anchor="middle">Attachment</text>
+  <text class="dg-mono" x="490" y="259" text-anchor="middle">AttachPrototypes</text>
+  <text class="dg-title" x="490" y="360" text-anchor="middle">Upgrade</text>
+  <text class="dg-mono" x="490" y="375" text-anchor="middle">UpgradePrototypes</text>
+  <text class="dg-title" x="690" y="272" text-anchor="middle">Effect</text>
+  <text class="dg-mono" x="690" y="287" text-anchor="middle">EffectPrototypes</text>
+</svg>

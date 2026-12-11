@@ -1,0 +1,28 @@
+{
+  "out": "public/media/blueprints/bp-guide-calls-load-by-path.svg",
+  "nodes": [
+    { "id": "ev", "kind": "custom", "title": "LoadConfig", "x": 0, "y": 0, "out": [{ "id": "then", "exec": true }] },
+    { "id": "mk", "kind": "pure", "title": "Make Soft Object Path", "x": 0, "y": 100, "in": [{ "id": "p", "name": "Path String", "type": "string", "value": "/MyMod/Data/DA_MyMod_Rifle.DA_MyMod_Rifle" }], "out": [{ "id": "rv", "name": "Return Value", "type": "Soft Object Path" }] },
+    { "id": "cv", "kind": "pure", "title": "To Soft Object Reference", "x": 40, "y": 236, "in": [{ "id": "p", "name": "Soft Object Path" }], "out": [{ "id": "rv", "name": "Return Value", "type": "Object (soft)" }] },
+    { "id": "ld", "kind": "call", "title": "Load Asset Blocking", "subtitle": "Kismet System Library", "x": 420, "y": 226, "in": [{ "id": "in", "exec": true },{ "id": "a", "name": "Asset", "type": "Object (soft)" }], "out": [{ "id": "then", "exec": true },{ "id": "rv", "name": "Return Value", "type": "Object" }] },
+    { "id": "ca", "kind": "call", "title": "Cast To BP_MyMod_Config", "x": 420, "y": 370, "in": [{ "id": "in", "exec": true },{ "id": "o", "name": "Object", "type": "Object" }], "out": [{ "id": "then", "exec": true },{ "id": "fail", "name": "Cast Failed", "exec": true },{ "id": "as", "name": "As BP My Mod Config", "type": "BP_MyMod_Config" }] },
+    { "id": "ps", "kind": "call", "title": "Print String", "subtitle": "Kismet System Library", "x": 420, "y": 520, "in": [{ "id": "in", "exec": true },{ "id": "s", "name": "In String", "type": "string", "value": "[MyMod] config not found" }], "out": [{ "id": "then", "exec": true }] }
+  ],
+  "links": [
+    ["ev.then", "ld.in"],
+    ["mk.rv", "cv.p"],
+    ["cv.rv", "ld.a"],
+    ["ld.then", "ca.in"],
+    ["ld.rv", "ca.o"],
+    ["ca.fail", "ps.in"]
+  ],
+  "badges": [
+    { "n": 1, "at": "mk.p" },
+    { "n": 2, "at": "cv" },
+    { "n": 3, "at": "ld" },
+    { "n": 4, "at": "ca.fail" }
+  ],
+  "labels": [
+    { "x": 692, "y": 412, "text": "then: use it" }
+  ]
+}

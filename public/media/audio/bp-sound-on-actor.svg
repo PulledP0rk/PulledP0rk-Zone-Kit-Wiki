@@ -1,0 +1,70 @@
+<svg viewBox="0 0 800 397" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line dg-line--bright" d="M161 72 C236 72 236 73 311 73"/>
+  <path class="dg-line" d="M193 140.5 C252 140.5 252 145 311 145"/>
+  <path class="dg-line dg-line--bright" d="M161 292 C236 292 236 293 311 293"/>
+  <path class="dg-line" d="M193 360.5 C252 360.5 252 365 311 365"/>
+  <rect class="dg-plate" x="12" y="12" width="148" height="76" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="148" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="32">Custom event</text>
+  <text class="dg-title" x="22" y="48">StartHum</text>
+  <path class="dg-line dg-line--faint" d="M12 58 H160"/>
+  <path class="dg-glyph" d="M149 67 H155 L160 72 L155 77 H149 Z"/>
+  <rect class="dg-plate" x="52" y="122" width="140" height="37" rx="4"/>
+  <rect class="dg-line" x="52" y="122" width="140" height="37" rx="4"/>
+  <text class="dg-title" x="62" y="145.5">Self</text>
+  <text class="dg-mono" x="106" y="145.5">Actor</text>
+  <circle class="dg-glyph" cx="186" cy="140.5" r="4"/>
+  <rect class="dg-plate" x="312" y="12" width="320" height="149" rx="4"/>
+  <rect class="dg-line" x="312" y="12" width="320" height="149" rx="4"/>
+  <text class="dg-title" x="322" y="35">Post Event</text>
+  <text class="dg-small" x="322" y="49">Ak Gameplay Statics</text>
+  <path class="dg-line dg-line--faint" d="M312 59 H632"/>
+  <path class="dg-glyph" d="M313 68 H319 L324 73 L319 78 H313 Z"/>
+  <circle class="dg-ring" cx="318" cy="97" r="4"/>
+  <text class="dg-small dg-small--bright" x="328" y="101">Ak Event</text>
+  <text class="dg-mono" x="388" y="101">Ak Audio Event</text>
+  <rect class="dg-line dg-line--faint" x="328" y="112" width="169" height="18" rx="2"/>
+  <text class="dg-mono" x="334" y="125">SFX_IO_Generator_Start</text>
+  <circle class="dg-glyph" cx="318" cy="145" r="4"/>
+  <text class="dg-small dg-small--bright" x="328" y="149">Actor</text>
+  <text class="dg-mono" x="370" y="149">Actor</text>
+  <path class="dg-line dg-line--bright" d="M621 68 H627 L632 73 L627 78 H621 Z"/>
+  <circle class="dg-ring" cx="626" cy="97" r="4"/>
+  <text class="dg-small dg-small--bright" x="616" y="101" text-anchor="end">Return Value</text>
+  <text class="dg-mono" x="534" y="101" text-anchor="end">int</text>
+  <rect class="dg-plate" x="12" y="232" width="148" height="76" rx="4"/>
+  <rect class="dg-line" x="12" y="232" width="148" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="252">Custom event</text>
+  <text class="dg-title" x="22" y="268">StopHum</text>
+  <path class="dg-line dg-line--faint" d="M12 278 H160"/>
+  <path class="dg-glyph" d="M149 287 H155 L160 292 L155 297 H149 Z"/>
+  <rect class="dg-plate" x="52" y="342" width="140" height="37" rx="4"/>
+  <rect class="dg-line" x="52" y="342" width="140" height="37" rx="4"/>
+  <text class="dg-title" x="62" y="365.5">Self</text>
+  <text class="dg-mono" x="106" y="365.5">Actor</text>
+  <circle class="dg-glyph" cx="186" cy="360.5" r="4"/>
+  <rect class="dg-plate" x="312" y="232" width="320" height="149" rx="4"/>
+  <rect class="dg-line" x="312" y="232" width="320" height="149" rx="4"/>
+  <text class="dg-title" x="322" y="255">Post Event</text>
+  <text class="dg-small" x="322" y="269">Ak Gameplay Statics</text>
+  <path class="dg-line dg-line--faint" d="M312 279 H632"/>
+  <path class="dg-glyph" d="M313 288 H319 L324 293 L319 298 H313 Z"/>
+  <circle class="dg-ring" cx="318" cy="317" r="4"/>
+  <text class="dg-small dg-small--bright" x="328" y="321">Ak Event</text>
+  <text class="dg-mono" x="388" y="321">Ak Audio Event</text>
+  <rect class="dg-line dg-line--faint" x="328" y="332" width="162" height="18" rx="2"/>
+  <text class="dg-mono" x="334" y="345">SFX_IO_Generator_Stop</text>
+  <circle class="dg-glyph" cx="318" cy="365" r="4"/>
+  <text class="dg-small dg-small--bright" x="328" y="369">Actor</text>
+  <text class="dg-mono" x="370" y="369">Actor</text>
+  <path class="dg-line dg-line--bright" d="M621 288 H627 L632 293 L627 298 H621 Z"/>
+  <circle class="dg-ring" cx="626" cy="317" r="4"/>
+  <text class="dg-small dg-small--bright" x="616" y="321" text-anchor="end">Return Value</text>
+  <text class="dg-mono" x="534" y="321" text-anchor="end">int</text>
+  <circle class="dg-badge" cx="294" cy="97" r="9"/>
+  <text class="dg-badge-text" x="294" y="101" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="294" cy="145" r="9"/>
+  <text class="dg-badge-text" x="294" y="149" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="294" cy="317" r="9"/>
+  <text class="dg-badge-text" x="294" y="321" text-anchor="middle">3</text>
+</svg>

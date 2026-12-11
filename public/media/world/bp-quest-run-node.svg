@@ -1,0 +1,61 @@
+<svg viewBox="0 0 800 394" xmlns="http://www.w3.org/2000/svg">
+  <rect class="dg-line dg-line--dash" x="2" y="16" width="781" height="362" rx="4"/>
+  <text class="dg-eyebrow" x="12" y="31">Function: Run Node</text>
+  <path class="dg-line dg-line--bright" d="M183 102 C359.5 102 359.5 103 536 103"/>
+  <path class="dg-line" d="M183 126 C222 126 147 246 186 246"/>
+  <path class="dg-line" d="M505 222 C544 222 497 127 536 127"/>
+  <path class="dg-line" d="M458 352 C497 352 497 151 536 151"/>
+  <rect class="dg-plate" x="12" y="42" width="170" height="100" rx="4"/>
+  <rect class="dg-line" x="12" y="42" width="170" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="62">Function input</text>
+  <text class="dg-title" x="22" y="78">Run Node</text>
+  <path class="dg-line dg-line--faint" d="M12 88 H182"/>
+  <path class="dg-glyph" d="M171 97 H177 L182 102 L177 107 H171 Z"/>
+  <circle class="dg-glyph" cx="176" cy="126" r="4"/>
+  <text class="dg-small dg-small--bright" x="166" y="130" text-anchor="end">Node</text>
+  <text class="dg-mono" x="130" y="130" text-anchor="end">string</text>
+  <rect class="dg-plate" x="187" y="162" width="317" height="100" rx="4"/>
+  <rect class="dg-line" x="187" y="162" width="317" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="197" y="182">Pure</text>
+  <text class="dg-title" x="197" y="198">Append</text>
+  <path class="dg-line dg-line--faint" d="M187 208 H504"/>
+  <circle class="dg-ring" cx="193" cy="222" r="4"/>
+  <text class="dg-small dg-small--bright" x="203" y="226">A</text>
+  <rect class="dg-line dg-line--faint" x="229" y="213" width="159" height="18" rx="2"/>
+  <text class="dg-mono" x="235" y="226">XStartQuestNodeBySID </text>
+  <circle class="dg-glyph" cx="193" cy="246" r="4"/>
+  <text class="dg-small dg-small--bright" x="203" y="250">B</text>
+  <circle class="dg-glyph" cx="498" cy="222" r="4"/>
+  <text class="dg-small dg-small--bright" x="488" y="226" text-anchor="end">Return Value</text>
+  <rect class="dg-plate" x="187" y="292" width="270" height="76" rx="4"/>
+  <rect class="dg-line" x="187" y="292" width="270" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="197" y="312">Pure</text>
+  <text class="dg-title" x="197" y="328">Get Player Controller</text>
+  <path class="dg-line dg-line--faint" d="M187 338 H457"/>
+  <circle class="dg-ring" cx="193" cy="352" r="4"/>
+  <text class="dg-small dg-small--bright" x="203" y="356">Player Index</text>
+  <text class="dg-mono" x="285" y="356">int</text>
+  <rect class="dg-line dg-line--faint" x="312" y="343" width="20" height="18" rx="2"/>
+  <text class="dg-mono" x="318" y="356">0</text>
+  <circle class="dg-glyph" cx="451" cy="352" r="4"/>
+  <text class="dg-small dg-small--bright" x="441" y="356" text-anchor="end">Return Value</text>
+  <rect class="dg-plate" x="537" y="42" width="236" height="125" rx="4"/>
+  <rect class="dg-line" x="537" y="42" width="236" height="125" rx="4"/>
+  <text class="dg-title" x="547" y="65">Execute Console Command</text>
+  <text class="dg-small" x="547" y="79">Kismet System Library</text>
+  <path class="dg-line dg-line--faint" d="M537 89 H773"/>
+  <path class="dg-glyph" d="M538 98 H544 L549 103 L544 108 H538 Z"/>
+  <circle class="dg-glyph" cx="543" cy="127" r="4"/>
+  <text class="dg-small dg-small--bright" x="553" y="131">Command</text>
+  <text class="dg-mono" x="608" y="131">string</text>
+  <circle class="dg-glyph" cx="543" cy="151" r="4"/>
+  <text class="dg-small dg-small--bright" x="553" y="155">Specific Player</text>
+  <text class="dg-mono" x="648" y="155">Player Controller</text>
+  <path class="dg-line dg-line--bright" d="M762 98 H768 L773 103 L768 108 H762 Z"/>
+  <circle class="dg-badge" cx="194" cy="148" r="9"/>
+  <text class="dg-badge-text" x="194" y="152" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="405" cy="222" r="9"/>
+  <text class="dg-badge-text" x="405" y="226" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="519" cy="151" r="9"/>
+  <text class="dg-badge-text" x="519" y="155" text-anchor="middle">3</text>
+</svg>

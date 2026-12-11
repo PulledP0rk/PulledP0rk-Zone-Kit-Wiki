@@ -1,0 +1,1 @@
+{"id":"QuickSaveVariables","family":null,"files":1,"paths":["QuickSaveVariables.cfg"],"bytes":195,"entries":1,"named":true,"entryNames":["DefaultConfig"],"parents":[],"refurls":[],"keys":[{"path":"DefaultConfig","n":1,"files":1,"structs":1},{"path":"DefaultConfig.QuickSaveOverwriteTime","n":1,"files":1,"kinds":{"int":1},"min":300,"max":300,"distinct":1,"values":[["300",1]]}]}

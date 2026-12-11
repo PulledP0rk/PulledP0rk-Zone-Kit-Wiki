@@ -1,0 +1,22 @@
+{
+  "out": "public/media/packaging/bp-guide-saves-save-settings.svg",
+  "nodes": [
+    { "id": "fe", "kind": "input", "title": "Set Inspect Key", "x": 0, "y": 0, "out": [{ "id": "then", "exec": true },{ "id": "k", "name": "Key", "type": "Key" }] },
+    { "id": "ls", "kind": "call", "title": "Load Settings", "x": 190, "y": 0, "in": [{ "id": "in", "exec": true }], "out": [{ "id": "then", "exec": true },{ "id": "s", "name": "Settings", "type": "BP_MyMod_Settings" }] },
+    { "id": "sk", "kind": "set", "title": "Inspect Key", "x": 420, "y": 0, "in": [{ "id": "in", "exec": true },{ "id": "t", "name": "Target", "type": "BP_MyMod_Settings" },{ "id": "v", "name": "Inspect Key", "type": "Key" }], "out": [{ "id": "then", "exec": true },{ "id": "o", "type": "Key" }] },
+    { "id": "sg", "kind": "call", "title": "Save Game to Slot", "subtitle": "Gameplay Statics", "x": 300, "y": 170, "in": [{ "id": "in", "exec": true },{ "id": "so", "name": "Save Game Object", "type": "Save Game" },{ "id": "sn", "name": "Slot Name", "type": "string", "value": "MyMod_Settings" },{ "id": "ui", "name": "User Index", "type": "int", "value": "0" }], "out": [{ "id": "then", "exec": true },{ "id": "rv", "name": "Return Value", "type": "bool" }] }
+  ],
+  "links": [
+    ["fe.then", "ls.in"],
+    ["ls.then", "sk.in"],
+    ["ls.s", "sk.t"],
+    ["fe.k", "sk.v"],
+    ["sk.then", "sg.in"],
+    ["ls.s", "sg.so"]
+  ],
+  "badges": [
+    { "n": 1, "at": "ls" },
+    { "n": 2, "at": "sk" },
+    { "n": 3, "at": "sg.sn" }
+  ]
+}

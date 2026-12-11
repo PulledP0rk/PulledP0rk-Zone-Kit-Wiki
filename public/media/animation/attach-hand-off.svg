@@ -1,0 +1,50 @@
+<svg viewBox="0 0 800 330" xmlns="http://www.w3.org/2000/svg">
+  <!-- what plays -->
+  <text class="dg-eyebrow" x="100" y="26">The pair in AttachingBySID[part] plays</text>
+
+  <!-- the track, with the direction of travel -->
+  <path class="dg-line" d="M100 64 H700"/>
+  <path class="dg-line dg-line--bright" d="M197 59 l5 5 -5 5"/>
+  <path class="dg-line dg-line--bright" d="M397 59 l5 5 -5 5"/>
+  <path class="dg-line dg-line--bright" d="M597 59 l5 5 -5 5"/>
+
+  <!-- the four moments; the hand-off is the live one -->
+  <circle class="dg-ring" cx="100" cy="64" r="5.5"/>
+  <circle class="dg-ring" cx="300" cy="64" r="5.5"/>
+  <circle class="dg-disc" cx="500" cy="64" r="5.5"/>
+  <circle class="dg-ring" cx="700" cy="64" r="5.5"/>
+
+  <text class="dg-mono" x="100" y="94" text-anchor="middle">01</text>
+  <text class="dg-title" x="100" y="116" text-anchor="middle">Fitted, hidden</text>
+  <text class="dg-body" x="100" y="136" text-anchor="middle">The part is fitted in</text>
+  <text class="dg-body" x="100" y="152" text-anchor="middle">the data and built on</text>
+  <text class="dg-body" x="100" y="168" text-anchor="middle">the weapon, hidden.</text>
+
+  <text class="dg-mono" x="300" y="94" text-anchor="middle">02</text>
+  <text class="dg-title" x="300" y="116" text-anchor="middle">In the hand</text>
+  <text class="dg-body" x="300" y="136" text-anchor="middle">An AttachItem notify</text>
+  <text class="dg-body" x="300" y="152" text-anchor="middle">puts a copy of the part</text>
+  <text class="dg-body" x="300" y="168" text-anchor="middle">on the bone jnt_l_weapon.</text>
+
+  <text class="dg-mono" x="500" y="94" text-anchor="middle">03</text>
+  <text class="dg-title" x="500" y="116" text-anchor="middle">On the weapon</text>
+  <text class="dg-body" x="500" y="136" text-anchor="middle">A second AttachItem</text>
+  <text class="dg-body" x="500" y="152" text-anchor="middle">removes the copy, shows</text>
+  <text class="dg-body" x="500" y="168" text-anchor="middle">the part at its socket</text>
+  <text class="dg-body" x="500" y="184" text-anchor="middle">and finishes the fit.</text>
+
+  <text class="dg-mono" x="700" y="94" text-anchor="middle">04</text>
+  <text class="dg-title" x="700" y="116" text-anchor="middle">Blend out</text>
+  <text class="dg-body" x="700" y="136" text-anchor="middle">The arms montage</text>
+  <text class="dg-body" x="700" y="152" text-anchor="middle">blends out. Only now</text>
+  <text class="dg-body" x="700" y="168" text-anchor="middle">can the player act.</text>
+
+  <!-- where the notifies are -->
+  <path class="dg-line dg-line--faint" d="M210.5 202 v6.5 H589.5 v-6.5"/>
+  <text class="dg-eyebrow" x="400" y="230" text-anchor="middle">Notifies on the arms montage</text>
+
+  <!-- what goes wrong -->
+  <path class="dg-line dg-line--dash" d="M100 262 H700"/>
+  <text class="dg-small dg-small--bright" x="100" y="288">No entry for the part: nothing plays, and the part stays hidden on the weapon.</text>
+  <text class="dg-small dg-small--bright" x="100" y="310">An entry with empty clips: the part shows at once, but nothing blends out and the player is stuck.</text>
+</svg>

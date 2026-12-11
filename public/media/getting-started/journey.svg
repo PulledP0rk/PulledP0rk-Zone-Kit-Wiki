@@ -1,0 +1,51 @@
+<svg viewBox="0 0 800 240" xmlns="http://www.w3.org/2000/svg">
+  <!-- the loop from Test back to Edit -->
+  <path class="dg-line dg-line--dash" d="M240 84 C240 36 80 36 80 76"/>
+  <path class="dg-arrow" d="M80 85 l-4.5 -9 h9 z"/>
+  <text class="dg-eyebrow" x="160" y="32" text-anchor="middle">Repeat until it works</text>
+
+  <!-- the track, with the direction of travel -->
+  <path class="dg-line" d="M80 96 H720"/>
+  <path class="dg-line dg-line--bright" d="M157 91 l5 5 -5 5"/>
+  <path class="dg-line dg-line--bright" d="M317 91 l5 5 -5 5"/>
+  <path class="dg-line dg-line--bright" d="M477 91 l5 5 -5 5"/>
+  <path class="dg-line dg-line--bright" d="M637 91 l5 5 -5 5"/>
+
+  <!-- the five stations; the last one is the live one -->
+  <circle class="dg-ring" cx="80" cy="96" r="5.5"/>
+  <circle class="dg-ring" cx="240" cy="96" r="5.5"/>
+  <circle class="dg-ring" cx="400" cy="96" r="5.5"/>
+  <circle class="dg-ring" cx="560" cy="96" r="5.5"/>
+  <circle class="dg-disc" cx="720" cy="96" r="5.5"/>
+
+  <text class="dg-mono" x="80" y="126" text-anchor="middle">01</text>
+  <text class="dg-title" x="80" y="148" text-anchor="middle">Edit</text>
+  <text class="dg-body" x="80" y="168" text-anchor="middle">Change files in</text>
+  <text class="dg-body" x="80" y="184" text-anchor="middle">your mod's folder</text>
+
+  <text class="dg-mono" x="240" y="126" text-anchor="middle">02</text>
+  <text class="dg-title" x="240" y="148" text-anchor="middle">Test</text>
+  <text class="dg-body" x="240" y="168" text-anchor="middle">Press Play inside</text>
+  <text class="dg-body" x="240" y="184" text-anchor="middle">the editor</text>
+
+  <text class="dg-mono" x="400" y="126" text-anchor="middle">03</text>
+  <text class="dg-title" x="400" y="148" text-anchor="middle">Package</text>
+  <text class="dg-body" x="400" y="168" text-anchor="middle">The kit packs the</text>
+  <text class="dg-body" x="400" y="184" text-anchor="middle">mod for the game</text>
+
+  <text class="dg-mono" x="560" y="126" text-anchor="middle">04</text>
+  <text class="dg-title" x="560" y="148" text-anchor="middle">Upload</text>
+  <text class="dg-body" x="560" y="168" text-anchor="middle">Steam Workshop or</text>
+  <text class="dg-body" x="560" y="184" text-anchor="middle">mod.io, as Private</text>
+
+  <text class="dg-mono" x="720" y="126" text-anchor="middle">05</text>
+  <text class="dg-title" x="720" y="148" text-anchor="middle">Play</text>
+  <text class="dg-body" x="720" y="168" text-anchor="middle">Subscribe, then start</text>
+  <text class="dg-body" x="720" y="184" text-anchor="middle">the real game</text>
+
+  <!-- where each step happens -->
+  <path class="dg-line dg-line--faint" d="M10.5 204 v6.5 H470.5 v-6.5"/>
+  <text class="dg-eyebrow" x="240" y="230" text-anchor="middle">Inside the Zone Kit</text>
+  <path class="dg-line dg-line--faint" d="M490.5 204 v6.5 H789.5 v-6.5"/>
+  <text class="dg-eyebrow" x="640" y="230" text-anchor="middle">Outside it</text>
+</svg>

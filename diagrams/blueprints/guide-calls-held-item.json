@@ -1,0 +1,22 @@
+{
+  "out": "public/media/blueprints/bp-guide-calls-held-item.svg",
+  "nodes": [
+    { "id": "ev", "kind": "custom", "title": "LogHeldItem", "x": 0, "y": 0, "out": [{ "id": "then", "exec": true }] },
+    { "id": "gd", "kind": "call", "title": "Get Player Item in Hands Data", "subtitle": "Cpp Mediator", "x": 170, "y": 0, "in": [{ "id": "in", "exec": true }], "out": [{ "id": "then", "exec": true },{ "id": "rv", "name": "Return Value", "type": "PlayerItemInHandsData" }] },
+    { "id": "bk", "kind": "pure", "title": "Break PlayerItemInHandsData", "x": 0, "y": 140, "in": [{ "id": "s", "name": "Player Item in Hands Data" }], "out": [{ "id": "eq", "name": "Main Hand Equipment Type", "type": "EMainHandEquipmentType" },{ "id": "id", "name": "Main Hand Item Prototype ID", "type": "string" }] },
+    { "id": "ap", "kind": "pure", "title": "Append", "x": 150, "y": 290, "in": [{ "id": "a", "name": "A", "type": "string", "value": "[MyMod] held " },{ "id": "b", "name": "B", "type": "string" }], "out": [{ "id": "rv", "name": "Return Value", "type": "string" }] },
+    { "id": "ps", "kind": "call", "title": "Print String", "subtitle": "Kismet System Library", "x": 600, "y": 0, "in": [{ "id": "in", "exec": true },{ "id": "s", "name": "In String", "type": "string" }], "out": [{ "id": "then", "exec": true }] }
+  ],
+  "links": [
+    ["ev.then", "gd.in"],
+    ["gd.rv", "bk.s"],
+    ["bk.id", "ap.b"],
+    ["gd.then", "ps.in"],
+    ["ap.rv", "ps.s"]
+  ],
+  "badges": [
+    { "n": 1, "at": "gd" },
+    { "n": 2, "at": "bk.eq" },
+    { "n": 3, "at": "bk.id" }
+  ]
+}

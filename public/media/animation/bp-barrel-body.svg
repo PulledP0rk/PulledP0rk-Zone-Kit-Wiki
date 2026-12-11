@@ -1,0 +1,60 @@
+<svg viewBox="0 0 800 248" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line dg-line--bright" d="M269 59 C375 59 375 59 481 59"/>
+  <path class="dg-line" d="M269 107 C308 107 242 192 281 192"/>
+  <path class="dg-line" d="M452 192 C491 192 442 83 481 83"/>
+  <path class="dg-line dg-line--bright" d="M634 59 C673 59 602 72 641 72"/>
+  <path class="dg-line" d="M452 216 C546.5 216 546.5 96 641 96"/>
+  <rect class="dg-plate" x="12" y="12" width="256" height="111" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="256" height="111" rx="4"/>
+  <text class="dg-title" x="22" y="35">Cast To StaticMeshComponent</text>
+  <path class="dg-line dg-line--faint" d="M12 45 H268"/>
+  <path class="dg-line dg-line--bright" d="M13 54 H19 L24 59 L19 64 H13 Z"/>
+  <circle class="dg-ring" cx="18" cy="83" r="4"/>
+  <text class="dg-small dg-small--bright" x="28" y="87">Object</text>
+  <path class="dg-glyph" d="M257 54 H263 L268 59 L263 64 H257 Z"/>
+  <path class="dg-line dg-line--bright" d="M257 78 H263 L268 83 L263 88 H257 Z"/>
+  <text class="dg-small dg-small--bright" x="252" y="87" text-anchor="end">Cast Failed</text>
+  <circle class="dg-glyph" cx="262" cy="107" r="4"/>
+  <text class="dg-small dg-small--bright" x="252" y="111" text-anchor="end">As Static Mesh Component</text>
+  <rect class="dg-plate" x="282" y="132" width="169" height="100" rx="4"/>
+  <rect class="dg-line" x="282" y="132" width="169" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="292" y="152">Pure</text>
+  <text class="dg-title" x="292" y="168">Find Barrel Offset</text>
+  <path class="dg-line dg-line--faint" d="M282 178 H451"/>
+  <circle class="dg-glyph" cx="288" cy="192" r="4"/>
+  <text class="dg-small dg-small--bright" x="298" y="196">Part</text>
+  <circle class="dg-glyph" cx="445" cy="192" r="4"/>
+  <text class="dg-small dg-small--bright" x="435" y="196" text-anchor="end">Found</text>
+  <text class="dg-mono" x="393" y="196" text-anchor="end">bool</text>
+  <circle class="dg-glyph" cx="445" cy="216" r="4"/>
+  <text class="dg-small dg-small--bright" x="435" y="220" text-anchor="end">Offset</text>
+  <text class="dg-mono" x="387" y="220" text-anchor="end">Vector</text>
+  <rect class="dg-plate" x="482" y="12" width="151" height="87" rx="4"/>
+  <rect class="dg-line" x="482" y="12" width="151" height="87" rx="4"/>
+  <text class="dg-title" x="492" y="35">Branch</text>
+  <path class="dg-line dg-line--faint" d="M482 45 H633"/>
+  <path class="dg-glyph" d="M483 54 H489 L494 59 L489 64 H483 Z"/>
+  <circle class="dg-glyph" cx="488" cy="83" r="4"/>
+  <text class="dg-small dg-small--bright" x="498" y="87">Condition</text>
+  <path class="dg-glyph" d="M622 54 H628 L633 59 L628 64 H622 Z"/>
+  <text class="dg-small dg-small--bright" x="617" y="63" text-anchor="end">True</text>
+  <path class="dg-line dg-line--bright" d="M622 78 H628 L633 83 L628 88 H622 Z"/>
+  <text class="dg-small dg-small--bright" x="617" y="87" text-anchor="end">False</text>
+  <rect class="dg-plate" x="642" y="12" width="140" height="100" rx="4"/>
+  <rect class="dg-line" x="642" y="12" width="140" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="652" y="32">Set</text>
+  <text class="dg-title" x="652" y="48">Muzzle Offset</text>
+  <path class="dg-line dg-line--faint" d="M642 58 H782"/>
+  <path class="dg-glyph" d="M643 67 H649 L654 72 L649 77 H643 Z"/>
+  <circle class="dg-glyph" cx="648" cy="96" r="4"/>
+  <text class="dg-small dg-small--bright" x="658" y="100">Muzzle Offset</text>
+  <path class="dg-line dg-line--bright" d="M771 67 H777 L782 72 L777 77 H771 Z"/>
+  <circle class="dg-badge" cx="264" cy="10" r="9"/>
+  <text class="dg-badge-text" x="264" y="14" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="447" cy="130" r="9"/>
+  <text class="dg-badge-text" x="447" y="134" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="778" cy="10" r="9"/>
+  <text class="dg-badge-text" x="778" y="14" text-anchor="middle">3</text>
+  <text class="dg-small" x="12" y="148">Exec from Loop Body,</text>
+  <text class="dg-small" x="12" y="164">Object from Array Element.</text>
+</svg>

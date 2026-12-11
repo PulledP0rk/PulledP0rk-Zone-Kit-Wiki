@@ -1,0 +1,26 @@
+{
+  "out": "public/media/animation/bp-fp-anim-find.svg",
+  "nodes": [
+    { "id": "fn", "kind": "input", "title": "Find Anim Instances", "x": 0, "y": 0,
+      "out": [{ "id": "then", "exec": true }] },
+    { "id": "p1", "kind": "get", "title": "Pawn", "width": 64, "x": 0, "y": 118, "out": [{ "id": "v" }] },
+    { "id": "mesh", "kind": "get", "title": "Mesh", "x": 72, "y": 100,
+      "in": [{ "id": "t", "name": "Target" }], "out": [{ "id": "v", "name": "Mesh" }] },
+    { "id": "ai1", "kind": "pure", "title": "Get Anim Instance", "x": 222, "y": 100,
+      "in": [{ "id": "t", "name": "Target" }], "out": [{ "id": "rv", "name": "Return Value" }] },
+    { "id": "set1", "kind": "set", "title": "Arms Anim", "x": 410, "y": 0,
+      "in": [{ "id": "in", "exec": true }, { "id": "v", "name": "Arms Anim" }], "out": [{ "id": "then", "exec": true }] },
+    { "id": "p2", "kind": "get", "title": "Pawn", "width": 64, "x": 0, "y": 238, "out": [{ "id": "v" }] },
+    { "id": "wmc", "kind": "pure", "title": "Get Weapon In Hands Mesh Component", "width": 332, "x": 72, "y": 220,
+      "in": [{ "id": "t", "name": "Target" }], "out": [{ "id": "rv", "name": "Return Value", "type": "Skeletal Mesh Component" }] },
+    { "id": "ai2", "kind": "pure", "title": "Get Anim Instance", "x": 412, "y": 220,
+      "in": [{ "id": "t", "name": "Target" }], "out": [{ "id": "rv", "name": "Return Value" }] },
+    { "id": "set2", "kind": "set", "title": "Weapon Anim", "x": 606, "y": 0,
+      "in": [{ "id": "in", "exec": true }, { "id": "v", "name": "Weapon Anim" }], "out": [{ "id": "then", "exec": true }] }
+  ],
+  "links": [
+    ["fn.then", "set1.in"], ["p1.v", "mesh.t"], ["mesh.v", "ai1.t"], ["ai1.rv", "set1.v"],
+    ["set1.then", "set2.in"], ["p2.v", "wmc.t"], ["wmc.rv", "ai2.t"], ["ai2.rv", "set2.v"]
+  ],
+  "badges": [{ "n": 1, "at": "mesh" }, { "n": 2, "at": "set1" }, { "n": 3, "at": "wmc" }, { "n": 4, "at": "set2" }]
+}

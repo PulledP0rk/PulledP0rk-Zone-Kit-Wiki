@@ -1,0 +1,27 @@
+{
+  "out": "public/media/audio/bp-sound-at-location.svg",
+  "nodes": [
+    { "id": "ev", "kind": "custom", "title": "PlayOpenSound", "x": 0, "y": 0,
+      "out": [{ "id": "then", "exec": true }] },
+    { "id": "loc", "kind": "pure", "title": "Get Actor Location", "x": 0, "y": 150,
+      "in": [{ "id": "t", "name": "Target", "value": "self" }],
+      "out": [{ "id": "rv", "name": "Return Value", "type": "Vector" }] },
+    { "id": "post", "kind": "call", "title": "Post Event At Location", "subtitle": "Ak Gameplay Statics", "x": 330, "y": 0,
+      "in": [
+        { "id": "in", "exec": true },
+        { "id": "ev", "name": "Ak Event", "type": "Ak Audio Event", "value": "SFX_IO_BunkerDoor_01_Open" },
+        { "id": "loc", "name": "Location", "type": "Vector" },
+        { "id": "rot", "name": "Orientation", "type": "Rotator" }
+      ],
+      "out": [{ "id": "then", "exec": true }, { "id": "rv", "name": "Return Value", "type": "int" }] }
+  ],
+  "links": [
+    ["ev.then", "post.in"],
+    ["loc.rv", "post.loc"]
+  ],
+  "badges": [
+    { "n": 1, "at": "post.ev" },
+    { "n": 2, "at": "post.loc" },
+    { "n": 3, "at": "post.rv" }
+  ]
+}

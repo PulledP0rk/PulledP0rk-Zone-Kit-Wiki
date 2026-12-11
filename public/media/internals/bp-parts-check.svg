@@ -1,0 +1,72 @@
+<svg viewBox="0 0 800 302" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line dg-line--bright" d="M183 72 C222 72 184 59 223 59"/>
+  <path class="dg-line" d="M97 122.5 C138 122.5 -30 246 11 246"/>
+  <path class="dg-line" d="M230 246 C269 246 184 83 223 83"/>
+  <path class="dg-line dg-line--bright" d="M376 59 C415 59 343 59 382 59"/>
+  <path class="dg-line" d="M363 160.5 C402 160.5 343 83 382 83"/>
+  <path class="dg-line dg-line--bright" d="M611 59 C650 59 578 72 617 72"/>
+  <rect class="dg-plate" x="12" y="12" width="170" height="76" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="170" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="32">Function input</text>
+  <text class="dg-title" x="22" y="48">Check Build</text>
+  <path class="dg-line dg-line--faint" d="M12 58 H182"/>
+  <path class="dg-glyph" d="M171 67 H177 L182 72 L177 77 H171 Z"/>
+  <rect class="dg-plate" x="12" y="104" width="84" height="37" rx="4"/>
+  <rect class="dg-line" x="12" y="104" width="84" height="37" rx="4"/>
+  <text class="dg-title" x="22" y="127.5">Parts</text>
+  <circle class="dg-glyph" cx="90" cy="122.5" r="4"/>
+  <rect class="dg-plate" x="12" y="172" width="217" height="114" rx="4"/>
+  <rect class="dg-line" x="12" y="172" width="217" height="114" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="192">Pure</text>
+  <text class="dg-title" x="22" y="208">CONTAINS</text>
+  <text class="dg-small" x="22" y="222">Contains Item (array)</text>
+  <path class="dg-line dg-line--faint" d="M12 232 H229"/>
+  <circle class="dg-glyph" cx="18" cy="246" r="4"/>
+  <text class="dg-small dg-small--bright" x="28" y="250">Target Array</text>
+  <circle class="dg-ring" cx="18" cy="270" r="4"/>
+  <text class="dg-small dg-small--bright" x="28" y="274">Item to Find</text>
+  <rect class="dg-line dg-line--faint" x="115" y="261" width="91" height="18" rx="2"/>
+  <text class="dg-mono" x="121" y="274">SM_BadStock</text>
+  <circle class="dg-glyph" cx="223" cy="246" r="4"/>
+  <text class="dg-small dg-small--bright" x="213" y="250" text-anchor="end">Return Value</text>
+  <rect class="dg-plate" x="224" y="12" width="151" height="87" rx="4"/>
+  <rect class="dg-line" x="224" y="12" width="151" height="87" rx="4"/>
+  <text class="dg-title" x="234" y="35">Branch</text>
+  <path class="dg-line dg-line--faint" d="M224 45 H375"/>
+  <path class="dg-glyph" d="M225 54 H231 L236 59 L231 64 H225 Z"/>
+  <circle class="dg-glyph" cx="230" cy="83" r="4"/>
+  <text class="dg-small dg-small--bright" x="240" y="87">Condition</text>
+  <path class="dg-glyph" d="M364 54 H370 L375 59 L370 64 H364 Z"/>
+  <text class="dg-small dg-small--bright" x="359" y="63" text-anchor="end">True</text>
+  <path class="dg-line dg-line--bright" d="M364 78 H370 L375 83 L370 88 H364 Z"/>
+  <text class="dg-small dg-small--bright" x="359" y="87" text-anchor="end">False</text>
+  <rect class="dg-plate" x="298" y="142" width="64" height="37" rx="4"/>
+  <rect class="dg-line" x="298" y="142" width="64" height="37" rx="4"/>
+  <text class="dg-title" x="308" y="165.5">Pawn</text>
+  <circle class="dg-glyph" cx="356" cy="160.5" r="4"/>
+  <rect class="dg-plate" x="383" y="12" width="227" height="87" rx="4"/>
+  <rect class="dg-line" x="383" y="12" width="227" height="87" rx="4"/>
+  <text class="dg-title" x="393" y="35">Remove Weapon From Hands</text>
+  <path class="dg-line dg-line--faint" d="M383 45 H610"/>
+  <path class="dg-glyph" d="M384 54 H390 L395 59 L390 64 H384 Z"/>
+  <circle class="dg-glyph" cx="389" cy="83" r="4"/>
+  <text class="dg-small dg-small--bright" x="399" y="87">Target</text>
+  <path class="dg-glyph" d="M599 54 H605 L610 59 L605 64 H599 Z"/>
+  <rect class="dg-plate" x="618" y="12" width="168" height="100" rx="4"/>
+  <rect class="dg-line" x="618" y="12" width="168" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="628" y="32">Set</text>
+  <text class="dg-title" x="628" y="48">Put Away Pending</text>
+  <path class="dg-line dg-line--faint" d="M618 58 H786"/>
+  <path class="dg-glyph" d="M619 67 H625 L630 72 L625 77 H619 Z"/>
+  <circle class="dg-ring" cx="624" cy="96" r="4"/>
+  <text class="dg-small dg-small--bright" x="634" y="100">Put Away Pending</text>
+  <rect class="dg-line dg-line--faint" x="748" y="87" width="41" height="18" rx="2"/>
+  <text class="dg-mono" x="754" y="100">true</text>
+  <path class="dg-line dg-line--bright" d="M775 67 H781 L786 72 L781 77 H775 Z"/>
+  <circle class="dg-badge" cx="225" cy="170" r="9"/>
+  <text class="dg-badge-text" x="225" y="174" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="606" cy="10" r="9"/>
+  <text class="dg-badge-text" x="606" y="14" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="782" cy="10" r="9"/>
+  <text class="dg-badge-text" x="782" y="14" text-anchor="middle">3</text>
+</svg>

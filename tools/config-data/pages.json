@@ -1,0 +1,234 @@
+{
+  "about": "Which Config Data page covers which census unit. The build does not read this: it is the working plan the pages were written from, and 'node tools/config-data/plan.mjs' checks it against the census (every unit on exactly one page). A pattern ending in * takes every unit that starts with it and has no further slash.",
+  "pages": [
+    {
+      "slug": "file-format",
+      "order": 10,
+      "title": "The config file format",
+      "units": ["ref/refs"]
+    },
+    {
+      "slug": "loading-and-patching",
+      "order": 20,
+      "title": "Loading and patching",
+      "units": ["BrokenConfigWhiteList", "BrokenGameDataManagerConstants", "CookedMapsList"]
+    },
+    {
+      "slug": "core-variables",
+      "order": 30,
+      "title": "Core variables and difficulty",
+      "units": ["CoreVariables", "CoreVariablesCustom", "DifficultyPrototypes"]
+    },
+    {
+      "slug": "settings-and-input",
+      "order": 35,
+      "title": "Settings, input and saves",
+      "units": [
+        "SettingsVariables*", "InputManagerConstants", "InputMappingContextPrototypes", "KeyboardLayoutPresets/*",
+        "CameraManagerConstants", "GameLoadingVariables", "SaveLoadVariables", "AutoSaveVariables", "QuickSaveVariables",
+        "WaterVariables", "AssetLibrary", "LevelStreamingPrototypes", "AnimationBudgetPrototypes"
+      ]
+    },
+    {
+      "slug": "items",
+      "order": 40,
+      "title": "Items",
+      "units": [
+        "ItemPrototypes", "ItemPrototypes/AmmoPrototypes", "ItemPrototypes/ConsumablePrototypes", "ItemPrototypes/GrenadePrototypes",
+        "ItemPrototypes/DetectorPrototypes", "ItemPrototypes/BinocularsPrototypes", "ItemPrototypes/NightVisionGogglesPrototypes",
+        "ItemPrototypes/MoneyPrototypes", "ItemPrototypes/MutantLootPrototypes", "ItemPrototypes/KeyItemPrototypes",
+        "ItemPrototypes/QuestItemPrototypes", "ItemPrototypes/GDItemPrototypes", "BackpackPrototypes", "BackpackAttachPrototypes",
+        "BoltPrototypes", "PassiveDetectorPrototypes", "NotePrototypes"
+      ]
+    },
+    {
+      "slug": "weapons",
+      "order": 50,
+      "title": "Weapons",
+      "units": [
+        "ItemPrototypes/WeaponPrototypes", "WeaponData/WeaponGeneralSetupPrototypes", "WeaponData/CharacterWeaponSettingsPrototypes",
+        "WeaponData/CharacterWeaponSettingsPrototypes/PlayerWeaponSettingsPrototypes",
+        "WeaponData/CharacterWeaponSettingsPrototypes/NPCWeaponSettingsPrototypes", "WeaponData/WeaponAttributesPrototypes",
+        "WeaponData/WeaponAttributesPrototypes/PlayerWeaponAttributesPrototypes",
+        "WeaponData/WeaponAttributesPrototypes/NPCWeaponAttributesPrototypes", "MeleeWeaponPrototypes", "ProjectilePrototypes",
+        "ExplosionPrototypes", "AimAssistConePrototypes", "AimAssistPresetPrototypes", "AimAssistWeightsPrototypes",
+        "ObjAimAssistParamsPrototypes", "CameraShakePrototypes", "CameraShakeGroupPrototypes"
+      ]
+    },
+    {
+      "slug": "attachments-and-upgrades",
+      "order": 55,
+      "title": "Attachments and upgrades",
+      "units": ["ItemPrototypes/AttachPrototypes", "UpgradePrototypes", "ItemPrototypes/BlueprintPrototypes"]
+    },
+    {
+      "slug": "armor-and-artifacts",
+      "order": 60,
+      "title": "Armor and artifacts",
+      "units": ["ItemPrototypes/ArmorPrototypes", "ItemPrototypes/ArtifactPrototypes", "ArtifactPrototypes/QuestArtifactPrototypes"]
+    },
+    {
+      "slug": "effects",
+      "order": 65,
+      "title": "Effects and damage",
+      "units": [
+        "EffectPrototypes", "EffectSourcePriorityPrototypes", "ObjEffectMaxParamsPrototypes", "DamageSourcePrototypes",
+        "PostEffectProcessorPrototypes", "PostProcessMaterialPrototypes", "PostProcessParamPrototypes",
+        "BoolProviderPrototypes", "BoolProviderPrototypes/*", "FloatProviderPrototypes", "FloatProviderPrototypes/*"
+      ]
+    },
+    {
+      "slug": "player",
+      "order": 70,
+      "title": "The player character",
+      "units": [
+        "ObjPrototypes", "ObjWeightParamsPrototypes", "ObjSleepParamsPrototypes", "ObjHoldBreathParamsPrototypes",
+        "ObjCrouchParamsPrototypes", "ObjBinocularsParamsPrototypes", "ObjOnHitParamsPrototypes", "ObjWeatherParamsPrototypes",
+        "ObjCustomAbilityDialogPrototypes", "FlashlightPrototypes"
+      ]
+    },
+    {
+      "slug": "npcs",
+      "order": 75,
+      "title": "NPCs and factions",
+      "units": [
+        "NPCPrototypes", "ObjPrototypes/GeneralNPCObjPrototypes", "ObjPrototypes/QuestObjPrototypes", "ObjPrototypes/TestNPCObjPrototypes",
+        "ObjPrototypes/Faust", "ObjPrototypes/Granit", "ObjPrototypes/Korshunov", "ObjPrototypes/Scar", "ObjPrototypes/Strelok",
+        "ObjPrototypes/Supersoldier", "NPCNames", "NPCNeedsPresetPrototypes", "NPCNightVisionSetupPrototypes", "NPCSpawnerPrototypes",
+        "DailySchedulePrototypes", "VoiceModulatorPrototypes", "CorpsePrototypes", "CorpseClueStashPrototypes", "RelationPrototypes",
+        "FactionPrototypes", "FactionActionRestrictionPrototypes", "AbilityPrototypes", "AbilityPrototypes/HumanAbilities",
+        "AbilityPrototypes/FaustAbilities", "AbilityPrototypes/KorshunovAbilities", "AbilityPrototypes/StrelokAbilities"
+      ]
+    },
+    {
+      "slug": "mutants",
+      "order": 80,
+      "title": "Mutants",
+      "units": [
+        "ObjPrototypes/MutantBase", "ObjPrototypes/AshyBloodsucker", "ObjPrototypes/BlindDog", "ObjPrototypes/Bloodsucker",
+        "ObjPrototypes/Boar", "ObjPrototypes/BoggyFlesh", "ObjPrototypes/Burer", "ObjPrototypes/Cat", "ObjPrototypes/Chimera",
+        "ObjPrototypes/Controller", "ObjPrototypes/Deer", "ObjPrototypes/Flesh", "ObjPrototypes/HelmedBoar",
+        "ObjPrototypes/MoldyBlindDog", "ObjPrototypes/Poltergeist", "ObjPrototypes/PorcupineBoar", "ObjPrototypes/PrologueBloodsucker",
+        "ObjPrototypes/PseudoDog", "ObjPrototypes/Pseudogiant", "ObjPrototypes/RatSwarm", "ObjPrototypes/Snork", "ObjPrototypes/Tushkan",
+        "AbilityPrototypes/AshyBloodsuckerAbilities", "AbilityPrototypes/BlindDogAbilities", "AbilityPrototypes/BloodsuckerAbilities",
+        "AbilityPrototypes/BoarAbilities", "AbilityPrototypes/BoggyFleshAbilities", "AbilityPrototypes/BurerAbilities",
+        "AbilityPrototypes/CatAbilities", "AbilityPrototypes/ChimeraAbilities", "AbilityPrototypes/ControllerAbilities",
+        "AbilityPrototypes/DeerAbilities", "AbilityPrototypes/FleshAbilities", "AbilityPrototypes/HelmedBoarAbilities",
+        "AbilityPrototypes/MoldyBlindDogAbilities", "AbilityPrototypes/PoltergeistAbilities", "AbilityPrototypes/PorcupineBoarAbilities",
+        "AbilityPrototypes/PrologueBloodsuckerAbilities", "AbilityPrototypes/PseudoDogAbilities", "AbilityPrototypes/PseudogiantAbilities",
+        "AbilityPrototypes/SnorkAbilities", "AbilityPrototypes/TushkanAbilities"
+      ]
+    },
+    {
+      "slug": "ai",
+      "order": 85,
+      "title": "AI and combat",
+      "units": [
+        "AIGlobals", "AIPrototypes/*", "CoverEvaluatorPrototypes", "EnemyEvaluatorPrototypes", "SmartCoverPrototypes",
+        "CombatSynchronizationPrototypes"
+      ]
+    },
+    {
+      "slug": "appearance",
+      "order": 90,
+      "title": "Meshes and character appearance",
+      "units": [
+        "MeshPrototypes", "MeshGeneratorPrototypes", "MeshGeneratorPrototypes/*",
+        "MeshGeneratorPrototypes/SettingsMeshGeneratorPrototypes/LR_MeshGeneratorPrototypes", "BodyMeshPrototypes",
+        "BodyMeshPrototypes/AttachMeshPrototypes", "BodyMeshSimulatePhysicsPrototypes", "GroomGeneratorPrototypes",
+        "GroomBlockingMappingPrototypes", "FaceBlockingBlendMaskPrototypes"
+      ]
+    },
+    {
+      "slug": "loot-and-trade",
+      "order": 95,
+      "title": "Loot, stashes and trade",
+      "units": [
+        "ItemGeneratorPrototypes", "ItemGeneratorPrototypes/BenchmarkItemGeneratorPrototypes",
+        "ItemGeneratorPrototypes/DebugItemGeneratorPrototypes", "ItemGeneratorPrototypes/DynamicItemGenerator",
+        "ItemGeneratorPrototypes/Gamepass_ItemGenerators", "ItemGeneratorPrototypes/QuestItemGeneratorPrototypes",
+        "ItemGeneratorPrototypes/QuestRewardsPrototype", "ItemGeneratorPrototypes/QuestRewardsPrototypes/*",
+        "ItemGeneratorPrototypes/QuestStashBodyItemGeneratorPrototypes/*", "ItemGeneratorPrototypes/QuestNPCGeneratorPrototypes/*",
+        "ItemGeneratorPrototypes/GDItemGeneratorPrototype/*", "TradePrototypes", "StashPrototypes", "PackOfItemsGroupPrototypes",
+        "ItemContainerPrototypes", "HappyHoursPrototypes"
+      ]
+    },
+    {
+      "slug": "spawning",
+      "order": 100,
+      "title": "Spawning and the living world",
+      "units": [
+        "SpawnActorPrototypes", "SpawnActorPrototypes/*", "LairPrototypes", "LairPrototypes/GenericLairPrototypes",
+        "ALifePrototypes/*", "RestrictorsPrototypes", "TeleportPrototypes", "TeleportGroupPrototypes"
+      ]
+    },
+    {
+      "slug": "world-objects",
+      "order": 102,
+      "title": "World objects and physics",
+      "units": [
+        "DestructibleObjectPrototypes", "DoorPrototypes", "BarbedWirePrototypes", "PhysicsInteractionPrototypes",
+        "ImpactPhysicalMaterialPrototypes", "MovementFXPrototypes"
+      ]
+    },
+    {
+      "slug": "anomalies-and-emissions",
+      "order": 105,
+      "title": "Anomalies, artifact spawns and emissions",
+      "units": [
+        "AnomalyPrototypes", "AnomalyPrototypes/QuestAnomalyPrototypes", "AnomalyOverlapPrototypes", "ArtifactSpawnerPrototypes",
+        "ArtifactSpawnerPrototypes/QuestArtifactSpawnerPrototypes", "EmissionPrototypes"
+      ]
+    },
+    {
+      "slug": "quests",
+      "order": 110,
+      "title": "Quests",
+      "units": [
+        "QuestPrototypes", "QuestPrototypes/*", "QuestNodePrototypes", "QuestNodePrototypes/*", "JournalQuestPrototypes",
+        "JournalQuestPrototypes/*", "GlobalVariablePrototypes", "GlobalVariablePrototypes/*", "Scripts/OnGameLaunch/*",
+        "Scripts/ScenarioFlagScripts", "Texts/*"
+      ]
+    },
+    {
+      "slug": "dialogs",
+      "order": 115,
+      "title": "Dialogs and contextual actions",
+      "units": [
+        "DialogPrototypes", "DialogPrototypes/*", "DialogChainPrototypes", "DialogChainPrototypes/*", "DialogPoolPrototypes",
+        "DialogPoolPrototypes/*", "ContextualActionBlueprintPrototypes", "ContextualActionBlueprintPrototypes/*",
+        "ContextualActionNodePrototypes", "ContextualActionNodePrototypes/*", "ContextualActionBodyPartsPrototypes",
+        "ContextualActionDialogSettingsPrototypes", "MisansceneNodePrototypes/TestMisanscene", "SingletonConstants",
+        "SingletonConstants/*", "InfotopicPrototypes"
+      ]
+    },
+    {
+      "slug": "weather",
+      "order": 120,
+      "title": "Weather",
+      "units": ["WeatherPrototypes/*", "WeatherChainPrototypes", "WeatherSelectionPrototypes"]
+    },
+    {
+      "slug": "audio",
+      "order": 125,
+      "title": "Audio",
+      "units": ["AudioRoomPrototypes", "AudioScattererPrototypes", "MusicManagerPrototypes", "RegionMusicPrototypes"]
+    },
+    {
+      "slug": "map-and-interface",
+      "order": 130,
+      "title": "Map, travel and interface",
+      "units": [
+        "FastTravelPrototypes", "FastTravelDestinationPrototypes", "FastTravelLocationPrototypes", "FastTravelEconomyPrototypes",
+        "MarkerPrototypes", "PDATutorialPrototypes", "GreetingsPopupPrototypes", "UpdatePopupPrototypes",
+        "UserNotificationPrototypes", "NotificationEventPrototypes", "Achievements", "Statistics", "Credits"
+      ]
+    },
+    {
+      "slug": "values",
+      "order": 990,
+      "title": "Value reference",
+      "units": []
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "out": "public/media/packaging/bp-guide-test-key-hook.svg",
+  "nodes": [
+    { "id": "ev", "kind": "event", "title": "Home", "eyebrow": "Key event", "x": 0, "y": 0, "out": [{ "id": "pr", "name": "Pressed", "exec": true },{ "id": "rl", "name": "Released", "exec": true },{ "id": "k", "name": "Key", "type": "Key" }] },
+    { "id": "th", "kind": "get", "title": "TestHooks", "width": 160, "x": 0, "y": 150, "out": [{ "id": "v", "type": "bool" }] },
+    { "id": "br", "kind": "call", "title": "Branch", "x": 220, "y": 0, "in": [{ "id": "in", "exec": true },{ "id": "c", "name": "Condition", "type": "bool" }], "out": [{ "id": "t", "name": "True", "exec": true },{ "id": "f", "name": "False", "exec": true }] },
+    { "id": "pc", "kind": "pure", "title": "Get Player Controller", "x": 0, "y": 210, "in": [{ "id": "idx", "name": "Player Index", "type": "int", "value": "0" }], "out": [{ "id": "rv", "name": "Return Value", "type": "Player Controller" }] },
+    { "id": "ec", "kind": "call", "title": "Execute Console Command", "subtitle": "Kismet System Library", "x": 440, "y": 0, "in": [{ "id": "in", "exec": true },{ "id": "cmd", "name": "Command", "type": "string", "value": "XSpawnItemNearPlayerBySID GunAK74_ST" },{ "id": "pl", "name": "Specific Player", "type": "Player Controller" }], "out": [{ "id": "then", "exec": true }] },
+    { "id": "ps", "kind": "call", "title": "Print String", "subtitle": "Kismet System Library", "x": 440, "y": 200, "in": [{ "id": "in", "exec": true },{ "id": "s", "name": "In String", "type": "string", "value": "[MyMod.Test] test rifle spawned" }], "out": [{ "id": "then", "exec": true }] }
+  ],
+  "links": [
+    ["ev.pr", "br.in"],
+    ["th.v", "br.c"],
+    ["br.t", "ec.in"],
+    ["pc.rv", "ec.pl"],
+    ["ec.then", "ps.in"]
+  ],
+  "badges": [
+    { "n": 1, "at": "ev" },
+    { "n": 2, "at": "th" },
+    { "n": 3, "at": "ec.cmd" }
+  ]
+}

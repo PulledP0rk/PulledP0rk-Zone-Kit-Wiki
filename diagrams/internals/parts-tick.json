@@ -1,0 +1,225 @@
+{
+ "out": "public/media/internals/bp-parts-tick.svg",
+ "nodes": [
+  {
+   "id": "tick",
+   "kind": "event",
+   "title": "Event Tick",
+   "x": 0,
+   "y": 48,
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    },
+    {
+     "id": "dt",
+     "name": "Delta Seconds",
+     "type": "float"
+    }
+   ]
+  },
+  {
+   "id": "seq",
+   "kind": "call",
+   "title": "Sequence",
+   "x": 172,
+   "y": 48,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    }
+   ],
+   "out": [
+    {
+     "id": "t0",
+     "exec": true,
+     "name": "Then 0"
+    },
+    {
+     "id": "t1",
+     "exec": true,
+     "name": "Then 1"
+    },
+    {
+     "id": "t2",
+     "exec": true,
+     "name": "Then 2"
+    },
+    {
+     "id": "t3",
+     "exec": true,
+     "name": "Then 3"
+    }
+   ]
+  },
+  {
+   "id": "pend",
+   "kind": "get",
+   "title": "Put Away Pending",
+   "width": 156,
+   "x": 150,
+   "y": 0,
+   "out": [
+    {
+     "id": "v"
+    }
+   ]
+  },
+  {
+   "id": "br",
+   "kind": "call",
+   "title": "Branch",
+   "x": 340,
+   "y": 0,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    },
+    {
+     "id": "c",
+     "name": "Condition",
+     "type": "bool"
+    }
+   ],
+   "out": [
+    {
+     "id": "t",
+     "exec": true,
+     "name": "True"
+    },
+    {
+     "id": "f",
+     "exec": true,
+     "name": "False"
+    }
+   ]
+  },
+  {
+   "id": "finish",
+   "kind": "call",
+   "title": "Finish Put Away",
+   "x": 540,
+   "y": 0,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    }
+   ],
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "kind": "call",
+   "title": "Read Held Weapon",
+   "x": 540,
+   "y": 130,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    }
+   ],
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    }
+   ]
+  },
+  {
+   "id": "check",
+   "kind": "call",
+   "title": "Check Build",
+   "x": 540,
+   "y": 206,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    }
+   ],
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    }
+   ]
+  },
+  {
+   "id": "detect",
+   "kind": "call",
+   "title": "Detect Change",
+   "x": 540,
+   "y": 282,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    }
+   ],
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "tick.then",
+   "seq.in"
+  ],
+  [
+   "seq.t0",
+   "br.in"
+  ],
+  [
+   "pend.v",
+   "br.c"
+  ],
+  [
+   "br.t",
+   "finish.in"
+  ],
+  [
+   "seq.t1",
+   "read.in"
+  ],
+  [
+   "seq.t2",
+   "check.in"
+  ],
+  [
+   "seq.t3",
+   "detect.in"
+  ]
+ ],
+ "badges": [
+  {
+   "n": 1,
+   "at": "br"
+  },
+  {
+   "n": 2,
+   "at": "read"
+  },
+  {
+   "n": 3,
+   "at": "check"
+  },
+  {
+   "n": 4,
+   "at": "detect"
+  }
+ ]
+}

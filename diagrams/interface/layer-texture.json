@@ -1,0 +1,67 @@
+{
+  "out": "public/media/interface/bp-layer-texture.svg",
+  "nodes": [
+    { "id": "fe", "kind": "input", "title": "Layer Texture", "x": 0, "y": 0,
+      "out": [
+        { "id": "then", "exec": true },
+        { "id": "p", "name": "Image Path", "type": "string" }
+      ] },
+    { "id": "ms", "kind": "pure", "title": "Make Soft Object Path", "x": 14, "y": 120,
+      "in": [{ "id": "p", "name": "Path String", "type": "string" }],
+      "out": [{ "id": "rv", "name": "Return Value" }] },
+    { "id": "ld", "kind": "call", "title": "Load Asset Blocking", "x": 436, "y": 0,
+      "in": [
+        { "id": "in", "exec": true },
+        { "id": "a", "name": "Asset" }
+      ],
+      "out": [
+        { "id": "then", "exec": true },
+        { "id": "rv", "name": "Return Value", "type": "Object" }
+      ] },
+    { "id": "ci", "kind": "call", "title": "Cast To Image", "x": 52, "y": 300,
+      "in": [
+        { "id": "in", "exec": true },
+        { "id": "o", "name": "Object", "type": "Object" }
+      ],
+      "out": [
+        { "id": "then", "exec": true },
+        { "id": "fail", "name": "Cast Failed", "exec": true },
+        { "id": "as", "name": "As Image", "type": "Image" }
+      ] },
+    { "id": "dm", "kind": "call", "title": "Get Dynamic Material", "x": 283, "y": 300,
+      "in": [
+        { "id": "in", "exec": true },
+        { "id": "t", "name": "Target", "type": "Image" }
+      ],
+      "out": [
+        { "id": "then", "exec": true },
+        { "id": "rv", "name": "Return Value" }
+      ] },
+    { "id": "tp", "kind": "call", "title": "Get Texture Parameter Value", "x": 516, "y": 300,
+      "in": [
+        { "id": "in", "exec": true },
+        { "id": "t", "name": "Target" },
+        { "id": "n", "name": "Parameter Name", "type": "name", "value": "Icon" }
+      ],
+      "out": [
+        { "id": "then", "exec": true },
+        { "id": "rv", "name": "Return Value", "type": "Texture" }
+      ] },
+    { "id": "rt", "kind": "return", "title": "Return Node", "x": 600, "y": 470,
+      "in": [
+        { "id": "in", "exec": true },
+        { "id": "tex", "name": "Texture", "type": "Texture" }
+      ] }
+  ],
+  "links": [
+    ["fe.p", "ms.p"], ["ms.rv", "ld.a"], ["fe.then", "ld.in"],
+    ["ld.then", "ci.in"], ["ld.rv", "ci.o"], ["ci.then", "dm.in"], ["ci.as", "dm.t"],
+    ["dm.then", "tp.in"], ["dm.rv", "tp.t"], ["tp.then", "rt.in"], ["tp.rv", "rt.tex"]
+  ],
+  "badges": [
+    { "n": 1, "at": "ms" },
+    { "n": 2, "at": "ld" },
+    { "n": 3, "at": "dm" },
+    { "n": 4, "at": "tp.n" }
+  ]
+}

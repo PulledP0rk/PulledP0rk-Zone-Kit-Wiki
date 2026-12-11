@@ -1,0 +1,178 @@
+{
+  "out": "public/media/interface/bp-apply-saved-key.svg",
+  "nodes": [
+    {
+      "id": "fe",
+      "kind": "input",
+      "title": "Apply Binding",
+      "x": 0,
+      "y": 0,
+      "out": [
+        {
+          "id": "then",
+          "exec": true
+        },
+        {
+          "id": "key",
+          "name": "Key",
+          "type": "Key"
+        },
+        {
+          "id": "pc",
+          "name": "Player",
+          "type": "Player Controller"
+        }
+      ]
+    },
+    {
+      "id": "un",
+      "kind": "call",
+      "title": "Unmap All Keys From Action",
+      "x": 220,
+      "y": 0,
+      "in": [
+        {
+          "id": "in",
+          "exec": true
+        },
+        {
+          "id": "t",
+          "name": "Target",
+          "type": "Input Mapping Context",
+          "value": "IMC_MyMod"
+        },
+        {
+          "id": "a",
+          "name": "Action",
+          "type": "Input Action",
+          "value": "IA_MyMod_Inspect"
+        }
+      ],
+      "out": [
+        {
+          "id": "then",
+          "exec": true
+        }
+      ]
+    },
+    {
+      "id": "mk",
+      "kind": "call",
+      "title": "Map Key",
+      "x": 450,
+      "y": 150,
+      "in": [
+        {
+          "id": "in",
+          "exec": true
+        },
+        {
+          "id": "t",
+          "name": "Target",
+          "type": "Input Mapping Context",
+          "value": "IMC_MyMod"
+        },
+        {
+          "id": "a",
+          "name": "Action",
+          "type": "Input Action",
+          "value": "IA_MyMod_Inspect"
+        },
+        {
+          "id": "k",
+          "name": "To Key",
+          "type": "Key"
+        }
+      ],
+      "out": [
+        {
+          "id": "then",
+          "exec": true
+        }
+      ]
+    },
+    {
+      "id": "ss",
+      "kind": "pure",
+      "title": "Get EnhancedInputLocalPlayerSubsystem",
+      "x": 0,
+      "y": 340,
+      "in": [
+        {
+          "id": "p",
+          "name": "Player Controller",
+          "type": "Player Controller"
+        }
+      ],
+      "out": [
+        {
+          "id": "rv",
+          "name": "Return Value"
+        }
+      ]
+    },
+    {
+      "id": "rb",
+      "kind": "call",
+      "title": "Request Rebuild Control Mappings",
+      "x": 440,
+      "y": 350,
+      "in": [
+        {
+          "id": "in",
+          "exec": true
+        },
+        {
+          "id": "t",
+          "name": "Target"
+        }
+      ],
+      "out": [
+        {
+          "id": "then",
+          "exec": true
+        }
+      ]
+    }
+  ],
+  "links": [
+    [
+      "fe.then",
+      "un.in"
+    ],
+    [
+      "un.then",
+      "mk.in"
+    ],
+    [
+      "fe.key",
+      "mk.k"
+    ],
+    [
+      "fe.pc",
+      "ss.p"
+    ],
+    [
+      "mk.then",
+      "rb.in"
+    ],
+    [
+      "ss.rv",
+      "rb.t"
+    ]
+  ],
+  "badges": [
+    {
+      "n": 1,
+      "at": "un"
+    },
+    {
+      "n": 2,
+      "at": "mk.k"
+    },
+    {
+      "n": 3,
+      "at": "rb"
+    }
+  ]
+}

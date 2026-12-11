@@ -1,0 +1,207 @@
+{
+ "out": "public/media/animation/bp-fp-anim-watch.svg",
+ "nodes": [
+  {
+   "id": "tick",
+   "kind": "event",
+   "title": "Event Tick",
+   "x": 0,
+   "y": 0,
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    },
+    {
+     "id": "dt",
+     "name": "Delta Seconds",
+     "type": "float"
+    }
+   ]
+  },
+  {
+   "id": "pl",
+   "kind": "get",
+   "title": "Playing",
+   "width": 100,
+   "x": 40,
+   "y": 110,
+   "out": [
+    {
+     "id": "v"
+    }
+   ]
+  },
+  {
+   "id": "br1",
+   "kind": "call",
+   "title": "Branch",
+   "x": 170,
+   "y": 0,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    },
+    {
+     "id": "c",
+     "name": "Condition"
+    }
+   ],
+   "out": [
+    {
+     "id": "t",
+     "exec": true,
+     "name": "True"
+    },
+    {
+     "id": "f",
+     "exec": true,
+     "name": "False"
+    }
+   ]
+  },
+  {
+   "id": "aa",
+   "kind": "get",
+   "title": "Arms Anim",
+   "width": 120,
+   "x": 170,
+   "y": 130,
+   "out": [
+    {
+     "id": "v"
+    }
+   ]
+  },
+  {
+   "id": "am",
+   "kind": "get",
+   "title": "Arms Montage",
+   "width": 136,
+   "x": 170,
+   "y": 180,
+   "out": [
+    {
+     "id": "v"
+    }
+   ]
+  },
+  {
+   "id": "ip",
+   "kind": "pure",
+   "title": "Montage Is Playing",
+   "subtitle": "Anim Instance",
+   "x": 318,
+   "y": 120,
+   "in": [
+    {
+     "id": "t",
+     "name": "Target"
+    },
+    {
+     "id": "m",
+     "name": "Montage"
+    }
+   ],
+   "out": [
+    {
+     "id": "rv",
+     "name": "Return Value"
+    }
+   ]
+  },
+  {
+   "id": "br2",
+   "kind": "call",
+   "title": "Branch",
+   "x": 466,
+   "y": 0,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    },
+    {
+     "id": "c",
+     "name": "Condition"
+    }
+   ],
+   "out": [
+    {
+     "id": "t",
+     "exec": true,
+     "name": "True"
+    },
+    {
+     "id": "f",
+     "exec": true,
+     "name": "False"
+    }
+   ]
+  },
+  {
+   "id": "stop",
+   "kind": "call",
+   "title": "Stop Pair",
+   "x": 630,
+   "y": 40,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    }
+   ],
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "tick.then",
+   "br1.in"
+  ],
+  [
+   "pl.v",
+   "br1.c"
+  ],
+  [
+   "br1.t",
+   "br2.in"
+  ],
+  [
+   "aa.v",
+   "ip.t"
+  ],
+  [
+   "am.v",
+   "ip.m"
+  ],
+  [
+   "ip.rv",
+   "br2.c"
+  ],
+  [
+   "br2.f",
+   "stop.in"
+  ]
+ ],
+ "badges": [
+  {
+   "n": 1,
+   "at": "br1"
+  },
+  {
+   "n": 2,
+   "at": "ip"
+  },
+  {
+   "n": 3,
+   "at": "stop"
+  }
+ ]
+}

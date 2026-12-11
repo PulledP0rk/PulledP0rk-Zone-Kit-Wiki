@@ -1,0 +1,46 @@
+<svg viewBox="0 0 800 240" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line dg-line--bright" d="M168 72 C317.5 72 317.5 59 467 59"/>
+  <path class="dg-line" d="M105 158.5 C144 158.5 72 182 111 182"/>
+  <path class="dg-line" d="M457 182 C496 182 428 83 467 83"/>
+  <rect class="dg-plate" x="12" y="12" width="155" height="76" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="155" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="32">Custom event</text>
+  <text class="dg-title" x="22" y="48">CheckHeldWeapon</text>
+  <path class="dg-line dg-line--faint" d="M12 58 H167"/>
+  <path class="dg-glyph" d="M156 67 H162 L167 72 L162 77 H156 Z"/>
+  <rect class="dg-plate" x="12" y="140" width="92" height="37" rx="4"/>
+  <rect class="dg-line" x="12" y="140" width="92" height="37" rx="4"/>
+  <text class="dg-title" x="22" y="163.5">Pawn</text>
+  <text class="dg-mono" x="70" y="163.5">Obj</text>
+  <circle class="dg-glyph" cx="98" cy="158.5" r="4"/>
+  <rect class="dg-plate" x="112" y="122" width="344" height="76" rx="4"/>
+  <rect class="dg-line" x="112" y="122" width="344" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="122" y="142">Pure</text>
+  <text class="dg-title" x="122" y="158">Get Main Hand Equip Type</text>
+  <path class="dg-line dg-line--faint" d="M112 168 H456"/>
+  <circle class="dg-glyph" cx="118" cy="182" r="4"/>
+  <text class="dg-small dg-small--bright" x="128" y="186">Target</text>
+  <text class="dg-mono" x="176" y="186">Obj</text>
+  <circle class="dg-glyph" cx="450" cy="182" r="4"/>
+  <text class="dg-small dg-small--bright" x="440" y="186" text-anchor="end">Return Value</text>
+  <text class="dg-mono" x="358" y="186" text-anchor="end">EMainHandEquipmentType</text>
+  <rect class="dg-plate" x="468" y="12" width="314" height="111" rx="4"/>
+  <rect class="dg-line" x="468" y="12" width="314" height="111" rx="4"/>
+  <text class="dg-title" x="478" y="35">Switch on EMainHandEquipmentType</text>
+  <path class="dg-line dg-line--faint" d="M468 45 H782"/>
+  <path class="dg-glyph" d="M469 54 H475 L480 59 L475 64 H469 Z"/>
+  <circle class="dg-glyph" cx="474" cy="83" r="4"/>
+  <text class="dg-small dg-small--bright" x="484" y="87">Selection</text>
+  <text class="dg-mono" x="545" y="87">EMainHandEquipmentType</text>
+  <path class="dg-line dg-line--bright" d="M771 54 H777 L782 59 L777 64 H771 Z"/>
+  <text class="dg-small dg-small--bright" x="766" y="63" text-anchor="end">Primary Weapon</text>
+  <path class="dg-line dg-line--bright" d="M771 78 H777 L782 83 L777 88 H771 Z"/>
+  <text class="dg-small dg-small--bright" x="766" y="87" text-anchor="end">Pistol</text>
+  <path class="dg-line dg-line--bright" d="M771 102 H777 L782 107 L777 112 H771 Z"/>
+  <text class="dg-small dg-small--bright" x="766" y="111" text-anchor="end">Secondary Weapon</text>
+  <circle class="dg-badge" cx="452" cy="120" r="9"/>
+  <text class="dg-badge-text" x="452" y="124" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="778" cy="10" r="9"/>
+  <text class="dg-badge-text" x="778" y="14" text-anchor="middle">2</text>
+  <text class="dg-small" x="112" y="218">The switch has an exit for every value of the enum. Only the three firearm exits are drawn here.</text>
+</svg>

@@ -1,0 +1,30 @@
+{
+  "out": "public/media/interface/bp-localized-message.svg",
+  "nodes": [
+    { "id": "ce", "kind": "custom", "title": "SayReady", "x": 0, "y": 0,
+      "out": [{ "id": "then", "exec": true }] },
+    { "id": "ft", "kind": "pure", "title": "Find Text in Live Table (Advanced)", "subtitle": "Kismet Text Library: FindTextInLocalizationTable", "x": 0, "y": 130,
+      "in": [
+        { "id": "ns", "name": "Namespace", "type": "string", "value": "ST_S2BaseGameLocalization" },
+        { "id": "k", "name": "Key", "type": "string", "value": "sid_misc_mymod_ready" },
+        { "id": "src", "name": "Source String", "type": "string" }
+      ],
+      "out": [
+        { "id": "txt", "name": "Out Text", "type": "text" },
+        { "id": "rv", "name": "Return Value", "type": "bool" }
+      ] },
+    { "id": "nt", "kind": "call", "title": "Notify", "x": 520, "y": 0,
+      "in": [
+        { "id": "in", "exec": true },
+        { "id": "t", "name": "Target", "type": "BP_MyMod_Host", "value": "self" },
+        { "id": "m", "name": "Message", "type": "text" }
+      ],
+      "out": [{ "id": "then", "exec": true }] }
+  ],
+  "links": [["ce.then", "nt.in"], ["ft.txt", "nt.m"]],
+  "badges": [
+    { "n": 1, "at": "ft.ns" },
+    { "n": 2, "at": "ft.k" },
+    { "n": 3, "at": "ft.rv" }
+  ]
+}

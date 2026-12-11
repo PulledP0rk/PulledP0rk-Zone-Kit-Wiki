@@ -1,0 +1,144 @@
+{
+ "out": "public/media/animation/bp-barrel-find.svg",
+ "nodes": [
+  {
+   "id": "fn",
+   "kind": "input",
+   "title": "Find Barrel Offset",
+   "x": 0,
+   "y": 0,
+   "out": [
+    {
+     "id": "then",
+     "exec": true
+    },
+    {
+     "id": "p",
+     "name": "Part",
+     "type": "Static Mesh Component"
+    }
+   ]
+  },
+  {
+   "id": "sm",
+   "kind": "get",
+   "title": "Static Mesh",
+   "x": 236,
+   "y": 184,
+   "in": [
+    {
+     "id": "t",
+     "name": "Target"
+    }
+   ],
+   "out": [
+    {
+     "id": "v",
+     "name": "Static Mesh"
+    }
+   ]
+  },
+  {
+   "id": "map",
+   "kind": "get",
+   "title": "Barrel Muzzle Offsets",
+   "width": 190,
+   "x": 220,
+   "y": 120,
+   "out": [
+    {
+     "id": "v"
+    }
+   ]
+  },
+  {
+   "id": "find",
+   "kind": "pure",
+   "title": "FIND",
+   "subtitle": "Find (map)",
+   "x": 440,
+   "y": 150,
+   "in": [
+    {
+     "id": "m",
+     "name": "Target Map"
+    },
+    {
+     "id": "k",
+     "name": "Key"
+    }
+   ],
+   "out": [
+    {
+     "id": "v",
+     "name": "Value"
+    },
+    {
+     "id": "rv",
+     "name": "Return Value"
+    }
+   ]
+  },
+  {
+   "id": "ret",
+   "kind": "return",
+   "title": "Return Node",
+   "x": 620,
+   "y": 40,
+   "in": [
+    {
+     "id": "in",
+     "exec": true
+    },
+    {
+     "id": "found",
+     "name": "Found"
+    },
+    {
+     "id": "off",
+     "name": "Offset"
+    }
+   ]
+  }
+ ],
+ "links": [
+  [
+   "fn.then",
+   "ret.in"
+  ],
+  [
+   "fn.p",
+   "sm.t"
+  ],
+  [
+   "sm.v",
+   "find.k"
+  ],
+  [
+   "map.v",
+   "find.m"
+  ],
+  [
+   "find.rv",
+   "ret.found"
+  ],
+  [
+   "find.v",
+   "ret.off"
+  ]
+ ],
+ "badges": [
+  {
+   "n": 1,
+   "at": "map"
+  },
+  {
+   "n": 2,
+   "at": "find"
+  },
+  {
+   "n": 3,
+   "at": "ret"
+  }
+ ]
+}

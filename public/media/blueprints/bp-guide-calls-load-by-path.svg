@@ -1,0 +1,85 @@
+<svg viewBox="0 0 800 649" xmlns="http://www.w3.org/2000/svg">
+  <path class="dg-line dg-line--bright" d="M161 72 C296 72 296 299 431 299"/>
+  <path class="dg-line" d="M387 172 C553 172 -115 308 51 308"/>
+  <path class="dg-line" d="M393 308 C432 308 392 323 431 323"/>
+  <path class="dg-line dg-line--bright" d="M758 299 C919.5 299 269.5 429 431 429"/>
+  <path class="dg-line" d="M758 323 C919.5 323 269.5 453 431 453"/>
+  <path class="dg-line dg-line--bright" d="M694 453 C823.5 453 301.5 593 431 593"/>
+  <rect class="dg-plate" x="12" y="12" width="148" height="76" rx="4"/>
+  <rect class="dg-line" x="12" y="12" width="148" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="32">Custom event</text>
+  <text class="dg-title" x="22" y="48">LoadConfig</text>
+  <path class="dg-line dg-line--faint" d="M12 58 H160"/>
+  <path class="dg-glyph" d="M149 67 H155 L160 72 L155 77 H149 Z"/>
+  <rect class="dg-plate" x="12" y="112" width="374" height="100" rx="4"/>
+  <rect class="dg-line" x="12" y="112" width="374" height="100" rx="4"/>
+  <text class="dg-eyebrow" x="22" y="132">Pure</text>
+  <text class="dg-title" x="22" y="148">Make Soft Object Path</text>
+  <path class="dg-line dg-line--faint" d="M12 158 H386"/>
+  <circle class="dg-ring" cx="18" cy="172" r="4"/>
+  <text class="dg-small dg-small--bright" x="28" y="176">Path String</text>
+  <text class="dg-mono" x="104" y="176">string</text>
+  <rect class="dg-line dg-line--faint" x="28" y="187" width="289" height="18" rx="2"/>
+  <text class="dg-mono" x="34" y="200">/MyMod/Data/DA_MyMod_Rifle.DA_MyMod_Rifle</text>
+  <circle class="dg-glyph" cx="380" cy="172" r="4"/>
+  <text class="dg-small dg-small--bright" x="370" y="176" text-anchor="end">Return Value</text>
+  <text class="dg-mono" x="288" y="176" text-anchor="end">Soft Object Path</text>
+  <rect class="dg-plate" x="52" y="248" width="340" height="76" rx="4"/>
+  <rect class="dg-line" x="52" y="248" width="340" height="76" rx="4"/>
+  <text class="dg-eyebrow" x="62" y="268">Pure</text>
+  <text class="dg-title" x="62" y="284">To Soft Object Reference</text>
+  <path class="dg-line dg-line--faint" d="M52 294 H392"/>
+  <circle class="dg-glyph" cx="58" cy="308" r="4"/>
+  <text class="dg-small dg-small--bright" x="68" y="312">Soft Object Path</text>
+  <circle class="dg-glyph" cx="386" cy="308" r="4"/>
+  <text class="dg-small dg-small--bright" x="376" y="312" text-anchor="end">Return Value</text>
+  <text class="dg-mono" x="294" y="312" text-anchor="end">Object (soft)</text>
+  <rect class="dg-plate" x="432" y="238" width="325" height="101" rx="4"/>
+  <rect class="dg-line" x="432" y="238" width="325" height="101" rx="4"/>
+  <text class="dg-title" x="442" y="261">Load Asset Blocking</text>
+  <text class="dg-small" x="442" y="275">Kismet System Library</text>
+  <path class="dg-line dg-line--faint" d="M432 285 H757"/>
+  <path class="dg-glyph" d="M433 294 H439 L444 299 L439 304 H433 Z"/>
+  <circle class="dg-glyph" cx="438" cy="323" r="4"/>
+  <text class="dg-small dg-small--bright" x="448" y="327">Asset</text>
+  <text class="dg-mono" x="490" y="327">Object (soft)</text>
+  <path class="dg-glyph" d="M746 294 H752 L757 299 L752 304 H746 Z"/>
+  <circle class="dg-glyph" cx="751" cy="323" r="4"/>
+  <text class="dg-small dg-small--bright" x="741" y="327" text-anchor="end">Return Value</text>
+  <text class="dg-mono" x="659" y="327" text-anchor="end">Object</text>
+  <rect class="dg-plate" x="432" y="382" width="261" height="111" rx="4"/>
+  <rect class="dg-line" x="432" y="382" width="261" height="111" rx="4"/>
+  <text class="dg-title" x="442" y="405">Cast To BP_MyMod_Config</text>
+  <path class="dg-line dg-line--faint" d="M432 415 H693"/>
+  <path class="dg-glyph" d="M433 424 H439 L444 429 L439 434 H433 Z"/>
+  <circle class="dg-glyph" cx="438" cy="453" r="4"/>
+  <text class="dg-small dg-small--bright" x="448" y="457">Object</text>
+  <text class="dg-mono" x="496" y="457">Object</text>
+  <path class="dg-line dg-line--bright" d="M682 424 H688 L693 429 L688 434 H682 Z"/>
+  <path class="dg-glyph" d="M682 448 H688 L693 453 L688 458 H682 Z"/>
+  <text class="dg-small dg-small--bright" x="677" y="457" text-anchor="end">Cast Failed</text>
+  <circle class="dg-ring" cx="687" cy="477" r="4"/>
+  <text class="dg-small dg-small--bright" x="677" y="481" text-anchor="end">As BP My Mod Config</text>
+  <text class="dg-mono" x="552" y="481" text-anchor="end">BP_MyMod_Config</text>
+  <rect class="dg-plate" x="432" y="532" width="314" height="101" rx="4"/>
+  <rect class="dg-line" x="432" y="532" width="314" height="101" rx="4"/>
+  <text class="dg-title" x="442" y="555">Print String</text>
+  <text class="dg-small" x="442" y="569">Kismet System Library</text>
+  <path class="dg-line dg-line--faint" d="M432 579 H746"/>
+  <path class="dg-glyph" d="M433 588 H439 L444 593 L439 598 H433 Z"/>
+  <circle class="dg-ring" cx="438" cy="617" r="4"/>
+  <text class="dg-small dg-small--bright" x="448" y="621">In String</text>
+  <text class="dg-mono" x="511" y="621">string</text>
+  <rect class="dg-line dg-line--faint" x="559" y="608" width="171" height="18" rx="2"/>
+  <text class="dg-mono" x="565" y="621">[MyMod] config not found</text>
+  <path class="dg-line dg-line--bright" d="M735 588 H741 L746 593 L741 598 H735 Z"/>
+  <circle class="dg-badge" cx="-6" cy="172" r="9"/>
+  <text class="dg-badge-text" x="-6" y="176" text-anchor="middle">1</text>
+  <circle class="dg-badge" cx="388" cy="246" r="9"/>
+  <text class="dg-badge-text" x="388" y="250" text-anchor="middle">2</text>
+  <circle class="dg-badge" cx="753" cy="236" r="9"/>
+  <text class="dg-badge-text" x="753" y="240" text-anchor="middle">3</text>
+  <circle class="dg-badge" cx="711" cy="453" r="9"/>
+  <text class="dg-badge-text" x="711" y="457" text-anchor="middle">4</text>
+  <text class="dg-small" x="704" y="424">then: use it</text>
+</svg>
