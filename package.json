@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Documentation workspace for the S.T.A.L.K.E.R. 2 Zone Kit.",
-  "license": "GPL-3.0-only",
+  "license": "MIT",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

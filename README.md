@@ -69,6 +69,6 @@ documentation is the
 ## Licence
 
 The code, writing and diagrams in this repository are licensed under the
-GNU General Public License, version 3: see [LICENSE](LICENSE). The licence
-does not cover S.T.A.L.K.E.R. 2's own content. Game data, names and assets
+MIT License: see [LICENSE](LICENSE). The licence does not cover
+S.T.A.L.K.E.R. 2's own content. Game data, names and assets
 quoted or described here remain GSC Game World's.
