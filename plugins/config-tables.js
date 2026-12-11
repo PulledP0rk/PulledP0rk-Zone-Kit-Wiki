@@ -85,8 +85,10 @@ function fileSize(bytes) {
   return `${bytes} bytes`
 }
 
-/** The anchor a unit's `config file` block carries, so other pages can link it. */
-export const unitAnchor = (id) => `cfg-${slugify(id)}`
+/** The anchor a unit's `config file` block carries, so other pages can link it.
+    A folder (`X/*`) slugs the same as the file beside it (`X`), so it is told
+    apart with `-folder`; a page often documents both. */
+export const unitAnchor = (id) => `cfg-${slugify(id)}${id.trim().endsWith('/*') ? '-folder' : ''}`
 const enumAnchor = (type) => `enum-${type.toLowerCase()}`
 
 /* ── Data ────────────────────────────────────────────────────────────────── */

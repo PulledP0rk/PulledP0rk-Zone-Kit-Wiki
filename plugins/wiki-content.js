@@ -57,6 +57,29 @@ function refuseStaffNames(text, where) {
   return text
 }
 
+/** Every id on a page must be unique, or a link to the second one lands on the
+    first. The table plugins build ids from names, so two names that slug alike
+    (a file and its folder, say) would collide without this check. */
+function refuseDuplicateIds(html, where) {
+  const seen = new Set()
+  const twice = new Set()
+  const marker = ' id="'
+  let at = html.indexOf(marker)
+  while (at !== -1) {
+    const start = at + marker.length
+    const end = html.indexOf('"', start)
+    if (end === -1) break
+    const id = html.slice(start, end)
+    if (seen.has(id)) twice.add(id)
+    else seen.add(id)
+    at = html.indexOf(marker, end)
+  }
+  if (twice.size) {
+    throw new Error(`${where}: these ids appear more than once on the page: ${[...twice].join(', ')}`)
+  }
+  return html
+}
+
 const VIRTUAL_ID = 'virtual:wiki-index'
 const RESOLVED_ID = '\0' + VIRTUAL_ID
 /** The search index: every page cut at its headings, as plain text. */
@@ -636,7 +659,7 @@ export default function wikiContent({ dir = 'content' } = {}) {
       const { data, body } = parseFrontmatter(source, label)
       const meta = readMeta(data, label)
       const env = { label, publicDir, pending: [], watch: [] }
-      const html = refuseStaffNames(md.render(body, env), label)
+      const html = refuseDuplicateIds(refuseStaffNames(md.render(body, env), label), label)
 
       for (const dependency of env.watch) this.addWatchFile(dependency)
       if (env.pending.length) pendingByPage.set(label, env.pending)
